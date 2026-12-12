@@ -1,0 +1,18 @@
+# Run by hand to see how missouriinformation.com resolves and what it serves from outside Cloudflare.
+name: Check domain
+on:
+  workflow_dispatch:
+jobs:
+  domain:
+    runs-on: ubuntu-latest
+    steps:
+      - name: DNS and HTTP for the site's hostnames
+        run: |
+          for h in missouriinformation.com www.missouriinformation.com; do
+            echo "=== $h"
+            for t in NS A AAAA CNAME; do echo "-- $t"; dig +short $t $h @1.1.1.1; done
+            echo "-- HTTPS"
+            curl -sS -o /dev/null -m 20 -D - "https://$h/" | head -15 || true
+            echo "-- HTTP"
+            curl -sS -o /dev/null -m 20 -D - "http://$h/" | head -10 || true
+          done
