@@ -8,17 +8,21 @@ sites, so a complete, current, sourced guide can win. Re-check metrics and the l
 ## Published
 | Date | Slug | Primary keyword | Volume / KD (and main secondaries) |
 |---|---|---|---|
+| 2026-12-12 | new-years-eve-st-louis | new years eve st louis | 1,000 / 0 (new years eve events st louis 390 / 0) |
+| 2026-12-12 | new-years-eve-kansas-city | new years eve kansas city | 1,000 / 0 (new years eve events kansas city 590 / 0; union station new years eve 170 / 1) |
+
+## Queued (written and checked; publish the lowest number first, see WRITING-GUIDE.md section 0)
+| # | Slug | Primary keyword | Volume / KD | Information gain |
+|---|---|---|---|---|
+| 01 | does-it-snow-in-missouri | does it snow in missouri | 1,300 / 9 | 9-city NOAA 1991-2020 snowfall table; month-by-month normals and first-snow dates; 2006-07 ice storm history, records and MoDOT tips |
+| 02 | skiing-in-missouri | skiing in missouri | 1,000 / 13 | Hidden Valley vs Snow Creek table from each resort's stats; opening status and last season's hours (re-check); manmade-snow tips and the only other tubing hill |
+| 03 | cost-of-living-in-missouri | cost of living in missouri | 1,600 / 8 | 7-metro table of MERIC index, BEA price parities, HUD fair market rents and MIT living wage; 2026 tax summary; minimum wage on Jan 1, 2027 |
 
 ## Backlog (work top to bottom unless a more timely idea clearly wins)
 | Topic | Primary keyword | Volume / KD | Long tails and notes |
 |---|---|---|---|
-| New Year's Eve in St. Louis | new years eve st louis | 1,000 / 0 | Publish by Dec 18. Page one: Explore St. Louis, Ballpark Village, stlmag (last year's), Eventbrite, Reddit. Gap: one current list with times, prices, family/free options, fireworks spots, Metro hours and weather. Downtown STL free family event, City Museum, Ballpark Village NYE Live!, Lemp Mansion, Grant's Farm/Zoo lights still open |
-| New Year's Eve in Kansas City | new years eve kansas city | 1,000 / 0 | Publish by Dec 20. Page one: Visit KC, Eventbrite, nyekc.com, Power & Light, Kauffman Center, KC Kids Out and About. Gap: free vs ticketed comparison table, Union Station fireworks, Crown Center, Noon Year's Eve options, streetcar/rideshare tips |
-| Does it snow in Missouri | does it snow in missouri | 1,300 / 9 | snowfall in missouri 1,300 / 6; missouri winter 590 / 3; how cold is missouri in winter (PAA). Page one: MoDOT, Missouri Climate Center, OnTheSnow, ecoflow, Reddit. Gap: city-by-city NOAA normals table (St. Louis, KC, Springfield, Columbia, Cape Girardeau, Kirksville), ice storms, MoDOT winter driving |
-| Skiing in Missouri | skiing in missouri | 1,000 / 13 | hidden valley ski resort 18,100 / 12; snow creek ski 3,600 / 3. Only two ski areas (Hidden Valley, Wildwood; Snow Creek, Weston, both Vail/Epic Pass). Compare runs, vertical, lift tickets, tubing, night skiing, season dates; snow tubing elsewhere |
 | Bald eagle watching in Missouri | bald eagles missouri | 390 / 0 | eagle watching missouri 30 / 5; eagle days missouri 70 / 10. Peak Dec-Feb. MDC Eagle Days events, Clarksville, Grafton (IL) across river, Lock and Dam 24/25, Smithville Lake, Truman Lake, Lake of the Ozarks; viewing etiquette |
 | Soulard Mardi Gras | soulard mardi gras | 880 / 0 | Publish early-mid January. Grand Parade date, Pet Parade, Taste of Soulard, parking, transit, rules; confirm dates on official Mardi Gras Inc. site |
-| Cost of living in Missouri | cost of living in missouri | 1,600 / 8 | what is the cost of living in missouri 210 / 4; average cost of living in missouri 140 / 3; cost of living in springfield missouri 390 / 4; cost of living in columbia missouri 260 / 8; cost of living in kansas city 1,300 / 2; cost of living in st louis 1,000 / 15. Use BEA regional price parities, Census median rent/home values, MO DOR tax rates |
 | Best places to live in Missouri | best places to live in missouri | 1,000 / 0 | best places to live in kansas city missouri 320 / 4; for families 70 / 0; for retirement 30 / 0; best small towns in missouri to live 40 / 0. Census population growth, home values, commute data |
 | Small towns in Missouri | small towns in missouri | 1,300 / 0 | best small towns in missouri 210 / 0; small towns to visit in missouri 40 / 0; list of small towns in missouri 90 / 0. Hermann, Weston, Ste. Genevieve, Arrow Rock, Washington, Rocheport, Eminence, Branson West; link many /cities/ pages |
 | St. Louis neighborhoods | st louis neighborhoods | 1,000 / 0 | best neighborhoods in st louis 590 / 0; nicest neighborhoods in st louis 590 / 0; safest neighborhoods in st louis 320 / 0; best neighborhoods to stay in st louis 260 / 4; central west end 14,800 / 16. 79 official city neighborhoods; use city data, not crime rankings from blogs |

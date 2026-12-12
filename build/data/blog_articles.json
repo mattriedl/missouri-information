@@ -1,1 +1,54 @@
-[]
+[
+  {
+    "slug": "new-years-eve-st-louis",
+    "title": "New Year's Eve in St. Louis: Fireworks, Parties & Family Events",
+    "seo_title": "New Years Eve St Louis: Fireworks, Parties & Family Fun",
+    "h1": "New Year's Eve in St. Louis: Fireworks, Parties and Family Events",
+    "description": "New Years Eve St Louis guide for Dec. 31: free 8 p.m. fireworks at Kiener Plaza, City Museum's balloon drop, Ballpark Village tickets, Metro tips and weather.",
+    "excerpt": "Free fireworks at Kiener Plaza, City Museum's 8 p.m. balloon drop, Ballpark Village's midnight ball drop and the symphony at Powell Hall: this year's St. Louis New Year's Eve options with times, prices and transit tips.",
+    "hero_sub": "Every confirmed Dec. 31 event in St. Louis, from free family countdowns to midnight parties, with times, prices, MetroLink tips, weather and New Year's Day plans.",
+    "date": "2026-12-12",
+    "dateModified": "2026-12-12",
+    "category": "Visiting Missouri",
+    "cta": "visiting",
+    "keywords": [
+      "new years eve st louis",
+      "new years eve in st louis",
+      "new years eve events st louis",
+      "things to do in st louis on new years eve",
+      "st louis new years eve fireworks",
+      "family new years eve st louis",
+      "new years day st louis"
+    ],
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Downtown_Clayton_and_MetroLink_2024.jpg/960px-Downtown_Clayton_and_MetroLink_2024.jpg",
+    "image_page": "https://commons.wikimedia.org/wiki/File:Downtown_Clayton_and_MetroLink_2024.jpg",
+    "image_credit": "Lightmetro / CC BY-SA 4.0",
+    "image_alt": "Downtown Clayton high-rises and a MetroLink line seen from a pedestrian bridge over Forest Park Parkway in St. Louis County"
+  },
+  {
+    "slug": "new-years-eve-kansas-city",
+    "title": "New Year's Eve in Kansas City: Parties, Fireworks & Family Events",
+    "seo_title": "New Years Eve Kansas City: Parties, Fireworks & Noon Events",
+    "h1": "New Year's Eve in Kansas City: Parties, Fireworks and Family Events",
+    "description": "New Years Eve Kansas City guide: Power & Light ball drop and fireworks, Union Station's Noon Year's Eve, open-bar parties, prices, ages and streetcar hours.",
+    "excerpt": "Where to ring in the new year in Kansas City: the Power & Light District party with midnight fireworks, open-bar parties, Union Station's Noon Year's Eve and other family events, with times and prices.",
+    "hero_sub": "Confirmed parties, fireworks, family noon countdowns, free options and how to get home, checked against official sources for this season.",
+    "date": "2026-12-12",
+    "dateModified": "2026-12-12",
+    "category": "Visiting Missouri",
+    "cta": "visiting",
+    "keywords": [
+      "new years eve kansas city",
+      "new years eve events kansas city",
+      "union station new years eve",
+      "things to do in kansas city on new years eve",
+      "kansas city new years eve fireworks",
+      "noon years eve kansas city",
+      "power and light district new years eve"
+    ],
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Bar_at_the_Midland_Theatre%2C_Kansas_City.jpg/960px-Bar_at_the_Midland_Theatre%2C_Kansas_City.jpg",
+    "image_page": "https://commons.wikimedia.org/wiki/File:Bar_at_the_Midland_Theatre,_Kansas_City.jpg",
+    "image_credit": "David Jones / CC BY 2.0",
+    "image_alt": "The bar inside the historic Midland Theatre in Kansas City, Missouri"
+  }
+]
