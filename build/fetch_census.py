@@ -55,17 +55,23 @@ if not have('census_raw.json'):
         p['ALAND_SQMI'] = p.get('ALAND_SQMI') or str(round(int(p['ALAND']) / 2589988.11, 3))
         p['AWATER_SQMI'] = p.get('AWATER_SQMI') or str(round(int(p['AWATER']) / 2589988.11, 3))
     out = {'places': places, 'pop20': {}, 'pop10': {}, 'est': {}, 'place_county': {}}
-    def api(url):
-        for i in range(4):
-            d = get(url)
-            try: return json.loads(d)[1:]
-            except Exception: print('  Census API answered:', (d or b'')[:300], flush=True); time.sleep(20)
-        sys.exit('Census API failed: ' + url)
-    for geo in ('place', 'county'):
-        for r in api(f'https://api.census.gov/data/2020/dec/pl?get=NAME,P1_001N&for={geo}:*&in=state:{ST}'):
-            out['pop20'][ST + r[-1]] = [int(r[1]), r[0]]
-        for r in api(f'https://api.census.gov/data/2010/dec/sf1?get=NAME,P001001&for={geo}:*&in=state:{ST}'):
-            out['pop10'][ST + r[-1]] = [int(r[1]), r[0]]
+    # 2020 Census counts (P1_001N) from the PL 94-171 redistricting files (the Census API now needs a key)
+    z = zipfile.ZipFile(io.BytesIO(get('https://www2.census.gov/programs-surveys/decennial/2020/data/'
+                                       '01-Redistricting_File--PL_94-171/Missouri/mo2020.pl.zip')))
+    geo = {}
+    for line in z.read('mogeo2020.pl').decode('latin-1').splitlines():
+        f = line.split('|')
+        gid = next((x for x in f if re.match(r'^\d{3}0000US\d+$', x)), '')
+        if f[2] in ('160', '050') and gid: geo[f[7]] = (gid.split('US')[1], f[2])
+    for line in z.read('mo000012020.pl').decode('latin-1').splitlines():
+        f = line.split('|')
+        if f[4] in geo: out['pop20'][geo[f[4]][0]] = [int(f[5]), geo[f[4]][1]]
+    # 2010 Census counts from the 2010 Gazetteer files
+    for url, key in (('https://www2.census.gov/geo/docs/maps-data/data/gazetteer/Gaz_places_national.zip', 'places'),
+                     ('https://www2.census.gov/geo/docs/maps-data/data/gazetteer/Gaz_counties_national.zip', 'counties')):
+        z = zipfile.ZipFile(io.BytesIO(get(url)))
+        for r in tsv(z.read(z.namelist()[0])):
+            if r['GEOID'].startswith(ST): out['pop10'][r['GEOID']] = [int(r['POP10']), r['NAME']]
     est = get(f'https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/cities/totals/sub-est2024_{ST}.csv')
     for r in csv.DictReader(io.StringIO(est.decode('latin-1'))):
         if r['SUMLEV'] == '162':
