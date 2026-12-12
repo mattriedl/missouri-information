@@ -22,6 +22,10 @@ jobs:
             echo "-- HTTPS: $(curl -sS -o /dev/null -m 20 -w '%{http_code} %{redirect_url}' https://$h/ 2>&1)"
             echo "-- HTTP:  $(curl -sS -o /dev/null -m 20 -w '%{http_code} %{redirect_url}' http://$h/ 2>&1)"
           done
+          echo "=== DNSSEC: DS record at the registry (empty means DNSSEC is off)"
+          dig +short DS missouriinformation.com @a.gtld-servers.net
+          echo "=== Google DNS detail for the apex"
+          dig A missouriinformation.com @8.8.8.8 +dnssec | grep -E "status|EDE|ANSWER:|missouriinformation.com.*IN"
           echo "=== SOA (negative-cache time is the last number)"
           dig +short SOA missouriinformation.com @1.1.1.1
       - name: Key pages on the live site
