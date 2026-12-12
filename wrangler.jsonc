@@ -1,0 +1,24 @@
+// Cloudflare Workers config for missouriinformation.com (deployed by Workers Builds on every push to main).
+// The site itself is the static build in public/ (python3 build/generate_site.py); worker/index.js only
+// sends www and http traffic to https://missouriinformation.com and keeps the workers.dev preview out of search.
+//
+// The custom-domain routes are added once missouriinformation.com is a zone in the Cloudflare account:
+//   "routes": [
+//     { "pattern": "missouriinformation.com", "custom_domain": true },
+//     { "pattern": "www.missouriinformation.com", "custom_domain": true }
+//   ],
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "missouri-information",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": true
+  }
+}

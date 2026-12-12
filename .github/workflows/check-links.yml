@@ -1,0 +1,19 @@
+# Tests every outside link on the built site from GitHub's runners (the build container can't reach most hosts).
+name: Check links
+
+on:
+  push:
+    branches: [main]
+    paths: ['public/**', 'build/check_site.py']
+  workflow_dispatch:
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Check internal and external links
+        run: python3 build/check_site.py --external

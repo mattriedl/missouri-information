@@ -1,3 +1,48 @@
 # missouriinformation.com
 
-Static guide to every Missouri city, town, village and county. Sister site to oregoninformation.com, washingtoninformation.com and nevadainformation.com. Build instructions follow once the generator is in place.
+Static guide to every Missouri city, town, village, census-designated place, county and region. Sister site to
+oregoninformation.com, washingtoninformation.com and nevadainformation.com, with its own Missouri look
+(oxblood, Ozark green and cream, Archivo and Literata type, rolling-hills headers and a Gateway Arch mark).
+
+The deployable site is in **`public/`** (committed, so any host can serve it as-is). Everything that makes it is in `build/`.
+
+## Build
+
+```
+python3 build/assemble.py       # build/sources/*.json  ->  build/data/places.json, counties.json, place_zips.json, schools.json
+python3 build/generate_site.py  # build/data + content  ->  public/
+python3 build/check_site.py     # internal links, title/description lengths, one h1 (add --external to test outside links)
+```
+
+No dependencies beyond Python 3.
+
+## Where things live
+
+| File | What it holds |
+|---|---|
+| `build/content.py` | Regions, electric and gas providers, transit, area codes, statewide links, attractions and taglines for larger towns |
+| `build/pages.py` | Hand-written pages: home, Missouri facts, moving guide, visiting guide |
+| `build/generate_site.py` | Templates for city/town, county, region, A-Z, ZIP and area-code pages; sitemap, robots, `.htaccess`, `_headers` |
+| `build/site.css` | All styles |
+| `build/sources/` | Raw data: Census (2010/2020, Vintage 2024, ZCTA relationship file), NCES schools, Wikidata, Wikipedia text, Commons photos |
+| `build/data/` | Assembled data, county boundaries, `lastmod.json` (the date each page last changed, for the sitemap) |
+
+## Data refresh
+
+The build container can't reach census.gov, NCES or Wikimedia, so all downloads run in the
+**Refresh source data** GitHub Action (`.github/workflows/refresh-sources.yml`). It runs weekly, on changes to the
+fetch/assemble scripts, or by hand from the Actions tab, then rebuilds `public/` and commits.
+**Check links** (`.github/workflows/check-links.yml`) tests every outside link from GitHub's runners.
+
+## Analytics
+
+`GTM_ID` and `ANALYTICS_ID` at the top of `build/generate_site.py` are empty until Missouri's own Google Tag Manager
+and GA4 IDs are set. The tag is added to every page only when `GTM_ID` is filled in.
+
+## Hosting
+
+- **Cloudflare:** Workers Builds deploys every push to `main` using `wrangler.jsonc`: the static site in `public/`,
+  with `worker/index.js` sending www, http and non-slash URLs to https://missouriinformation.com and marking the
+  workers.dev preview noindex. Add the custom-domain routes in `wrangler.jsonc` once the domain is a zone in Cloudflare.
+- **Apache (VPS):** point the document root at `public/`. `public/.htaccess` handles https/www redirects and caching.
+- **IndexNow:** the key file is `public/b7e2c94f1a3d4e8f9c6a2d5b8e1f4a7c.txt`.
