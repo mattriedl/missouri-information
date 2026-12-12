@@ -27,6 +27,12 @@ No dependencies beyond Python 3.
 | `build/sources/` | Raw data: Census (2010/2020, Vintage 2024, ZCTA relationship file), NCES schools, Wikidata, Wikipedia text, Commons photos |
 | `build/data/` | Assembled data, county boundaries, `lastmod.json` (the date each page last changed, for the sitemap) |
 
+## Blog
+
+Articles live in `build/data/blog_articles.json` (metadata) and `build/blog_content/<slug>.html` (body); `build/blog.py`
+builds `/blog/` and links articles from city pages and guides. A scheduled task publishes one researched article twice a week.
+Rules: `docs/blog/WRITING-GUIDE.md`. Keyword backlog (OpenSEO research): `docs/blog/topics.md`. Gate: `python3 build/check_blog.py <slug>`.
+
 ## Data refresh
 
 The build container can't reach census.gov, NCES or Wikimedia, so all downloads run in the
