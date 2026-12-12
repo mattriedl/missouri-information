@@ -20,6 +20,7 @@ HOME_CSS = (
     '.hm-hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px;align-items:center;padding-bottom:28px}'
     '.hm-hero h1{color:#fff;font-size:clamp(2rem,5vw,3.3rem);font-weight:800;letter-spacing:-.01em;text-shadow:0 2px 12px rgba(0,0,0,.35)}'
     '.hm-eye{font:700 .8rem var(--head);text-transform:uppercase;letter-spacing:.18em;color:#f2c879;margin-bottom:14px}'
+    '@media(max-width:480px){.hm-eye{font-size:.7rem;letter-spacing:.1em}}'
     '.hm-sub{font:400 clamp(1rem,2vw,1.18rem)/1.55 var(--head);color:#eadfd6;margin:16px 0 0;max-width:38em}'
     '.hm-cta{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 0}'
     '.hm-cta a{display:inline-block;padding:12px 24px;border-radius:999px;font:700 1rem var(--head);text-decoration:none;transition:transform .15s,background .15s}'
