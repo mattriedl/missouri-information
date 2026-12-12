@@ -55,12 +55,16 @@ if not have('census_raw.json'):
         p['ALAND_SQMI'] = p.get('ALAND_SQMI') or str(round(int(p['ALAND']) / 2589988.11, 3))
         p['AWATER_SQMI'] = p.get('AWATER_SQMI') or str(round(int(p['AWATER']) / 2589988.11, 3))
     out = {'places': places, 'pop20': {}, 'pop10': {}, 'est': {}, 'place_county': {}}
+    def api(url):
+        for i in range(4):
+            d = get(url)
+            try: return json.loads(d)[1:]
+            except Exception: print('  Census API answered:', (d or b'')[:300], flush=True); time.sleep(20)
+        sys.exit('Census API failed: ' + url)
     for geo in ('place', 'county'):
-        d = get(f'https://api.census.gov/data/2020/dec/pl?get=NAME,P1_001N&for={geo}:*&in=state:{ST}')
-        for r in json.loads(d)[1:]:
+        for r in api(f'https://api.census.gov/data/2020/dec/pl?get=NAME,P1_001N&for={geo}:*&in=state:{ST}'):
             out['pop20'][ST + r[-1]] = [int(r[1]), r[0]]
-        d = get(f'https://api.census.gov/data/2010/dec/sf1?get=NAME,P001001&for={geo}:*&in=state:{ST}')
-        for r in json.loads(d)[1:]:
+        for r in api(f'https://api.census.gov/data/2010/dec/sf1?get=NAME,P001001&for={geo}:*&in=state:{ST}'):
             out['pop10'][ST + r[-1]] = [int(r[1]), r[0]]
     est = get(f'https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/cities/totals/sub-est2024_{ST}.csv')
     for r in csv.DictReader(io.StringIO(est.decode('latin-1'))):
