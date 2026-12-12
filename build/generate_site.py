@@ -27,10 +27,10 @@ CITY_POSTS = blog.city_posts(ARTS)
 BASE_URL = 'https://missouriinformation.com'
 SITE_NAME = 'Missouri Information'
 CONTACT_EMAIL = 'contact@missouriinformation.com'
-# Analytics: not set up yet. When Matt sends the Missouri GA4 / Tag Manager IDs, put them here and rebuild;
-# the snippet is added to every page only when GTM_ID is set (GA4 is configured inside the GTM container).
-ANALYTICS_ID = ''   # GA4 measurement ID, e.g. G-XXXXXXXXXX
-GTM_ID       = ''   # Google Tag Manager container, e.g. GTM-XXXXXXX
+# Analytics: Matt's Missouri Tag Manager container and GA4 property (sent Dec 12, 2026).
+# The snippet goes on every page; GA4 is configured inside the GTM container.
+ANALYTICS_ID = 'G-WBJLDR2WH4'   # GA4 property, configured inside the Tag Manager container below
+GTM_ID       = 'GTM-WL9CM57Z'   # Google Tag Manager container (loads GA4 G-WBJLDR2WH4); snippet as supplied by Matt
 GTM_HEAD     = (f'<script async src="https://www.googletagmanager.com/gtm.js?id={GTM_ID}"></script>'
                 '<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag(\'js\', new Date());</script>') if GTM_ID else ''
 INDEXNOW_KEY = 'b7e2c94f1a3d4e8f9c6a2d5b8e1f4a7c'   # IndexNow key file served at /<key>.txt
