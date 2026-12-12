@@ -44,8 +44,21 @@ GEO_NAME = {k['fips']: k['name'] for k in geo}          # 29510 -> 'St. Louis Ci
 GAZ_NAME = {r['NAME']: GEO_NAME[r['GEOID']] for r in cgaz}  # 'Adair County' -> 'Adair', 'St. Louis city' -> 'St. Louis City'
 
 KIND = {'25': 'city', '43': 'town', '47': 'village'}
-WEBSITE_FIX = {'St. Louis': 'https://www.stlouis-mo.gov/'}   # Wikidata lists a business group's site for the city
-COUNTY_SITE_FIX = {'St. Louis City': 'https://www.stlouis-mo.gov/', 'St. Louis': 'https://stlouiscountymo.gov/'}
+# Wikidata fixes. '' drops a site that the link check found dead (Dec 2026); a URL replaces it.
+WEBSITE_FIX = {
+    'St. Louis': 'https://www.stlouis-mo.gov/',   # Wikidata lists a business group's site for the city
+    'Kearney': 'https://www.kearneymo.us/', 'Washington': 'https://www.washmo.gov/',
+    'Crestwood': 'https://www.cityofcrestwood.org/', 'West Plains': 'https://westplains.gov/',
+    **{n: '' for n in ('Adrian', 'Bethel', 'Brookfield', 'Butler', 'Charlack', 'Deepwater', 'Forsyth',
+                       'Hallsville', 'Iron Mountain Lake', 'Kinloch', 'Laurie', 'Lilbourn', 'Monett',
+                       'Northwoods', 'Oakland', 'Palmyra', 'Paris', 'Seligman', 'St. James', 'Twin Oaks',
+                       'Wood Heights')},
+}
+COUNTY_SITE_FIX = {
+    'St. Louis City': 'https://www.stlouis-mo.gov/', 'St. Louis': 'https://stlouiscountymo.gov/',
+    'Christian': 'https://www.christiancountymo.gov/', 'Warren': 'https://warrencountymo.org/',
+    **{n: '' for n in ('Miller', 'Texas', 'Lewis', 'Wright', 'Putnam')},
+}
 
 
 def inside(lon, lat, ring):

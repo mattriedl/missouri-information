@@ -218,7 +218,7 @@ def missouri(c):
             + faq_html + _src(c, [('U.S. Census Bureau: 2020 Census and Vintage 2024 estimates', 'https://www.census.gov/'),
                                   ('Missouri Secretary of State: Official Manual, state symbols', 'https://www.sos.mo.gov/symbols'),
                                   ('Missouri Department of Conservation', 'https://mdc.mo.gov/'),
-                                  ('USDA Forest Service: Mark Twain National Forest', 'https://www.fs.usda.gov/mtnf')]) + '</div>')
+                                  ('USDA Forest Service: Mark Twain National Forest', 'https://www.fs.usda.gov/r09/marktwain')]) + '</div>')
     desc = c['fit_desc']('Missouri facts: statehood in 1821, capital Jefferson City, population, counties, geography, time zone, area codes and state symbols, with sources.', 'A quick reference.')
     state_ld = {'@context': 'https://schema.org', '@type': 'State', 'name': 'Missouri', 'url': c['BASE_URL'] + '/missouri/', 'description': desc,
                 'alternateName': ['The Show-Me State'], 'containedInPlace': {'@type': 'Country', 'name': 'United States'}}
