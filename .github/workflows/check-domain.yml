@@ -16,3 +16,16 @@ jobs:
             echo "-- HTTP"
             curl -sS -o /dev/null -m 20 -D - "http://$h/" | head -10 || true
           done
+      - name: Key pages on the live site
+        run: |
+          B=https://missouriinformation.com
+          for p in / /missouri/ /moving-to-missouri/ /visiting-missouri/ /cities/ /cities/branson/ /cities/st-louis/ /counties/ /counties/st-louis-city/ /regions/ /robots.txt /sitemap.xml /index.html /cities/branson /no-such-page/; do
+            out=$(curl -s -o /tmp/body -m 20 -w "%{http_code} %{redirect_url}" "$B$p")
+            robots=$(curl -sI -m 20 "$B$p" | grep -i '^x-robots-tag' | tr -d '\r')
+            gtm=$(grep -c "GTM-WL9CM57Z" /tmp/body)
+            canon=$(grep -o '<link rel="canonical" href="[^"]*"' /tmp/body | head -1)
+            echo "$p -> $out | gtm=$gtm | $robots | $canon"
+          done
+          echo "-- robots.txt"; curl -s -m 20 $B/robots.txt
+          echo "-- sitemap URLs: $(curl -s -m 20 $B/sitemap.xml | grep -c '<loc>')"
+          echo "-- www redirect: $(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' https://www.missouriinformation.com/cities/branson/)"
