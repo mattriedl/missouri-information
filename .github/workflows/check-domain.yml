@@ -6,16 +6,24 @@ jobs:
   domain:
     runs-on: ubuntu-latest
     steps:
-      - name: DNS and HTTP for the site's hostnames
+      - name: DNS, certificate and HTTP for the site's hostnames
         run: |
-          for h in missouriinformation.com www.missouriinformation.com; do
+          set +e
+          echo "=== Registry delegation (.com servers)"
+          dig +norec NS missouriinformation.com @a.gtld-servers.net | grep -A3 "AUTHORITY SECTION"
+          dig +norec NS tennesseeinformation.com @a.gtld-servers.net | grep -A3 "AUTHORITY SECTION"
+          for h in missouriinformation.com www.missouriinformation.com tennesseeinformation.com; do
             echo "=== $h"
-            for t in NS A AAAA CNAME; do echo "-- $t"; dig +short $t $h @1.1.1.1; done
-            echo "-- HTTPS"
-            curl -sS -o /dev/null -m 20 -D - "https://$h/" | head -15 || true
-            echo "-- HTTP"
-            curl -sS -o /dev/null -m 20 -D - "http://$h/" | head -10 || true
+            for r in 1.1.1.1 8.8.8.8 9.9.9.9 208.67.222.222; do
+              echo "-- A via $r: $(dig +short A $h @$r | tr '\n' ' ') | status: $(dig A $h @$r | grep -o 'status: [A-Z]*')"
+            done
+            echo "-- AAAA via 8.8.8.8: $(dig +short AAAA $h @8.8.8.8 | tr '\n' ' ')"
+            echo "-- certificate:"; echo | openssl s_client -connect $h:443 -servername $h 2>/dev/null | openssl x509 -noout -subject -issuer -dates -ext subjectAltName 2>/dev/null
+            echo "-- HTTPS: $(curl -sS -o /dev/null -m 20 -w '%{http_code} %{redirect_url}' https://$h/ 2>&1)"
+            echo "-- HTTP:  $(curl -sS -o /dev/null -m 20 -w '%{http_code} %{redirect_url}' http://$h/ 2>&1)"
           done
+          echo "=== SOA (negative-cache time is the last number)"
+          dig +short SOA missouriinformation.com @1.1.1.1
       - name: Key pages on the live site
         run: |
           set +e
