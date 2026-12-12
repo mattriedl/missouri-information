@@ -18,11 +18,12 @@ jobs:
           done
       - name: Key pages on the live site
         run: |
+          set +e
           B=https://missouriinformation.com
-          for p in / /missouri/ /moving-to-missouri/ /visiting-missouri/ /cities/ /cities/branson/ /cities/st-louis/ /counties/ /counties/st-louis-city/ /regions/ /robots.txt /sitemap.xml /index.html /cities/branson /no-such-page/; do
+          for p in / /missouri/ /moving-to-missouri/ /visit-missouri/ /missouri-zip-codes/ /missouri-area-codes/ /cities/ /cities/branson/ /cities/st-louis/ /counties/ /counties/st-louis-city/ /regions/ /robots.txt /sitemap.xml /index.html /cities/branson /no-such-page/; do
             out=$(curl -s -o /tmp/body -m 20 -w "%{http_code} %{redirect_url}" "$B$p")
             robots=$(curl -sI -m 20 "$B$p" | grep -i '^x-robots-tag' | tr -d '\r')
-            gtm=$(grep -c "GTM-WL9CM57Z" /tmp/body)
+            gtm=$(grep -c "GTM-WL9CM57Z" /tmp/body || true)
             canon=$(grep -o '<link rel="canonical" href="[^"]*"' /tmp/body | head -1)
             echo "$p -> $out | gtm=$gtm | $robots | $canon"
           done
