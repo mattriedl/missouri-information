@@ -47,7 +47,7 @@ p{margin:0 0 1rem}
 .crumbs [aria-current]{color:#fff}
 .crumbs span[aria-hidden]{opacity:.5;margin:0 4px}
 .pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.pills span{font:600 .85rem/1 var(--head);background:rgba(179,38,58,.4);border:1px solid rgba(242,200,121,.45);color:#fff;padding:7px 13px;border-radius:999px}
+.pills span{font:600 .85rem/1 var(--head);background:rgba(179,38,58,.88);border:1px solid rgba(242,200,121,.5);color:#fff;padding:7px 13px;border-radius:999px}
 .ridges{display:block;width:100%;height:clamp(70px,11vw,150px);margin-top:-10px}
 
 /* page layout with table of contents */

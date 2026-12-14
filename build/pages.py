@@ -16,7 +16,7 @@ def _est(c):
 
 HOME_CSS = (
     '.hm-hero{position:relative;overflow:hidden;color:#fff;padding:64px 0 0;'
-    'background:radial-gradient(ellipse at 78% 18%,rgba(242,200,121,.30),transparent 55%),linear-gradient(160deg,#0d2643 0%,#153b66 45%,#2a5c8f 100%)}'
+    'background:radial-gradient(ellipse at 78% 18%,rgba(88,150,214,.38),transparent 55%),linear-gradient(160deg,#0d2643 0%,#153b66 45%,#2a5c8f 100%)}'
     '.hm-hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px;align-items:center;padding-bottom:28px}'
     '.hm-hero h1{color:#fff;font-size:clamp(2rem,5vw,3.3rem);font-weight:800;letter-spacing:-.01em;text-shadow:0 2px 12px rgba(0,0,0,.35)}'
     '.hm-eye{font:700 .8rem var(--head);text-transform:uppercase;letter-spacing:.18em;color:#f2c879;margin-bottom:14px}'
