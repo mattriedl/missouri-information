@@ -105,6 +105,25 @@ def year(v):
 def clean_name(n): return re.sub(r' (city|town|village|CDP)$', '', n)
 
 
+
+# Elevation (Dec 2026 fact check): wd.json keeps Wikidata's number without its unit, and some places are
+# recorded in feet, others in metres. build/fetch_elev.py saves each value with its unit, plus the USGS ground
+# elevation at the place's map point. Use Wikidata's figure when it is within 300 ft of USGS, otherwise USGS.
+_ELEV = json.load(open(os.path.join(SRC, 'elev_check.json'))) if os.path.exists(os.path.join(SRC, 'elev_check.json')) else {}
+ELEV_LOG = {'wikidata': 0, 'usgs': 0, 'none': 0}
+
+
+def pick_elev(geoid):
+    r = _ELEV.get(geoid) or {}
+    wd, ref = r.get('wd_ft'), r.get('usgs_wd_ft') if r.get('usgs_wd_ft') is not None else r.get('usgs_census_ft')
+    if wd is not None and (ref is None or abs(wd - ref) <= 300):
+        ELEV_LOG['wikidata'] += 1; return wd
+    if ref is not None:
+        if wd is not None: print(f"  elevation: {r.get('name')} Wikidata {wd} ft vs USGS {ref} ft, using USGS")
+        ELEV_LOG['usgs'] += 1; return ref
+    ELEV_LOG['none'] += 1; return None
+
+
 places = []
 for p in raw['places']:
     g = p['GEOID']; gn = str(int(p['ANSICODE']))
@@ -128,7 +147,7 @@ for p in raw['places']:
         'pop2020': pop20, 'pop2010': pop10, 'change': change, 'est2024': est,
         'land_sqmi': float(p['ALAND_SQMI']), 'water_sqmi': float(p['AWATER_SQMI'] or 0), 'lat': lat, 'lon': lon,
         'incorporated': year(item.get('inception')) if inc else '',
-        'elev_ft': round(float(item['elev']) * 3.28084) if item.get('elev') else None,
+        'elev_ft': pick_elev(g),
         'website': WEBSITE_FIX.get(name, item.get('website', '') if inc else ''), 'wiki_url': art or '',   # CDP sites are neighborhood groups, not governments
         'summary': w.get('extract') or '', 'image': img, 'image_file': imgfile,
         'photos': images.get(gn, []), 'tz_override': None,
@@ -152,7 +171,7 @@ for r in cgaz:
     counties.append({
         'name': name, 'geoid': g, 'pop2020': pops.get(g, [0])[0], 'est2024': raw['est'].get(g, [None])[0],
         'land_sqmi': float(r['ALAND_SQMI']), 'lat': float(r['INTPTLAT']), 'lon': float(r['INTPTLONG']),
-        'est': year(item.get('inception')) or ('1876' if g == '29510' else ''), 'seat': 'St. Louis' if g == '29510' else item.get('seatLabel', ''),
+        'est': '1876' if g == '29510' else year(item.get('inception')), 'seat': 'St. Louis' if g == '29510' else item.get('seatLabel', ''),
         'website': COUNTY_SITE_FIX.get(name, item.get('website', '')), 'wiki_url': art or '', 'summary': w.get('extract') or '', 'image': img, 'image_file': imgfile,
     })
 CFIPS = {c['name']: c['geoid'] for c in counties}
@@ -198,3 +217,4 @@ if not os.path.exists(os.path.join(DATA, 'gallery_curated.json')): dump('gallery
 print(f'{len(places)} places ({sum(p["type"] == "city" for p in places)} incorporated), {len(counties)} counties, '
       f'{len(place_zips)} places with ZIPs, {len(schools)} schools; {sum(1 for p in places if p["summary"])} summaries, '
       f'{sum(1 for p in places if p["photos"])} with photos')
+print(f"elevations: {ELEV_LOG['wikidata']} from Wikidata, {ELEV_LOG['usgs']} from USGS, {ELEV_LOG['none']} without a figure")

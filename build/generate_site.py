@@ -579,7 +579,7 @@ def place_page(p):
     rows.append(('Land area', f"{p['land_sqmi']:,.1f} sq mi"))
     if p['land_sqmi'] > 0: rows.append(('Density', f"{p['pop2020'] / p['land_sqmi']:,.0f} people per sq mi"))
     if p.get('elev_ft'): rows.append(('Elevation', f"{n(p['elev_ft'])} ft"))
-    if p.get('incorporated'): rows.append(('Incorporated', e(p['incorporated'])))
+    # Wikidata 'inception' mixes founding and incorporation dates, so no year is shown here.
     if zl: rows.append(('ZIP code' if len(zl) == 1 else 'ZIP codes', ', '.join(zl[:14]) + (f' and {len(zl) - 14} more' if len(zl) > 14 else '')))
     ac = area_codes(cty)
     rows.append(('Area code' if len(ac) == 1 else 'Area codes', area_text(ac) + ' (<a href="/missouri-area-codes/">Missouri area codes</a>)'))
