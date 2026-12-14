@@ -1101,6 +1101,7 @@
   "name": "Blue Summit CDP",
   "qid": "Q3471750",
   "usgs_census_ft": 895,
+  "usgs_wd_ft": 900,
   "wd_amount": 273.0,
   "wd_ft": 896,
   "wd_lat": 39.087,
@@ -1111,6 +1112,7 @@
   "name": "Blythedale village",
   "qid": "Q2541544",
   "usgs_census_ft": 1075,
+  "usgs_wd_ft": 1077,
   "wd_amount": 328.0,
   "wd_ft": 1076,
   "wd_lat": 40.4753,
@@ -1121,6 +1123,7 @@
   "name": "Bogard city",
   "qid": "Q936093",
   "usgs_census_ft": 866,
+  "usgs_wd_ft": 863,
   "wd_amount": 263.0,
   "wd_ft": 863,
   "wd_lat": 39.4569,
@@ -1131,6 +1134,7 @@
   "name": "Bolckow city",
   "qid": "Q962005",
   "usgs_census_ft": 952,
+  "usgs_wd_ft": 952,
   "wd_amount": 290.0,
   "wd_ft": 951,
   "wd_lat": 40.113611111111,
@@ -2887,6 +2891,7 @@
   "name": "Des Peres city",
   "qid": "Q960849",
   "usgs_census_ft": 630,
+  "usgs_wd_ft": 582,
   "wd_amount": 186.0,
   "wd_ft": 610,
   "wd_lat": 38.5961,
@@ -3154,6 +3159,7 @@
   "name": "Edinburg CDP",
   "qid": "Q5338122",
   "usgs_census_ft": 957,
+  "usgs_wd_ft": 962,
   "wd_lat": 40.0813,
   "wd_lon": -93.693611111111
  },
@@ -5868,6 +5874,7 @@
   "name": "Lake Lotawana city",
   "qid": "Q953050",
   "usgs_census_ft": 993,
+  "usgs_wd_ft": 964,
   "wd_amount": 273.0,
   "wd_ft": 896,
   "wd_lat": 38.9267,
@@ -6395,6 +6402,7 @@
  "2943346": {
   "name": "Lithium CDP",
   "qid": "Q3316532",
+  "usgs_census_ft": 388,
   "usgs_wd_ft": 385,
   "wd_amount": 116.0,
   "wd_ft": 381,
@@ -6405,6 +6413,7 @@
  "2943454": {
   "name": "Livonia village",
   "qid": "Q2086455",
+  "usgs_census_ft": 831,
   "usgs_wd_ft": 829,
   "wd_amount": 254.0,
   "wd_ft": 833,
@@ -6415,6 +6424,7 @@
  "2943468": {
   "name": "Loch Lloyd village",
   "qid": "Q6664949",
+  "usgs_census_ft": 937,
   "usgs_wd_ft": 1001,
   "wd_amount": 994.0,
   "wd_ft": 994,
@@ -6425,6 +6435,7 @@
  "2943472": {
   "name": "Lock Springs village",
   "qid": "Q2486696",
+  "usgs_census_ft": 735,
   "usgs_wd_ft": 731,
   "wd_amount": 220.0,
   "wd_ft": 722,
@@ -6435,6 +6446,7 @@
  "2943490": {
   "name": "Lockwood city",
   "qid": "Q953163",
+  "usgs_census_ft": 1081,
   "usgs_wd_ft": 1088,
   "wd_amount": 331.0,
   "wd_ft": 1086,
@@ -6445,6 +6457,7 @@
  "2943652": {
   "name": "Lohman city",
   "qid": "Q957655",
+  "usgs_census_ft": 676,
   "usgs_wd_ft": 686,
   "wd_amount": 204.0,
   "wd_ft": 669,
@@ -6455,6 +6468,7 @@
  "2943672": {
   "name": "Loma Linda town",
   "qid": "Q954654",
+  "usgs_census_ft": 1012,
   "usgs_wd_ft": 983,
   "wd_amount": 313.0,
   "wd_ft": 1027,
@@ -6465,6 +6479,7 @@
  "2943760": {
   "name": "Lone Jack city",
   "qid": "Q962661",
+  "usgs_census_ft": 1000,
   "usgs_wd_ft": 1022,
   "wd_amount": 310.0,
   "wd_ft": 1017,
@@ -6475,6 +6490,7 @@
  "2943940": {
   "name": "Longtown town",
   "qid": "Q958819",
+  "usgs_census_ft": 656,
   "usgs_wd_ft": 656,
   "wd_amount": 197.0,
   "wd_ft": 646,
@@ -6485,6 +6501,7 @@
  "2944156": {
   "name": "Louisburg village",
   "qid": "Q2398222",
+  "usgs_census_ft": 1157,
   "usgs_wd_ft": 1169,
   "wd_amount": 358.0,
   "wd_ft": 1175,
@@ -6495,6 +6512,7 @@
  "2944174": {
   "name": "Louisiana city",
   "qid": "Q773345",
+  "usgs_census_ft": 492,
   "usgs_wd_ft": 496,
   "wd_amount": 148.0,
   "wd_ft": 486,
@@ -6505,6 +6523,7 @@
  "2944282": {
   "name": "Lowry City city",
   "qid": "Q952615",
+  "usgs_census_ft": 877,
   "usgs_wd_ft": 877,
   "wd_amount": 266.0,
   "wd_ft": 873,
@@ -6515,6 +6534,7 @@
  "2944372": {
   "name": "Lucerne village",
   "qid": "Q961598",
+  "usgs_census_ft": 976,
   "usgs_wd_ft": 956,
   "wd_amount": 296.0,
   "wd_ft": 971,
@@ -6525,6 +6545,7 @@
  "2944390": {
   "name": "Ludlow town",
   "qid": "Q954724",
+  "usgs_census_ft": 751,
   "usgs_wd_ft": 747,
   "wd_amount": 227.0,
   "wd_ft": 745,
@@ -6535,6 +6556,7 @@
  "2944498": {
   "name": "Lupus town",
   "qid": "Q960835",
+  "usgs_census_ft": 576,
   "usgs_wd_ft": 576,
   "wd_amount": 176.0,
   "wd_ft": 577,
@@ -6545,6 +6567,7 @@
  "2944516": {
   "name": "Luray village",
   "qid": "Q2480840",
+  "usgs_census_ft": 723,
   "usgs_wd_ft": 719,
   "wd_amount": 226.0,
   "wd_ft": 741,
@@ -6555,6 +6578,7 @@
  "2944768": {
   "name": "McBaine town",
   "qid": "Q963680",
+  "usgs_census_ft": 576,
   "usgs_wd_ft": 575,
   "wd_amount": 173.0,
   "wd_ft": 568,
@@ -6565,6 +6589,7 @@
  "2944829": {
   "name": "McCord Bend village",
   "qid": "Q2053201",
+  "usgs_census_ft": 998,
   "usgs_wd_ft": 985,
   "wd_amount": 295.0,
   "wd_ft": 968,
@@ -6575,6 +6600,7 @@
  "2945020": {
   "name": "McFall city",
   "qid": "Q967950",
+  "usgs_census_ft": 985,
   "usgs_wd_ft": 988,
   "wd_amount": 304.0,
   "wd_ft": 997,
@@ -6585,6 +6611,7 @@
  "2945200": {
   "name": "McKittrick town",
   "qid": "Q965282",
+  "usgs_census_ft": 587,
   "usgs_wd_ft": 515,
   "wd_amount": 158.0,
   "wd_ft": 518,
@@ -6595,6 +6622,7 @@
  "2945218": {
   "name": "Macks Creek CDP",
   "qid": "Q962608",
+  "usgs_census_ft": 895,
   "usgs_wd_ft": 878,
   "wd_amount": 268.0,
   "wd_ft": 879,
@@ -6605,6 +6633,7 @@
  "2945326": {
   "name": "Macon city",
   "qid": "Q967361",
+  "usgs_census_ft": 859,
   "usgs_wd_ft": 846,
   "wd_amount": 265.0,
   "wd_ft": 869,
@@ -6615,6 +6644,7 @@
  "2945470": {
   "name": "Madison city",
   "qid": "Q961835",
+  "usgs_census_ft": 789,
   "usgs_wd_ft": 804,
   "wd_amount": 244.0,
   "wd_ft": 801,
@@ -6625,6 +6655,7 @@
  "2945596": {
   "name": "Maitland city",
   "qid": "Q953818",
+  "usgs_census_ft": 941,
   "usgs_wd_ft": 946,
   "wd_amount": 288.0,
   "wd_ft": 945,
@@ -6635,6 +6666,7 @@
  "2945614": {
   "name": "Malden city",
   "qid": "Q954015",
+  "usgs_census_ft": 293,
   "usgs_wd_ft": 292,
   "wd_amount": 89.0,
   "wd_ft": 292,
@@ -6645,6 +6677,7 @@
  "2945632": {
   "name": "Malta Bend town",
   "qid": "Q541224",
+  "usgs_census_ft": 700,
   "usgs_wd_ft": 689,
   "wd_amount": 213.0,
   "wd_ft": 699,
@@ -6655,6 +6688,7 @@
  "2945668": {
   "name": "Manchester city",
   "qid": "Q955441",
+  "usgs_census_ft": 603,
   "usgs_wd_ft": 621,
   "wd_amount": 176.0,
   "wd_ft": 577,
@@ -6665,6 +6699,7 @@
  "2945740": {
   "name": "Mansfield city",
   "qid": "Q966074",
+  "usgs_census_ft": 1445,
   "usgs_wd_ft": 1484,
   "wd_amount": 452.0,
   "wd_ft": 1483,
@@ -6675,6 +6710,7 @@
  "2945830": {
   "name": "Maplewood city",
   "qid": "Q953462",
+  "usgs_census_ft": 520,
   "usgs_wd_ft": 524,
   "wd_amount": 154.0,
   "wd_ft": 505,
@@ -6685,6 +6721,7 @@
  "2945848": {
   "name": "Marble Hill city",
   "qid": "Q970304",
+  "usgs_census_ft": 415,
   "usgs_wd_ft": 414,
   "wd_amount": 149.0,
   "wd_ft": 489,
@@ -6695,6 +6732,7 @@
  "2945866": {
   "name": "Marceline city",
   "qid": "Q947880",
+  "usgs_census_ft": 865,
   "usgs_wd_ft": 840,
   "wd_amount": 263.0,
   "wd_ft": 863,
@@ -6705,6 +6743,7 @@
  "2946172": {
   "name": "Marionville city",
   "qid": "Q965440",
+  "usgs_census_ft": 1362,
   "usgs_wd_ft": 1375,
   "wd_amount": 416.0,
   "wd_ft": 1365,
@@ -6715,6 +6754,7 @@
  "2946208": {
   "name": "Marlborough village",
   "qid": "Q2432902",
+  "usgs_census_ft": 534,
   "usgs_wd_ft": 507,
   "wd_amount": 164.0,
   "wd_ft": 538,
@@ -6725,6 +6765,7 @@
  "2946244": {
   "name": "Marquand city",
   "qid": "Q953711",
+  "usgs_census_ft": 574,
   "usgs_wd_ft": 564,
   "wd_amount": 175.0,
   "wd_ft": 574,
@@ -6735,6 +6776,7 @@
  "2946316": {
   "name": "Marshall city",
   "qid": "Q954882",
+  "usgs_census_ft": 776,
   "usgs_wd_ft": 761,
   "wd_amount": 233.0,
   "wd_ft": 764,
@@ -6745,6 +6787,7 @@
  "2946388": {
   "name": "Marshfield city",
   "qid": "Q963309",
+  "usgs_census_ft": 1465,
   "usgs_wd_ft": 1490,
   "wd_amount": 455.0,
   "wd_ft": 1493,
@@ -6755,6 +6798,7 @@
  "2946406": {
   "name": "Marston city",
   "qid": "Q964940",
+  "usgs_census_ft": 292,
   "usgs_wd_ft": 291,
   "wd_amount": 89.0,
   "wd_ft": 292,
@@ -6765,6 +6809,7 @@
  "2946424": {
   "name": "Marthasville city",
   "qid": "Q964448",
+  "usgs_census_ft": 536,
   "usgs_wd_ft": 498,
   "wd_amount": 171.0,
   "wd_ft": 561,
@@ -6775,6 +6820,7 @@
  "2946460": {
   "name": "Martinsburg town",
   "qid": "Q954803",
+  "usgs_census_ft": 802,
   "usgs_wd_ft": 802,
   "wd_amount": 247.0,
   "wd_ft": 810,
@@ -6785,6 +6831,7 @@
  "2946586": {
   "name": "Maryland Heights city",
   "qid": "Q606594",
+  "usgs_census_ft": 605,
   "usgs_wd_ft": 526,
   "wd_amount": 161.0,
   "wd_ft": 528,
@@ -6795,6 +6842,7 @@
  "2946640": {
   "name": "Maryville city",
   "qid": "Q957284",
+  "usgs_census_ft": 1106,
   "usgs_wd_ft": 1133,
   "wd_amount": 351.0,
   "wd_ft": 1152,
@@ -6805,6 +6853,7 @@
  "2946730": {
   "name": "Matthews city",
   "qid": "Q970316",
+  "usgs_census_ft": 311,
   "usgs_wd_ft": 312,
   "wd_amount": 95.0,
   "wd_ft": 312,
@@ -6815,6 +6864,7 @@
  "2946946": {
   "name": "Maysville city",
   "qid": "Q953104",
+  "usgs_census_ft": 949,
   "usgs_wd_ft": 940,
   "wd_amount": 296.0,
   "wd_ft": 971,
@@ -6825,6 +6875,7 @@
  "2946964": {
   "name": "Mayview city",
   "qid": "Q965405",
+  "usgs_census_ft": 886,
   "usgs_wd_ft": 884,
   "wd_amount": 274.0,
   "wd_ft": 899,
@@ -6835,6 +6886,7 @@
  "2947036": {
   "name": "Meadville city",
   "qid": "Q965536",
+  "usgs_census_ft": 764,
   "usgs_wd_ft": 754,
   "wd_amount": 219.0,
   "wd_ft": 719,
@@ -6845,6 +6897,7 @@
  "2947144": {
   "name": "Medill CDP",
   "qid": "Q27984521",
+  "usgs_census_ft": 703,
   "usgs_wd_ft": 710,
   "wd_amount": 216.0,
   "wd_ft": 709,
@@ -6855,6 +6908,7 @@
  "2947180": {
   "name": "Mehlville CDP",
   "qid": "Q956121",
+  "usgs_census_ft": 593,
   "usgs_wd_ft": 557,
   "wd_amount": 194.0,
   "wd_ft": 636,
@@ -6865,6 +6919,7 @@
  "2947270": {
   "name": "Memphis city",
   "qid": "Q962034",
+  "usgs_census_ft": 773,
   "usgs_wd_ft": 775,
   "wd_amount": 244.0,
   "wd_ft": 801,
@@ -6875,6 +6930,7 @@
  "2947288": {
   "name": "Mendon city",
   "qid": "Q958540",
+  "usgs_census_ft": 707,
   "usgs_wd_ft": 705,
   "wd_amount": 215.0,
   "wd_ft": 705,
@@ -6885,6 +6941,7 @@
  "2947486": {
   "name": "Mercer town",
   "qid": "Q954407",
+  "usgs_census_ft": 1082,
   "usgs_wd_ft": 1077,
   "wd_amount": 328.0,
   "wd_ft": 1076,
@@ -6895,6 +6952,7 @@
  "2947520": {
   "name": "Merriam Woods city",
   "qid": "Q1890725",
+  "usgs_census_ft": 949,
   "usgs_wd_ft": 941,
   "wd_amount": 264.0,
   "wd_ft": 866,
@@ -6905,6 +6963,7 @@
  "2947540": {
   "name": "Merwin village",
   "qid": "Q2543454",
+  "usgs_census_ft": 899,
   "usgs_wd_ft": 891,
   "wd_amount": 274.0,
   "wd_ft": 899,
@@ -6915,6 +6974,7 @@
  "2947594": {
   "name": "Meta city",
   "qid": "Q966170",
+  "usgs_census_ft": 637,
   "usgs_wd_ft": 605,
   "wd_amount": 197.0,
   "wd_ft": 646,
@@ -6925,6 +6985,7 @@
  "2947612": {
   "name": "Metz town",
   "qid": "Q957027",
+  "usgs_census_ft": 782,
   "usgs_wd_ft": 784,
   "wd_amount": 240.0,
   "wd_ft": 787,
@@ -6935,6 +6996,7 @@
  "2947648": {
   "name": "Mexico city",
   "qid": "Q178652",
+  "usgs_census_ft": 757,
   "usgs_wd_ft": 800,
   "wd_amount": 244.0,
   "wd_ft": 801,
@@ -6945,6 +7007,7 @@
  "2947684": {
   "name": "Miami city",
   "qid": "Q966585",
+  "usgs_census_ft": 746,
   "usgs_wd_ft": 732,
   "wd_amount": 238.0,
   "wd_ft": 781,
@@ -6955,6 +7018,7 @@
  "2947846": {
   "name": "Middle Grove CDP",
   "qid": "Q14704439",
+  "usgs_census_ft": 814,
   "usgs_wd_ft": 798,
   "wd_amount": 246.0,
   "wd_ft": 807,
@@ -6965,6 +7029,7 @@
  "2947900": {
   "name": "Middletown town",
   "qid": "Q962920",
+  "usgs_census_ft": 704,
   "usgs_wd_ft": 689,
   "wd_amount": 208.0,
   "wd_ft": 682,
@@ -6975,6 +7040,7 @@
  "2948062": {
   "name": "Milan city",
   "qid": "Q965421",
+  "usgs_census_ft": 962,
   "usgs_wd_ft": 952,
   "wd_amount": 297.0,
   "wd_ft": 974,
@@ -6985,6 +7051,7 @@
  "2948098": {
   "name": "Milford village",
   "qid": "Q3300225",
+  "usgs_census_ft": 921,
   "usgs_wd_ft": 923,
   "wd_amount": 281.0,
   "wd_ft": 922,
@@ -6995,6 +7062,7 @@
  "2948134": {
   "name": "Millard village",
   "qid": "Q2721388",
+  "usgs_census_ft": 968,
   "usgs_wd_ft": 969,
   "wd_amount": 293.0,
   "wd_ft": 961,
@@ -7005,6 +7073,7 @@
  "2948242": {
   "name": "Miller city",
   "qid": "Q953852",
+  "usgs_census_ft": 1294,
   "usgs_wd_ft": 1293,
   "wd_amount": 397.0,
   "wd_ft": 1302,
@@ -7015,6 +7084,7 @@
  "2948350": {
   "name": "Millersville CDP",
   "qid": "Q6859391",
+  "usgs_census_ft": 494,
   "usgs_wd_ft": 455,
   "wd_amount": 151.0,
   "wd_ft": 495,
@@ -7025,6 +7095,7 @@
  "2948386": {
   "name": "Mill Spring village",
   "qid": "Q2098063",
+  "usgs_census_ft": 461,
   "usgs_wd_ft": 440,
   "wd_amount": 133.0,
   "wd_ft": 436,
@@ -7035,6 +7106,7 @@
  "2948476": {
   "name": "Milo village",
   "qid": "Q389015",
+  "usgs_census_ft": 876,
   "usgs_wd_ft": 877,
   "wd_amount": 268.0,
   "wd_ft": 879,
@@ -7045,6 +7117,7 @@
  "2948566": {
   "name": "Mindenmines city",
   "qid": "Q967894",
+  "usgs_census_ft": 965,
   "usgs_wd_ft": 973,
   "wd_amount": 293.0,
   "wd_ft": 961,
@@ -7055,6 +7128,7 @@
  "2948602": {
   "name": "Mine La Motte CDP",
   "qid": "Q3111109",
+  "usgs_census_ft": 797,
   "usgs_wd_ft": 800,
   "wd_lat": 37.615555555556,
   "wd_lon": -90.289722222222
@@ -7062,6 +7136,7 @@
  "2948656": {
   "name": "Miner city",
   "qid": "Q965995",
+  "usgs_census_ft": 316,
   "usgs_wd_ft": 310,
   "wd_amount": 95.0,
   "wd_ft": 312,
@@ -7072,6 +7147,7 @@
  "2948710": {
   "name": "Mineral Point town",
   "qid": "Q966024",
+  "usgs_census_ft": 887,
   "usgs_wd_ft": 880,
   "wd_amount": 268.0,
   "wd_ft": 879,
@@ -7082,6 +7158,7 @@
  "2948880": {
   "name": "Miramiguoa Park village",
   "qid": "Q1979463",
+  "usgs_census_ft": 642,
   "usgs_wd_ft": 647,
   "wd_amount": 194.0,
   "wd_ft": 636,
@@ -7092,6 +7169,7 @@
  "2948980": {
   "name": "Missouri City city",
   "qid": "Q960414",
+  "usgs_census_ft": 892,
   "usgs_wd_ft": 832,
   "wd_amount": 221.0,
   "wd_ft": 725,
@@ -7102,6 +7180,7 @@
  "2949034": {
   "name": "Moberly city",
   "qid": "Q961380",
+  "usgs_census_ft": 871,
   "usgs_wd_ft": 876,
   "wd_amount": 264.0,
   "wd_ft": 866,
@@ -7112,6 +7191,7 @@
  "2949070": {
   "name": "Mokane city",
   "qid": "Q958635",
+  "usgs_census_ft": 533,
   "usgs_wd_ft": 558,
   "wd_amount": 165.0,
   "wd_ft": 541,
@@ -7122,6 +7202,7 @@
  "2949088": {
   "name": "Moline Acres city",
   "qid": "Q958589",
+  "usgs_census_ft": 453,
   "usgs_wd_ft": 458,
   "wd_amount": 146.0,
   "wd_ft": 479,
@@ -7132,6 +7213,7 @@
  "2949196": {
   "name": "Monett city",
   "qid": "Q968021",
+  "usgs_census_ft": 1313,
   "usgs_wd_ft": 1328,
   "wd_amount": 413.0,
   "wd_ft": 1355,
@@ -7142,6 +7224,7 @@
  "2949394": {
   "name": "Monroe City city",
   "qid": "Q957330",
+  "usgs_census_ft": 738,
   "usgs_wd_ft": 737,
   "wd_amount": 227.0,
   "wd_ft": 745,
@@ -7152,6 +7235,7 @@
  "2949574": {
   "name": "Montgomery City city",
   "qid": "Q965760",
+  "usgs_census_ft": 836,
   "usgs_wd_ft": 838,
   "wd_amount": 251.0,
   "wd_ft": 823,
@@ -7162,6 +7246,7 @@
  "2949592": {
   "name": "Monticello village",
   "qid": "Q1999158",
+  "usgs_census_ft": 649,
   "usgs_wd_ft": 642,
   "wd_amount": 195.0,
   "wd_ft": 640,
@@ -7172,6 +7257,7 @@
  "2949610": {
   "name": "Montier CDP",
   "qid": "Q3459290",
+  "usgs_census_ft": 1053,
   "usgs_wd_ft": 1073,
   "wd_amount": 328.0,
   "wd_ft": 1076,
@@ -7182,6 +7268,7 @@
  "2949646": {
   "name": "Montreal CDP",
   "qid": "Q3476697",
+  "usgs_census_ft": 1038,
   "usgs_wd_ft": 1030,
   "wd_amount": 316.0,
   "wd_ft": 1037,
@@ -7192,6 +7279,7 @@
  "2949664": {
   "name": "Montrose city",
   "qid": "Q957383",
+  "usgs_census_ft": 832,
   "usgs_wd_ft": 828,
   "wd_amount": 255.0,
   "wd_ft": 837,
@@ -7202,6 +7290,7 @@
  "2949790": {
   "name": "Mooresville village",
   "qid": "Q2236942",
+  "usgs_census_ft": 916,
   "usgs_wd_ft": 915,
   "wd_amount": 280.0,
   "wd_ft": 919,
@@ -7212,6 +7301,7 @@
  "2949898": {
   "name": "Morehouse city",
   "qid": "Q960295",
+  "usgs_census_ft": 299,
   "usgs_wd_ft": 299,
   "wd_amount": 92.0,
   "wd_ft": 302,
@@ -7222,6 +7312,7 @@
  "2949988": {
   "name": "Morley city",
   "qid": "Q961498",
+  "usgs_census_ft": 342,
   "usgs_wd_ft": 343,
   "wd_amount": 105.0,
   "wd_ft": 344,
@@ -7232,6 +7323,7 @@
  "2950060": {
   "name": "Morrison city",
   "qid": "Q953635",
+  "usgs_census_ft": 613,
   "usgs_wd_ft": 584,
   "wd_amount": 162.0,
   "wd_ft": 531,
@@ -7242,6 +7334,7 @@
  "2950078": {
   "name": "Morrisville town",
   "qid": "Q964140",
+  "usgs_census_ft": 1132,
   "usgs_wd_ft": 1158,
   "wd_amount": 355.0,
   "wd_ft": 1165,
@@ -7252,6 +7345,7 @@
  "2950168": {
   "name": "Mosby city",
   "qid": "Q550338",
+  "usgs_census_ft": 758,
   "usgs_wd_ft": 759,
   "wd_amount": 232.0,
   "wd_ft": 761,
@@ -7262,6 +7356,7 @@
  "2950204": {
   "name": "Moscow Mills city",
   "qid": "Q964761",
+  "usgs_census_ft": 510,
   "usgs_wd_ft": 526,
   "wd_amount": 162.0,
   "wd_ft": 531,
@@ -7272,6 +7367,7 @@
  "2950312": {
   "name": "Mound City city",
   "qid": "Q964543",
+  "usgs_census_ft": 960,
   "usgs_wd_ft": 946,
   "wd_amount": 271.0,
   "wd_ft": 889,
@@ -7282,6 +7378,7 @@
  "2950330": {
   "name": "Moundville town",
   "qid": "Q962906",
+  "usgs_census_ft": 855,
   "usgs_wd_ft": 861,
   "wd_amount": 263.0,
   "wd_ft": 863,
@@ -7292,6 +7389,7 @@
  "2950402": {
   "name": "Mountain Grove city",
   "qid": "Q956862",
+  "usgs_census_ft": 1481,
   "usgs_wd_ft": 1477,
   "wd_amount": 451.0,
   "wd_ft": 1480,
@@ -7302,6 +7400,7 @@
  "2950438": {
   "name": "Mountain View city",
   "qid": "Q962791",
+  "usgs_census_ft": 1126,
   "usgs_wd_ft": 1136,
   "wd_amount": 348.0,
   "wd_ft": 1142,
@@ -7312,6 +7411,7 @@
  "2950510": {
   "name": "Mount Leonard town",
   "qid": "Q260806",
+  "usgs_census_ft": 800,
   "usgs_wd_ft": 803,
   "wd_amount": 244.0,
   "wd_ft": 801,
@@ -7322,6 +7422,7 @@
  "2950528": {
   "name": "Mount Moriah town",
   "qid": "Q958935",
+  "usgs_census_ft": 837,
   "usgs_wd_ft": 842,
   "wd_amount": 251.0,
   "wd_ft": 823,
@@ -7332,6 +7433,7 @@
  "2950672": {
   "name": "Mount Vernon city",
   "qid": "Q780433",
+  "usgs_census_ft": 1194,
   "usgs_wd_ft": 1237,
   "wd_amount": 369.0,
   "wd_ft": 1211,
@@ -7342,6 +7444,7 @@
  "2950834": {
   "name": "Murphy CDP",
   "qid": "Q961017",
+  "usgs_census_ft": 528,
   "usgs_wd_ft": 572,
   "wd_amount": 175.0,
   "wd_ft": 574,
@@ -7352,6 +7455,7 @@
  "2951140": {
   "name": "Napoleon city",
   "qid": "Q958465",
+  "usgs_census_ft": 898,
   "usgs_wd_ft": 768,
   "wd_amount": 228.0,
   "wd_ft": 748,
@@ -7362,6 +7466,7 @@
  "2951302": {
   "name": "Naylor city",
   "qid": "Q962725",
+  "usgs_census_ft": 308,
   "usgs_wd_ft": 302,
   "wd_amount": 93.0,
   "wd_ft": 305,
@@ -7372,6 +7477,7 @@
  "2951356": {
   "name": "Neck City city",
   "qid": "Q954067",
+  "usgs_census_ft": 944,
   "usgs_wd_ft": 933,
   "wd_amount": 285.0,
   "wd_ft": 935,
@@ -7382,6 +7488,7 @@
  "2951446": {
   "name": "Neelyville city",
   "qid": "Q967986",
+  "usgs_census_ft": 301,
   "usgs_wd_ft": 302,
   "wd_amount": 93.0,
   "wd_ft": 305,
@@ -7392,6 +7499,7 @@
  "2951500": {
   "name": "Nelson city",
   "qid": "Q961857",
+  "usgs_census_ft": 649,
   "usgs_wd_ft": 665,
   "wd_amount": 205.0,
   "wd_ft": 673,
@@ -7402,6 +7510,7 @@
  "2951572": {
   "name": "Neosho city",
   "qid": "Q1000065",
+  "usgs_census_ft": 1200,
   "usgs_wd_ft": 1184,
   "wd_amount": 316.0,
   "wd_ft": 1037,
@@ -7412,6 +7521,7 @@
  "2951644": {
   "name": "Nevada city",
   "qid": "Q959584",
+  "usgs_census_ft": 863,
   "usgs_wd_ft": 871,
   "wd_amount": 266.0,
   "wd_ft": 873,
@@ -7422,6 +7532,7 @@
  "2951662": {
   "name": "Newark village",
   "qid": "Q2131916",
+  "usgs_census_ft": 686,
   "usgs_wd_ft": 693,
   "wd_amount": 211.0,
   "wd_ft": 692,
@@ -7432,6 +7543,7 @@
  "2951680": {
   "name": "New Bloomfield city",
   "qid": "Q427353",
+  "usgs_census_ft": 869,
   "usgs_wd_ft": 843,
   "wd_amount": 263.0,
   "wd_ft": 863,
@@ -7442,6 +7554,7 @@
  "2951716": {
   "name": "Newburg city",
   "qid": "Q960322",
+  "usgs_census_ft": 753,
   "usgs_wd_ft": 729,
   "wd_amount": 218.0,
   "wd_ft": 715,
@@ -7452,6 +7565,7 @@
  "2951734": {
   "name": "New Cambria city",
   "qid": "Q954031",
+  "usgs_census_ft": 863,
   "usgs_wd_ft": 866,
   "wd_amount": 253.0,
   "wd_ft": 830,
@@ -7462,6 +7576,7 @@
  "2951770": {
   "name": "New Florence city",
   "qid": "Q956888",
+  "usgs_census_ft": 857,
   "usgs_wd_ft": 876,
   "wd_amount": 266.0,
   "wd_ft": 873,
@@ -7472,6 +7587,7 @@
  "2951824": {
   "name": "New Franklin city",
   "qid": "Q952379",
+  "usgs_census_ft": 597,
   "usgs_wd_ft": 645,
   "wd_amount": 197.0,
   "wd_ft": 646,
@@ -7482,6 +7598,7 @@
  "2951842": {
   "name": "New Hamburg CDP",
   "qid": "Q16736125",
+  "usgs_census_ft": 375,
   "usgs_wd_ft": 452,
   "wd_amount": 116.0,
   "wd_ft": 381,
@@ -7492,6 +7609,7 @@
  "2951860": {
   "name": "New Hampton city",
   "qid": "Q966476",
+  "usgs_census_ft": 985,
   "usgs_wd_ft": 963,
   "wd_amount": 291.0,
   "wd_ft": 955,
@@ -7502,6 +7620,7 @@
  "2951914": {
   "name": "New Haven city",
   "qid": "Q964958",
+  "usgs_census_ft": 672,
   "usgs_wd_ft": 665,
   "wd_amount": 206.0,
   "wd_ft": 676,
@@ -7512,6 +7631,7 @@
  "2952058": {
   "name": "New London city",
   "qid": "Q962411",
+  "usgs_census_ft": 650,
   "usgs_wd_ft": 658,
   "wd_amount": 200.0,
   "wd_ft": 656,
@@ -7522,6 +7642,7 @@
  "2952076": {
   "name": "New Madrid city",
   "qid": "Q963427",
+  "usgs_census_ft": 302,
   "usgs_wd_ft": 296,
   "wd_amount": 90.0,
   "wd_ft": 295,
@@ -7532,6 +7653,7 @@
  "2952130": {
   "name": "New Market CDP",
   "qid": "Q27983662",
+  "usgs_census_ft": 876,
   "usgs_wd_ft": 873,
   "wd_amount": 267.0,
   "wd_ft": 876,
@@ -7542,6 +7664,7 @@
  "2952148": {
   "name": "New Melle city",
   "qid": "Q965358",
+  "usgs_census_ft": 736,
   "usgs_wd_ft": 761,
   "wd_amount": 235.0,
   "wd_ft": 771,
@@ -7552,6 +7675,7 @@
  "2952292": {
   "name": "Newtonia town",
   "qid": "Q966145",
+  "usgs_census_ft": 1190,
   "usgs_wd_ft": 1204,
   "wd_amount": 367.0,
   "wd_ft": 1204,
@@ -7562,6 +7686,7 @@
  "2952328": {
   "name": "Newtown town",
   "qid": "Q958909",
+  "usgs_census_ft": 898,
   "usgs_wd_ft": 924,
   "wd_amount": 290.0,
   "wd_ft": 951,
@@ -7572,6 +7697,7 @@
  "2952364": {
   "name": "New Wells CDP",
   "qid": "Q3471149",
+  "usgs_census_ft": 419,
   "usgs_wd_ft": 413,
   "wd_amount": 128.0,
   "wd_ft": 420,
@@ -7582,6 +7708,7 @@
  "2952418": {
   "name": "Niangua city",
   "qid": "Q954277",
+  "usgs_census_ft": 1416,
   "usgs_wd_ft": 1426,
   "wd_amount": 439.0,
   "wd_ft": 1440,
@@ -7592,6 +7719,7 @@
  "2952616": {
   "name": "Nixa city",
   "qid": "Q924239",
+  "usgs_census_ft": 1289,
   "usgs_wd_ft": 1285,
   "wd_amount": 395.0,
   "wd_ft": 1296,
@@ -7602,6 +7730,7 @@
  "2952742": {
   "name": "Noel city",
   "qid": "Q954354",
+  "usgs_census_ft": 966,
   "usgs_wd_ft": 825,
   "wd_amount": 254.0,
   "wd_ft": 833,
@@ -7612,6 +7741,7 @@
  "2952760": {
   "name": "Norborne city",
   "qid": "Q954156",
+  "usgs_census_ft": 689,
   "usgs_wd_ft": 689,
   "wd_amount": 210.0,
   "wd_ft": 689,
@@ -7622,6 +7752,7 @@
  "2952796": {
   "name": "Normandy city",
   "qid": "Q961197",
+  "usgs_census_ft": 660,
   "usgs_wd_ft": 599,
   "wd_amount": 184.0,
   "wd_ft": 604,
@@ -7632,6 +7763,7 @@
  "2953102": {
   "name": "North Kansas City city",
   "qid": "Q256679",
+  "usgs_census_ft": 744,
   "usgs_wd_ft": 742,
   "wd_amount": 226.0,
   "wd_ft": 741,
@@ -7642,6 +7774,7 @@
  "2953138": {
   "name": "North Lilbourn village",
   "qid": "Q3300272",
+  "usgs_census_ft": 282,
   "usgs_wd_ft": 282,
   "wd_amount": 86.0,
   "wd_ft": 282,
@@ -7652,6 +7785,7 @@
  "2953174": {
   "name": "Northmoor city",
   "qid": "Q962699",
+  "usgs_census_ft": 784,
   "usgs_wd_ft": 820,
   "wd_amount": 254.0,
   "wd_ft": 833,
@@ -7662,6 +7796,7 @@
  "2953408": {
   "name": "Northwoods city",
   "qid": "Q967824",
+  "usgs_census_ft": 606,
   "usgs_wd_ft": 611,
   "wd_amount": 170.0,
   "wd_ft": 558,
@@ -7672,6 +7807,7 @@
  "2953454": {
   "name": "Norwood city",
   "qid": "Q968077",
+  "usgs_census_ft": 1487,
   "usgs_wd_ft": 1471,
   "wd_amount": 454.0,
   "wd_ft": 1490,
@@ -7682,6 +7818,7 @@
  "2953462": {
   "name": "Norwood Court town",
   "qid": "Q966085",
+  "usgs_census_ft": 601,
   "usgs_wd_ft": 625,
   "wd_amount": 182.0,
   "wd_ft": 597,
@@ -7692,6 +7829,7 @@
  "2953516": {
   "name": "Novelty village",
   "qid": "Q2788753",
+  "usgs_census_ft": 831,
   "usgs_wd_ft": 837,
   "wd_amount": 255.0,
   "wd_ft": 837,
@@ -7702,6 +7840,7 @@
  "2953534": {
   "name": "Novinger city",
   "qid": "Q960266",
+  "usgs_census_ft": 844,
   "usgs_wd_ft": 845,
   "wd_amount": 240.0,
   "wd_ft": 787,
@@ -7712,6 +7851,7 @@
  "2953624": {
   "name": "Oak Grove city",
   "qid": "Q956596",
+  "usgs_census_ft": 865,
   "usgs_wd_ft": 853,
   "wd_amount": 260.0,
   "wd_ft": 853,
@@ -7722,6 +7862,7 @@
  "2953650": {
   "name": "Oak Grove Village village",
   "qid": "Q3448439",
+  "usgs_census_ft": 938,
   "usgs_wd_ft": 959,
   "wd_lat": 38.22667,
   "wd_lon": -91.15139
@@ -7729,6 +7870,7 @@
  "2953750": {
   "name": "Oakland city",
   "qid": "Q968054",
+  "usgs_census_ft": 611,
   "usgs_wd_ft": 596,
   "wd_amount": 187.0,
   "wd_ft": 614,
@@ -7739,6 +7881,7 @@
  "2953786": {
   "name": "Oak Ridge town",
   "qid": "Q373537",
+  "usgs_census_ft": 594,
   "usgs_wd_ft": 606,
   "wd_amount": 183.0,
   "wd_ft": 600,
@@ -7749,6 +7892,7 @@
  "2953804": {
   "name": "Oaks village",
   "qid": "Q2370681",
+  "usgs_census_ft": 954,
   "usgs_wd_ft": 953,
   "wd_amount": 299.0,
   "wd_ft": 981,
@@ -7759,6 +7903,7 @@
  "2953858": {
   "name": "Oakview village",
   "qid": "Q2180096",
+  "usgs_census_ft": 995,
   "usgs_wd_ft": 982,
   "wd_amount": 305.0,
   "wd_ft": 1001,
@@ -7769,6 +7914,7 @@
  "2953876": {
   "name": "Oakville CDP",
   "qid": "Q959807",
+  "usgs_census_ft": 598,
   "usgs_wd_ft": 537,
   "wd_amount": 183.0,
   "wd_ft": 600,
@@ -7779,6 +7925,7 @@
  "2953894": {
   "name": "Oakwood village",
   "qid": "Q2235745",
+  "usgs_census_ft": 998,
   "usgs_wd_ft": 981,
   "wd_amount": 304.0,
   "wd_ft": 997,
@@ -7789,6 +7936,7 @@
  "2953948": {
   "name": "Oakwood Park village",
   "qid": "Q2237158",
+  "usgs_census_ft": 992,
   "usgs_wd_ft": 1008,
   "wd_amount": 303.0,
   "wd_ft": 994,
@@ -7799,6 +7947,7 @@
  "2954038": {
   "name": "Odessa city",
   "qid": "Q960445",
+  "usgs_census_ft": 956,
   "usgs_wd_ft": 929,
   "wd_amount": 284.0,
   "wd_ft": 932,
@@ -7809,6 +7958,7 @@
  "2954074": {
   "name": "O'Fallon city",
   "qid": "Q959924",
+  "usgs_census_ft": 591,
   "usgs_wd_ft": 566,
   "wd_amount": 165.0,
   "wd_ft": 541,
@@ -7819,6 +7969,7 @@
  "2954200": {
   "name": "Old Appleton town",
   "qid": "Q963346",
+  "usgs_census_ft": 448,
   "usgs_wd_ft": 433,
   "wd_amount": 125.0,
   "wd_ft": 410,
@@ -7829,6 +7980,7 @@
  "2954352": {
   "name": "Old Jamestown CDP",
   "qid": "Q7084289",
+  "usgs_census_ft": 541,
   "usgs_wd_ft": 533,
   "wd_amount": 525.0,
   "wd_ft": 525,
@@ -7839,6 +7991,7 @@
  "2954416": {
   "name": "Old Monroe city",
   "qid": "Q954167",
+  "usgs_census_ft": 440,
   "usgs_wd_ft": 443,
   "wd_amount": 134.0,
   "wd_ft": 440,
@@ -7849,6 +8002,7 @@
  "2954560": {
   "name": "Olean town",
   "qid": "Q962980",
+  "usgs_census_ft": 780,
   "usgs_wd_ft": 761,
   "wd_amount": 236.0,
   "wd_ft": 774,
@@ -7859,6 +8013,7 @@
  "2954650": {
   "name": "Olivette city",
   "qid": "Q965914",
+  "usgs_census_ft": 677,
   "usgs_wd_ft": 679,
   "wd_amount": 202.0,
   "wd_ft": 663,
@@ -7869,6 +8024,7 @@
  "2954686": {
   "name": "Olympian Village city",
   "qid": "Q960051",
+  "usgs_census_ft": 667,
   "usgs_wd_ft": 653,
   "wd_amount": 183.0,
   "wd_ft": 600,
@@ -7879,6 +8035,7 @@
  "2954758": {
   "name": "Oran city",
   "qid": "Q956088",
+  "usgs_census_ft": 342,
   "usgs_wd_ft": 340,
   "wd_amount": 103.0,
   "wd_ft": 338,
@@ -7889,6 +8046,7 @@
  "2954848": {
   "name": "Oregon city",
   "qid": "Q959544",
+  "usgs_census_ft": 1091,
   "usgs_wd_ft": 1086,
   "wd_amount": 333.0,
   "wd_ft": 1093,
@@ -7899,6 +8057,7 @@
  "2954920": {
   "name": "Oronogo city",
   "qid": "Q953778",
+  "usgs_census_ft": 955,
   "usgs_wd_ft": 930,
   "wd_amount": 280.0,
   "wd_ft": 919,
@@ -7909,6 +8068,7 @@
  "2954938": {
   "name": "Orrick city",
   "qid": "Q967911",
+  "usgs_census_ft": 721,
   "usgs_wd_ft": 721,
   "wd_amount": 220.0,
   "wd_ft": 722,
@@ -7919,6 +8079,7 @@
  "2955244": {
   "name": "Osage Beach city",
   "qid": "Q958606",
+  "usgs_census_ft": 686,
   "usgs_wd_ft": 675,
   "wd_amount": 262.0,
   "wd_ft": 860,
@@ -7929,6 +8090,7 @@
  "2955352": {
   "name": "Osborn city",
   "qid": "Q960309",
+  "usgs_census_ft": 1032,
   "usgs_wd_ft": 1031,
   "wd_amount": 316.0,
   "wd_ft": 1037,
@@ -7939,6 +8101,7 @@
  "2955388": {
   "name": "Osceola city",
   "qid": "Q958985",
+  "usgs_census_ft": 812,
   "usgs_wd_ft": 722,
   "wd_amount": 229.0,
   "wd_ft": 751,
@@ -7949,6 +8112,7 @@
  "2955424": {
   "name": "Osgood village",
   "qid": "Q2578726",
+  "usgs_census_ft": 824,
   "usgs_wd_ft": 820,
   "wd_amount": 252.0,
   "wd_ft": 827,
@@ -7959,6 +8123,7 @@
  "2955478": {
   "name": "Otterville city",
   "qid": "Q952399",
+  "usgs_census_ft": 810,
   "usgs_wd_ft": 755,
   "wd_amount": 226.0,
   "wd_ft": 741,
@@ -7969,6 +8134,7 @@
  "2955550": {
   "name": "Overland city",
   "qid": "Q962314",
+  "usgs_census_ft": 656,
   "usgs_wd_ft": 640,
   "wd_amount": 195.0,
   "wd_ft": 640,
@@ -7979,6 +8145,7 @@
  "2955640": {
   "name": "Owensville city",
   "qid": "Q430750",
+  "usgs_census_ft": 931,
   "usgs_wd_ft": 937,
   "wd_amount": 289.0,
   "wd_ft": 948,
@@ -7989,6 +8156,7 @@
  "2955694": {
   "name": "Oxly CDP",
   "qid": "Q3459323",
+  "usgs_census_ft": 398,
   "usgs_wd_ft": 336,
   "wd_amount": 104.0,
   "wd_ft": 341,
@@ -7999,6 +8167,7 @@
  "2955766": {
   "name": "Ozark city",
   "qid": "Q968766",
+  "usgs_census_ft": 1258,
   "usgs_wd_ft": 1128,
   "wd_amount": 356.0,
   "wd_ft": 1168,
@@ -8009,6 +8178,7 @@
  "2955892": {
   "name": "Ozora CDP",
   "qid": "Q6055203",
+  "usgs_census_ft": 634,
   "usgs_wd_ft": 530,
   "wd_amount": 164.0,
   "wd_ft": 538,
@@ -8019,6 +8189,7 @@
  "2955910": {
   "name": "Pacific city",
   "qid": "Q967048",
+  "usgs_census_ft": 498,
   "usgs_wd_ft": 482,
   "wd_amount": 142.0,
   "wd_ft": 466,
@@ -8029,6 +8200,7 @@
  "2955964": {
   "name": "Pagedale city",
   "qid": "Q960388",
+  "usgs_census_ft": 582,
   "usgs_wd_ft": 561,
   "wd_amount": 174.0,
   "wd_ft": 571,
@@ -8039,6 +8211,7 @@
  "2956036": {
   "name": "Palmyra city",
   "qid": "Q952843",
+  "usgs_census_ft": 619,
   "usgs_wd_ft": 628,
   "wd_amount": 195.0,
   "wd_ft": 640,
@@ -8049,6 +8222,7 @@
  "2956126": {
   "name": "Paradise CDP",
   "qid": "Q27984566",
+  "usgs_census_ft": 933,
   "usgs_wd_ft": 926,
   "wd_amount": 284.0,
   "wd_ft": 932,
@@ -8059,6 +8233,7 @@
  "2956144": {
   "name": "Paris city",
   "qid": "Q960025",
+  "usgs_census_ft": 723,
   "usgs_wd_ft": 702,
   "wd_amount": 211.0,
   "wd_ft": 692,
@@ -8069,6 +8244,7 @@
  "2956226": {
   "name": "Parkdale village",
   "qid": "Q2065970",
+  "usgs_census_ft": 763,
   "usgs_wd_ft": 734,
   "wd_amount": 230.0,
   "wd_ft": 755,
@@ -8079,6 +8255,7 @@
  "2956272": {
   "name": "Park Hills city",
   "qid": "Q953562",
+  "usgs_census_ft": 930,
   "usgs_wd_ft": 835,
   "wd_amount": 225.5,
   "wd_ft": 740,
@@ -8089,6 +8266,7 @@
  "2956288": {
   "name": "Parkville city",
   "qid": "Q960219",
+  "usgs_census_ft": 897,
   "usgs_wd_ft": 863,
   "wd_amount": 252.0,
   "wd_ft": 827,
@@ -8099,6 +8277,7 @@
  "2956306": {
   "name": "Parkway village",
   "qid": "Q2244686",
+  "usgs_census_ft": 698,
   "usgs_wd_ft": 734,
   "wd_amount": 222.0,
   "wd_ft": 728,
@@ -8109,6 +8288,7 @@
  "2956342": {
   "name": "Parma city",
   "qid": "Q967838",
+  "usgs_census_ft": 280,
   "usgs_wd_ft": 281,
   "wd_amount": 85.0,
   "wd_ft": 279,
@@ -8119,6 +8299,7 @@
  "2956360": {
   "name": "Parnell city",
   "qid": "Q957110",
+  "usgs_census_ft": 1039,
   "usgs_wd_ft": 1053,
   "wd_amount": 314.0,
   "wd_ft": 1030,
@@ -8129,6 +8310,7 @@
  "2956396": {
   "name": "Pasadena Hills city",
   "qid": "Q954081",
+  "usgs_census_ft": 654,
   "usgs_wd_ft": 650,
   "wd_amount": 198.0,
   "wd_ft": 650,
@@ -8139,6 +8321,7 @@
  "2956414": {
   "name": "Pasadena Park village",
   "qid": "Q977770",
+  "usgs_census_ft": 621,
   "usgs_wd_ft": 630,
   "wd_amount": 192.0,
   "wd_ft": 630,
@@ -8149,6 +8332,7 @@
  "2956432": {
   "name": "Pascola village",
   "qid": "Q1875997",
+  "usgs_census_ft": 267,
   "usgs_wd_ft": 266,
   "wd_amount": 81.0,
   "wd_ft": 266,
@@ -8159,6 +8343,7 @@
  "2956468": {
   "name": "Passaic town",
   "qid": "Q953119",
+  "usgs_census_ft": 865,
   "usgs_wd_ft": 867,
   "wd_amount": 265.0,
   "wd_ft": 869,
@@ -8169,6 +8354,7 @@
  "2956558": {
   "name": "Pattonsburg city",
   "qid": "Q954140",
+  "usgs_census_ft": 850,
   "usgs_wd_ft": 798,
   "wd_amount": 238.0,
   "wd_ft": 781,
@@ -8179,6 +8365,7 @@
  "2956612": {
   "name": "Paynesville village",
   "qid": "Q1960356",
+  "usgs_census_ft": 538,
   "usgs_wd_ft": 535,
   "wd_amount": 163.0,
   "wd_ft": 535,
@@ -8189,6 +8376,7 @@
  "2956620": {
   "name": "Peaceful Village village",
   "qid": "Q5677842",
+  "usgs_census_ft": 856,
   "usgs_wd_ft": 807,
   "wd_amount": 801.0,
   "wd_ft": 801,
@@ -8199,6 +8387,7 @@
  "2956756": {
   "name": "Peculiar city",
   "qid": "Q964417",
+  "usgs_census_ft": 1005,
   "usgs_wd_ft": 986,
   "wd_amount": 302.0,
   "wd_ft": 991,
@@ -8209,6 +8398,7 @@
  "2956882": {
   "name": "Pendleton village",
   "qid": "Q3709710",
+  "usgs_census_ft": 885,
   "usgs_wd_ft": 918,
   "wd_lat": 38.827222222222,
   "wd_lon": -91.235277777778
@@ -8216,6 +8406,7 @@
  "2956900": {
   "name": "Penermon village",
   "qid": "Q2281057",
+  "usgs_census_ft": 294,
   "usgs_wd_ft": 295,
   "wd_amount": 90.0,
   "wd_ft": 295,
@@ -8226,6 +8417,7 @@
  "2957044": {
   "name": "Perkins CDP",
   "qid": "Q5269937",
+  "usgs_census_ft": 349,
   "usgs_wd_ft": 340,
   "wd_amount": 106.0,
   "wd_ft": 348,
@@ -8236,6 +8428,7 @@
  "2957080": {
   "name": "Perry city",
   "qid": "Q953829",
+  "usgs_census_ft": 717,
   "usgs_wd_ft": 715,
   "wd_amount": 212.0,
   "wd_ft": 696,
@@ -8246,6 +8439,7 @@
  "2957116": {
   "name": "Perryville city",
   "qid": "Q955539",
+  "usgs_census_ft": 581,
   "usgs_wd_ft": 587,
   "wd_amount": 177.0,
   "wd_ft": 581,
@@ -8256,6 +8450,7 @@
  "2957278": {
   "name": "Pevely city",
   "qid": "Q953892",
+  "usgs_census_ft": 451,
   "usgs_wd_ft": 442,
   "wd_amount": 134.0,
   "wd_ft": 440,
@@ -8266,6 +8461,7 @@
  "2957332": {
   "name": "Phelps City CDP",
   "qid": "Q7181261",
+  "usgs_census_ft": 891,
   "usgs_wd_ft": 891,
   "wd_amount": 272.0,
   "wd_ft": 892,
@@ -8276,6 +8472,7 @@
  "2957350": {
   "name": "Philadelphia CDP",
   "qid": "Q3471231",
+  "usgs_census_ft": 671,
   "usgs_wd_ft": 711,
   "wd_amount": 216.0,
   "wd_ft": 709,
@@ -8286,6 +8483,7 @@
  "2957368": {
   "name": "Phillipsburg village",
   "qid": "Q2608536",
+  "usgs_census_ft": 1385,
   "usgs_wd_ft": 1404,
   "wd_amount": 430.0,
   "wd_ft": 1411,
@@ -8296,6 +8494,7 @@
  "2957404": {
   "name": "Pickering city",
   "qid": "Q966062",
+  "usgs_census_ft": 1042,
   "usgs_wd_ft": 1048,
   "wd_amount": 318.0,
   "wd_ft": 1043,
@@ -8306,6 +8505,7 @@
  "2957422": {
   "name": "Piedmont city",
   "qid": "Q963250",
+  "usgs_census_ft": 532,
   "usgs_wd_ft": 498,
   "wd_amount": 151.0,
   "wd_ft": 495,
@@ -8316,6 +8516,7 @@
  "2957494": {
   "name": "Pierce City city",
   "qid": "Q958619",
+  "usgs_census_ft": 1209,
   "usgs_wd_ft": 1216,
   "wd_amount": 371.0,
   "wd_ft": 1217,
@@ -8326,6 +8527,7 @@
  "2957512": {
   "name": "Pierpont village",
   "qid": "Q3459583",
+  "usgs_census_ft": 768,
   "usgs_wd_ft": 766,
   "wd_lat": 38.862222222222,
   "wd_lon": -92.315
@@ -8333,6 +8535,7 @@
  "2957602": {
   "name": "Pilot Grove city",
   "qid": "Q967115",
+  "usgs_census_ft": 845,
   "usgs_wd_ft": 850,
   "wd_amount": 257.0,
   "wd_ft": 843,
@@ -8343,6 +8546,7 @@
  "2957656": {
   "name": "Pilot Knob city",
   "qid": "Q953926",
+  "usgs_census_ft": 966,
   "usgs_wd_ft": 968,
   "wd_amount": 293.0,
   "wd_ft": 961,
@@ -8353,6 +8557,7 @@
  "2957800": {
   "name": "Pine Lawn city",
   "qid": "Q953445",
+  "usgs_census_ft": 605,
   "usgs_wd_ft": 602,
   "wd_amount": 186.0,
   "wd_ft": 610,
@@ -8363,6 +8568,7 @@
  "2957818": {
   "name": "Pineville city",
   "qid": "Q939672",
+  "usgs_census_ft": 1070,
   "usgs_wd_ft": 894,
   "wd_amount": 274.0,
   "wd_ft": 899,
@@ -8373,6 +8579,7 @@
  "2957926": {
   "name": "Pinhook village",
   "qid": "Q3295993",
+  "usgs_census_ft": 300,
   "usgs_wd_ft": 300,
   "wd_amount": 92.0,
   "wd_ft": 302,
@@ -8381,11 +8588,13 @@
   "wd_unit": "m"
  },
  "2958088": {
-  "name": "Plato village"
+  "name": "Plato village",
+  "usgs_census_ft": 1163
  },
  "2958178": {
   "name": "Platte City city",
   "qid": "Q958341",
+  "usgs_census_ft": 970,
   "usgs_wd_ft": 882,
   "wd_amount": 250.0,
   "wd_ft": 820,
@@ -8396,6 +8605,7 @@
  "2958196": {
   "name": "Platte Woods city",
   "qid": "Q953880",
+  "usgs_census_ft": 1022,
   "usgs_wd_ft": 1024,
   "wd_amount": 311.0,
   "wd_ft": 1020,
@@ -8406,6 +8616,7 @@
  "2958250": {
   "name": "Plattsburg city",
   "qid": "Q787485",
+  "usgs_census_ft": 937,
   "usgs_wd_ft": 949,
   "wd_amount": 289.0,
   "wd_ft": 948,
@@ -8416,6 +8627,7 @@
  "2958394": {
   "name": "Pleasant Hill city",
   "qid": "Q961469",
+  "usgs_census_ft": 890,
   "usgs_wd_ft": 944,
   "wd_amount": 276.0,
   "wd_ft": 906,
@@ -8426,6 +8638,7 @@
  "2958448": {
   "name": "Pleasant Hope city",
   "qid": "Q955940",
+  "usgs_census_ft": 1110,
   "usgs_wd_ft": 1120,
   "wd_amount": 339.0,
   "wd_ft": 1112,
@@ -8436,6 +8649,7 @@
  "2958520": {
   "name": "Pleasant Valley city",
   "qid": "Q964654",
+  "usgs_census_ft": 831,
   "usgs_wd_ft": 853,
   "wd_amount": 235.0,
   "wd_ft": 771,
@@ -8446,6 +8660,7 @@
  "2958574": {
   "name": "Plevna CDP",
   "qid": "Q3459753",
+  "usgs_census_ft": 766,
   "usgs_wd_ft": 794,
   "wd_lat": 39.973611111111,
   "wd_lon": -92.086388888889
@@ -8453,6 +8668,7 @@
  "2958628": {
   "name": "Pocahontas town",
   "qid": "Q955721",
+  "usgs_census_ft": 591,
   "usgs_wd_ft": 571,
   "wd_amount": 178.0,
   "wd_ft": 584,
@@ -8463,6 +8679,7 @@
  "2958898": {
   "name": "Pollock village",
   "qid": "Q2620484",
+  "usgs_census_ft": 976,
   "usgs_wd_ft": 986,
   "wd_amount": 303.0,
   "wd_ft": 994,
@@ -8473,6 +8690,7 @@
  "2958916": {
   "name": "Polo city",
   "qid": "Q954056",
+  "usgs_census_ft": 1005,
   "usgs_wd_ft": 1018,
   "wd_amount": 309.0,
   "wd_ft": 1014,
@@ -8483,6 +8701,7 @@
  "2958934": {
   "name": "Pomona CDP",
   "qid": "Q923222",
+  "usgs_census_ft": 1241,
   "usgs_wd_ft": 1250,
   "wd_amount": 1250.0,
   "wd_ft": 1250,
@@ -8493,6 +8712,7 @@
  "2959060": {
   "name": "Pontiac CDP",
   "qid": "Q3459320",
+  "usgs_census_ft": 712,
   "usgs_wd_ft": 821,
   "wd_amount": 251.0,
   "wd_ft": 823,
@@ -8503,6 +8723,7 @@
  "2959096": {
   "name": "Poplar Bluff city",
   "qid": "Q955462",
+  "usgs_census_ft": 352,
   "usgs_wd_ft": 424,
   "wd_amount": 110.0,
   "wd_ft": 361,
@@ -8513,6 +8734,7 @@
  "2959150": {
   "name": "Portage Des Sioux city",
   "qid": "Q959094",
+  "usgs_census_ft": 423,
   "usgs_wd_ft": 433,
   "wd_amount": 132.0,
   "wd_ft": 433,
@@ -8523,6 +8745,7 @@
  "2959186": {
   "name": "Portageville city",
   "qid": "Q968000",
+  "usgs_census_ft": 283,
   "usgs_wd_ft": 284,
   "wd_amount": 87.0,
   "wd_ft": 285,
@@ -8533,6 +8756,7 @@
  "2959330": {
   "name": "Potosi city",
   "qid": "Q955174",
+  "usgs_census_ft": 992,
   "usgs_wd_ft": 939,
   "wd_amount": 268.0,
   "wd_ft": 879,
@@ -8543,6 +8767,7 @@
  "2959420": {
   "name": "Powersville village",
   "qid": "Q1962130",
+  "usgs_census_ft": 1013,
   "usgs_wd_ft": 977,
   "wd_amount": 306.0,
   "wd_ft": 1004,
@@ -8553,6 +8778,7 @@
  "2959708": {
   "name": "Prairie Hill CDP",
   "qid": "Q3471186",
+  "usgs_census_ft": 725,
   "usgs_wd_ft": 731,
   "wd_amount": 221.0,
   "wd_ft": 725,
@@ -8563,6 +8789,7 @@
  "2959726": {
   "name": "Prairie Home city",
   "qid": "Q954314",
+  "usgs_census_ft": 891,
   "usgs_wd_ft": 894,
   "wd_amount": 271.0,
   "wd_ft": 889,
@@ -8573,6 +8800,7 @@
  "2959816": {
   "name": "Prathersville village",
   "qid": "Q2899595",
+  "usgs_census_ft": 768,
   "usgs_wd_ft": 751,
   "wd_amount": 230.0,
   "wd_ft": 755,
@@ -8583,6 +8811,7 @@
  "2959870": {
   "name": "Preston village",
   "qid": "Q962868",
+  "usgs_census_ft": 1067,
   "usgs_wd_ft": 1061,
   "wd_amount": 318.0,
   "wd_ft": 1043,
@@ -8593,6 +8822,7 @@
  "2959942": {
   "name": "Princeton city",
   "qid": "Q964799",
+  "usgs_census_ft": 912,
   "usgs_wd_ft": 897,
   "wd_amount": 293.0,
   "wd_ft": 961,
@@ -8603,6 +8833,7 @@
  "2960140": {
   "name": "Purcell city",
   "qid": "Q960456",
+  "usgs_census_ft": 937,
   "usgs_wd_ft": 957,
   "wd_amount": 294.0,
   "wd_ft": 965,
@@ -8613,6 +8844,7 @@
  "2960158": {
   "name": "Purdin city",
   "qid": "Q675183",
+  "usgs_census_ft": 890,
   "usgs_wd_ft": 880,
   "wd_amount": 270.0,
   "wd_ft": 886,
@@ -8623,6 +8855,7 @@
  "2960176": {
   "name": "Purdy city",
   "qid": "Q964928",
+  "usgs_census_ft": 1470,
   "usgs_wd_ft": 1473,
   "wd_amount": 452.0,
   "wd_ft": 1483,
@@ -8633,6 +8866,7 @@
  "2960284": {
   "name": "Puxico city",
   "qid": "Q969407",
+  "usgs_census_ft": 373,
   "usgs_wd_ft": 371,
   "wd_amount": 114.0,
   "wd_ft": 374,
@@ -8643,6 +8877,7 @@
  "2960356": {
   "name": "Queen City city",
   "qid": "Q955353",
+  "usgs_census_ft": 1000,
   "usgs_wd_ft": 1004,
   "wd_amount": 306.0,
   "wd_ft": 1004,
@@ -8653,6 +8888,7 @@
  "2960410": {
   "name": "Quitman CDP",
   "qid": "Q430441",
+  "usgs_census_ft": 965,
   "usgs_wd_ft": 958,
   "wd_amount": 293.0,
   "wd_ft": 961,
@@ -8663,6 +8899,7 @@
  "2960428": {
   "name": "Qulin city",
   "qid": "Q403681",
+  "usgs_census_ft": 316,
   "usgs_wd_ft": 315,
   "wd_amount": 96.0,
   "wd_ft": 315,
@@ -8673,6 +8910,7 @@
  "2960528": {
   "name": "Raintree Plantation CDP",
   "qid": "Q107260718",
+  "usgs_census_ft": 750,
   "usgs_wd_ft": 782,
   "wd_amount": 232.0,
   "wd_ft": 761,
@@ -8683,6 +8921,7 @@
  "2960590": {
   "name": "Randolph village",
   "qid": "Q2769882",
+  "usgs_census_ft": 770,
   "usgs_wd_ft": 803,
   "wd_amount": 234.0,
   "wd_ft": 768,
@@ -8693,6 +8932,7 @@
  "2960644": {
   "name": "Ravanna CDP",
   "qid": "Q3472072",
+  "usgs_census_ft": 1065,
   "usgs_wd_ft": 1082,
   "wd_lat": 40.455,
   "wd_lon": -93.465555555556
@@ -8700,6 +8940,7 @@
  "2960716": {
   "name": "Ravenwood town",
   "qid": "Q958920",
+  "usgs_census_ft": 1032,
   "usgs_wd_ft": 1038,
   "wd_amount": 314.0,
   "wd_ft": 1030,
@@ -8710,6 +8951,7 @@
  "2960734": {
   "name": "Raymondville town",
   "qid": "Q959980",
+  "usgs_census_ft": 1316,
   "usgs_wd_ft": 1320,
   "wd_amount": 402.0,
   "wd_ft": 1319,
@@ -8720,6 +8962,7 @@
  "2960752": {
   "name": "Raymore city",
   "qid": "Q955130",
+  "usgs_census_ft": 1110,
   "usgs_wd_ft": 1103,
   "wd_amount": 333.0,
   "wd_ft": 1093,
@@ -8730,6 +8973,7 @@
  "2960788": {
   "name": "Raytown city",
   "qid": "Q959906",
+  "usgs_census_ft": 952,
   "usgs_wd_ft": 943,
   "wd_amount": 309.0,
   "wd_ft": 1014,
@@ -8740,6 +8984,7 @@
  "2960824": {
   "name": "Rayville CDP",
   "qid": "Q2314639",
+  "usgs_census_ft": 981,
   "usgs_wd_ft": 986,
   "wd_amount": 299.0,
   "wd_ft": 981,
@@ -8750,6 +8995,7 @@
  "2960842": {
   "name": "Rea city",
   "qid": "Q508385",
+  "usgs_census_ft": 1063,
   "usgs_wd_ft": 1062,
   "wd_amount": 328.0,
   "wd_ft": 1076,
@@ -8760,6 +9006,7 @@
  "2960986": {
   "name": "Redings Mill village",
   "qid": "Q2553622",
+  "usgs_census_ft": 929,
   "usgs_wd_ft": 954,
   "wd_amount": 321.0,
   "wd_ft": 1053,
@@ -8770,6 +9017,7 @@
  "2961094": {
   "name": "Reeds town",
   "qid": "Q962938",
+  "usgs_census_ft": 1124,
   "usgs_wd_ft": 1120,
   "wd_amount": 340.0,
   "wd_ft": 1115,
@@ -8780,6 +9028,7 @@
  "2961112": {
   "name": "Reeds Spring city",
   "qid": "Q957180",
+  "usgs_census_ft": 1325,
   "usgs_wd_ft": 1315,
   "wd_amount": 360.0,
   "wd_ft": 1181,
@@ -8790,6 +9039,7 @@
  "2961166": {
   "name": "Renick village",
   "qid": "Q2623124",
+  "usgs_census_ft": 875,
   "usgs_wd_ft": 876,
   "wd_amount": 265.0,
   "wd_ft": 869,
@@ -8800,6 +9050,7 @@
  "2961184": {
   "name": "Rensselaer village",
   "qid": "Q2792987",
+  "usgs_census_ft": 703,
   "usgs_wd_ft": 709,
   "wd_amount": 213.0,
   "wd_ft": 699,
@@ -8810,6 +9061,7 @@
  "2961238": {
   "name": "Republic city",
   "qid": "Q267220",
+  "usgs_census_ft": 1290,
   "usgs_wd_ft": 1298,
   "wd_amount": 399.0,
   "wd_ft": 1309,
@@ -8820,6 +9072,7 @@
  "2961292": {
   "name": "Revere town",
   "qid": "Q959131",
+  "usgs_census_ft": 683,
   "usgs_wd_ft": 697,
   "wd_amount": 212.0,
   "wd_ft": 696,
@@ -8830,6 +9083,7 @@
  "2961328": {
   "name": "Rhineland town",
   "qid": "Q959003",
+  "usgs_census_ft": 560,
   "usgs_wd_ft": 518,
   "wd_amount": 158.0,
   "wd_ft": 518,
@@ -8840,6 +9094,7 @@
  "2961364": {
   "name": "Richards town",
   "qid": "Q954621",
+  "usgs_census_ft": 842,
   "usgs_wd_ft": 841,
   "wd_amount": 254.0,
   "wd_ft": 833,
@@ -8850,6 +9105,7 @@
  "2961418": {
   "name": "Rich Hill city",
   "qid": "Q960231",
+  "usgs_census_ft": 805,
   "usgs_wd_ft": 804,
   "wd_amount": 244.0,
   "wd_ft": 801,
@@ -8860,6 +9116,7 @@
  "2961562": {
   "name": "Richland city",
   "qid": "Q961271",
+  "usgs_census_ft": 1113,
   "usgs_wd_ft": 1139,
   "wd_amount": 346.0,
   "wd_ft": 1135,
@@ -8870,6 +9127,7 @@
  "2961670": {
   "name": "Richmond city",
   "qid": "Q955399",
+  "usgs_census_ft": 823,
   "usgs_wd_ft": 808,
   "wd_amount": 251.0,
   "wd_ft": 823,
@@ -8880,6 +9138,7 @@
  "2961706": {
   "name": "Richmond Heights city",
   "qid": "Q967881",
+  "usgs_census_ft": 494,
   "usgs_wd_ft": 530,
   "wd_amount": 161.0,
   "wd_ft": 528,
@@ -8890,6 +9149,7 @@
  "2961886": {
   "name": "Ridgely village",
   "qid": "Q2161634",
+  "usgs_census_ft": 938,
   "usgs_wd_ft": 883,
   "wd_amount": 292.0,
   "wd_ft": 958,
@@ -8900,6 +9160,7 @@
  "2961904": {
   "name": "Ridgeway city",
   "qid": "Q953521",
+  "usgs_census_ft": 1058,
   "usgs_wd_ft": 1050,
   "wd_amount": 322.0,
   "wd_ft": 1056,
@@ -8910,6 +9171,7 @@
  "2961994": {
   "name": "Risco city",
   "qid": "Q967965",
+  "usgs_census_ft": 277,
   "usgs_wd_ft": 277,
   "wd_amount": 84.0,
   "wd_ft": 276,
@@ -8920,6 +9182,7 @@
  "2962030": {
   "name": "Ritchey town",
   "qid": "Q961165",
+  "usgs_census_ft": 1078,
   "usgs_wd_ft": 1076,
   "wd_amount": 329.0,
   "wd_ft": 1079,
@@ -8930,6 +9193,7 @@
  "2962056": {
   "name": "River Bend village",
   "qid": "Q2754139",
+  "usgs_census_ft": 724,
   "usgs_wd_ft": 727,
   "wd_amount": 223.0,
   "wd_ft": 732,
@@ -8940,6 +9204,7 @@
  "2962156": {
   "name": "Riverside city",
   "qid": "Q961962",
+  "usgs_census_ft": 756,
   "usgs_wd_ft": 823,
   "wd_amount": 236.0,
   "wd_ft": 774,
@@ -8950,6 +9215,7 @@
  "2962192": {
   "name": "Riverview village",
   "qid": "Q1840152",
+  "usgs_census_ft": 530,
   "usgs_wd_ft": 515,
   "wd_amount": 167.0,
   "wd_ft": 548,
@@ -8960,6 +9226,7 @@
  "2962210": {
   "name": "Riverview Estates village",
   "qid": "Q5643195",
+  "usgs_census_ft": 927,
   "usgs_wd_ft": 928,
   "wd_amount": 950.0,
   "wd_ft": 950,
@@ -8970,6 +9237,7 @@
  "2962228": {
   "name": "Rives town",
   "qid": "Q964091",
+  "usgs_census_ft": 243,
   "usgs_wd_ft": 244,
   "wd_amount": 75.0,
   "wd_ft": 246,
@@ -8980,6 +9248,7 @@
  "2962498": {
   "name": "Rocheport city",
   "qid": "Q2604677",
+  "usgs_census_ft": 592,
   "usgs_wd_ft": 616,
   "wd_amount": 187.0,
   "wd_ft": 614,
@@ -8990,6 +9259,7 @@
  "2962570": {
   "name": "Rockaway Beach city",
   "qid": "Q960431",
+  "usgs_census_ft": 741,
   "usgs_wd_ft": 813,
   "wd_amount": 220.0,
   "wd_ft": 722,
@@ -9000,6 +9270,7 @@
  "2962660": {
   "name": "Rock Hill city",
   "qid": "Q961699",
+  "usgs_census_ft": 541,
   "usgs_wd_ft": 537,
   "wd_amount": 161.0,
   "wd_ft": 528,
@@ -9010,6 +9281,7 @@
  "2962696": {
   "name": "Rock Port city",
   "qid": "Q962455",
+  "usgs_census_ft": 1114,
   "usgs_wd_ft": 982,
   "wd_amount": 287.0,
   "wd_ft": 942,
@@ -9020,6 +9292,7 @@
  "2962786": {
   "name": "Rockville city",
   "qid": "Q954179",
+  "usgs_census_ft": 762,
   "usgs_wd_ft": 768,
   "wd_amount": 235.0,
   "wd_ft": 771,
@@ -9030,6 +9303,7 @@
  "2962822": {
   "name": "Rocky Comfort CDP",
   "qid": "Q3470927",
+  "usgs_census_ft": 1339,
   "usgs_wd_ft": 1305,
   "wd_amount": 408.0,
   "wd_ft": 1339,
@@ -9040,6 +9314,7 @@
  "2962894": {
   "name": "Rogersville city",
   "qid": "Q953654",
+  "usgs_census_ft": 1469,
   "usgs_wd_ft": 1461,
   "wd_amount": 445.0,
   "wd_ft": 1460,
@@ -9050,6 +9325,7 @@
  "2962912": {
   "name": "Rolla city",
   "qid": "Q955386",
+  "usgs_census_ft": 1101,
   "usgs_wd_ft": 1070,
   "wd_amount": 342.0,
   "wd_ft": 1122,
@@ -9060,6 +9336,7 @@
  "2963074": {
   "name": "Roscoe village",
   "qid": "Q1962912",
+  "usgs_census_ft": 739,
   "usgs_wd_ft": 718,
   "wd_amount": 231.0,
   "wd_ft": 758,
@@ -9070,6 +9347,7 @@
  "2963110": {
   "name": "Rosebud city",
   "qid": "Q954367",
+  "usgs_census_ft": 883,
   "usgs_wd_ft": 899,
   "wd_amount": 273.0,
   "wd_ft": 896,
@@ -9080,6 +9358,7 @@
  "2963200": {
   "name": "Rosendale city",
   "qid": "Q511587",
+  "usgs_census_ft": 919,
   "usgs_wd_ft": 918,
   "wd_amount": 278.0,
   "wd_ft": 912,
@@ -9090,6 +9369,7 @@
  "2963236": {
   "name": "Rothville village",
   "qid": "Q2672229",
+  "usgs_census_ft": 730,
   "usgs_wd_ft": 732,
   "wd_amount": 226.0,
   "wd_ft": 741,
@@ -9100,6 +9380,7 @@
  "2963560": {
   "name": "Rush Hill village",
   "qid": "Q2567000",
+  "usgs_census_ft": 785,
   "usgs_wd_ft": 785,
   "wd_amount": 241.0,
   "wd_ft": 791,
@@ -9110,6 +9391,7 @@
  "2963596": {
   "name": "Rushville village",
   "qid": "Q956326",
+  "usgs_census_ft": 870,
   "usgs_wd_ft": 839,
   "wd_amount": 249.0,
   "wd_ft": 817,
@@ -9118,11 +9400,13 @@
   "wd_unit": "m"
  },
  "2963704": {
-  "name": "Russellville city"
+  "name": "Russellville city",
+  "usgs_census_ft": 874
  },
  "2963776": {
   "name": "Rutledge town",
   "qid": "Q962927",
+  "usgs_census_ft": 769,
   "usgs_wd_ft": 768,
   "wd_amount": 235.0,
   "wd_ft": 771,
@@ -9133,6 +9417,7 @@
  "2963857": {
   "name": "Saddlebrooke village",
   "qid": "Q3458115",
+  "usgs_census_ft": 1061,
   "usgs_wd_ft": 955,
   "wd_amount": 955.0,
   "wd_ft": 955,
@@ -9143,6 +9428,7 @@
  "2963902": {
   "name": "Saginaw village",
   "qid": "Q2791882",
+  "usgs_census_ft": 1054,
   "usgs_wd_ft": 942,
   "wd_amount": 287.0,
   "wd_ft": 942,
@@ -9153,6 +9439,7 @@
  "2963956": {
   "name": "St. Ann city",
   "qid": "Q957506",
+  "usgs_census_ft": 593,
   "usgs_wd_ft": 603,
   "wd_amount": 177.0,
   "wd_ft": 581,
@@ -9163,6 +9450,7 @@
  "2964046": {
   "name": "St. Catharine CDP",
   "qid": "Q5269713",
+  "usgs_census_ft": 833,
   "usgs_wd_ft": 831,
   "wd_amount": 259.0,
   "wd_ft": 850,
@@ -9173,6 +9461,7 @@
  "2964082": {
   "name": "St. Charles city",
   "qid": "Q773432",
+  "usgs_census_ft": 554,
   "usgs_wd_ft": 611,
   "wd_amount": 165.0,
   "wd_ft": 541,
@@ -9183,6 +9472,7 @@
  "2964136": {
   "name": "St. Clair city",
   "qid": "Q279727",
+  "usgs_census_ft": 734,
   "usgs_wd_ft": 747,
   "wd_amount": 774.0,
   "wd_ft": 774,
@@ -9193,6 +9483,7 @@
  "2964154": {
   "name": "St. Clement CDP",
   "qid": "Q6133565",
+  "usgs_census_ft": 799,
   "usgs_wd_ft": 814,
   "wd_amount": 814.0,
   "wd_ft": 814,
@@ -9203,6 +9494,7 @@
  "2964172": {
   "name": "St. Cloud village",
   "qid": "Q3293298",
+  "usgs_census_ft": 966,
   "usgs_wd_ft": 964,
   "wd_amount": 292.0,
   "wd_ft": 958,
@@ -9213,6 +9505,7 @@
  "2964180": {
   "name": "Ste. Genevieve city",
   "qid": "Q959718",
+  "usgs_census_ft": 447,
   "usgs_wd_ft": 390,
   "wd_amount": 117.0,
   "wd_ft": 384,
@@ -9223,6 +9516,7 @@
  "2964190": {
   "name": "St. Elizabeth village",
   "qid": "Q2511119",
+  "usgs_census_ft": 808,
   "usgs_wd_ft": 816,
   "wd_amount": 249.0,
   "wd_ft": 817,
@@ -9233,6 +9527,7 @@
  "2964244": {
   "name": "St. Francisville CDP",
   "qid": "Q5799014",
+  "usgs_census_ft": 648,
   "usgs_wd_ft": 530,
   "wd_lat": 40.458375,
   "wd_lon": -91.569048
@@ -9240,6 +9535,7 @@
  "2964370": {
   "name": "St. George CDP",
   "qid": "Q954688",
+  "usgs_census_ft": 517,
   "usgs_wd_ft": 522,
   "wd_amount": 165.0,
   "wd_ft": 541,
@@ -9250,6 +9546,7 @@
  "2964424": {
   "name": "St. James city",
   "qid": "Q958737",
+  "usgs_census_ft": 1060,
   "usgs_wd_ft": 1076,
   "wd_amount": 333.0,
   "wd_ft": 1093,
@@ -9260,6 +9557,7 @@
  "2964478": {
   "name": "St. John city",
   "qid": "Q954480",
+  "usgs_census_ft": 645,
   "usgs_wd_ft": 645,
   "wd_amount": 197.0,
   "wd_ft": 646,
@@ -9270,6 +9568,7 @@
  "2964550": {
   "name": "St. Joseph city",
   "qid": "Q745120",
+  "usgs_census_ft": 909,
   "usgs_wd_ft": 893,
   "wd_amount": 271.0,
   "wd_ft": 889,
@@ -9280,6 +9579,7 @@
  "2965000": {
   "name": "St. Louis city",
   "qid": "Q38022",
+  "usgs_census_ft": 467,
   "usgs_wd_ft": 464,
   "wd_amount": 149.0,
   "wd_ft": 489,
@@ -9290,6 +9590,7 @@
  "2965018": {
   "name": "St. Martins city",
   "qid": "Q961557",
+  "usgs_census_ft": 711,
   "usgs_wd_ft": 785,
   "wd_amount": 237.0,
   "wd_ft": 778,
@@ -9300,6 +9601,7 @@
  "2965034": {
   "name": "St. Mary city",
   "qid": "Q965988",
+  "usgs_census_ft": 463,
   "usgs_wd_ft": 449,
   "wd_amount": 117.0,
   "wd_ft": 384,
@@ -9310,6 +9612,7 @@
  "2965108": {
   "name": "St. Paul city",
   "qid": "Q967930",
+  "usgs_census_ft": 525,
   "usgs_wd_ft": 512,
   "wd_amount": 157.0,
   "wd_ft": 515,
@@ -9320,6 +9623,7 @@
  "2965126": {
   "name": "St. Peters city",
   "qid": "Q963597",
+  "usgs_census_ft": 517,
   "usgs_wd_ft": 548,
   "wd_amount": 175.0,
   "wd_ft": 574,
@@ -9330,6 +9634,7 @@
  "2965144": {
   "name": "St. Robert city",
   "qid": "Q968335",
+  "usgs_census_ft": 1086,
   "usgs_wd_ft": 1128,
   "wd_amount": 317.0,
   "wd_ft": 1040,
@@ -9340,6 +9645,7 @@
  "2965162": {
   "name": "St. Thomas town",
   "qid": "Q954826",
+  "usgs_census_ft": 784,
   "usgs_wd_ft": 758,
   "wd_amount": 236.0,
   "wd_ft": 774,
@@ -9350,6 +9656,7 @@
  "2965234": {
   "name": "Salem city",
   "qid": "Q385726",
+  "usgs_census_ft": 1168,
   "usgs_wd_ft": 1183,
   "wd_amount": 361.0,
   "wd_ft": 1184,
@@ -9360,6 +9667,7 @@
  "2965450": {
   "name": "Salisbury city",
   "qid": "Q960104",
+  "usgs_census_ft": 743,
   "usgs_wd_ft": 749,
   "wd_amount": 224.0,
   "wd_ft": 735,
@@ -9370,6 +9678,7 @@
  "2965954": {
   "name": "Sappington CDP",
   "qid": "Q956340",
+  "usgs_census_ft": 618,
   "usgs_wd_ft": 659,
   "wd_amount": 182.0,
   "wd_ft": 597,
@@ -9380,6 +9689,7 @@
  "2965990": {
   "name": "Sarcoxie city",
   "qid": "Q958565",
+  "usgs_census_ft": 1169,
   "usgs_wd_ft": 1162,
   "wd_amount": 332.0,
   "wd_ft": 1089,
@@ -9390,6 +9700,7 @@
  "2966044": {
   "name": "Savannah city",
   "qid": "Q966006",
+  "usgs_census_ft": 1073,
   "usgs_wd_ft": 1115,
   "wd_amount": 337.0,
   "wd_ft": 1106,
@@ -9400,6 +9711,7 @@
  "2966062": {
   "name": "Saverton CDP",
   "qid": "Q3469259",
+  "usgs_census_ft": 491,
   "usgs_wd_ft": 490,
   "wd_amount": 150.0,
   "wd_ft": 492,
@@ -9410,6 +9722,7 @@
  "2966134": {
   "name": "Schell City city",
   "qid": "Q588349",
+  "usgs_census_ft": 768,
   "usgs_wd_ft": 768,
   "wd_amount": 234.0,
   "wd_ft": 768,
@@ -9420,6 +9733,7 @@
  "2966337": {
   "name": "Scotsdale town",
   "qid": "Q2587629",
+  "usgs_census_ft": 553,
   "usgs_wd_ft": 498,
   "wd_amount": 155.0,
   "wd_ft": 509,
@@ -9430,6 +9744,7 @@
  "2966368": {
   "name": "Scott City city",
   "qid": "Q953501",
+  "usgs_census_ft": 401,
   "usgs_wd_ft": 381,
   "wd_amount": 113.0,
   "wd_ft": 371,
@@ -9440,6 +9755,7 @@
  "2966440": {
   "name": "Sedalia city",
   "qid": "Q966486",
+  "usgs_census_ft": 897,
   "usgs_wd_ft": 893,
   "wd_amount": 277.0,
   "wd_ft": 909,
@@ -9450,6 +9766,7 @@
  "2966476": {
   "name": "Sedgewickville village",
   "qid": "Q1893577",
+  "usgs_census_ft": 604,
   "usgs_wd_ft": 629,
   "wd_amount": 196.0,
   "wd_ft": 643,
@@ -9460,6 +9777,7 @@
  "2966530": {
   "name": "Seligman city",
   "qid": "Q967852",
+  "usgs_census_ft": 1534,
   "usgs_wd_ft": 1504,
   "wd_amount": 468.0,
   "wd_ft": 1535,
@@ -9470,6 +9788,7 @@
  "2966638": {
   "name": "Senath city",
   "qid": "Q960374",
+  "usgs_census_ft": 255,
   "usgs_wd_ft": 254,
   "wd_amount": 256.0,
   "wd_ft": 256,
@@ -9480,6 +9799,7 @@
  "2966674": {
   "name": "Seneca city",
   "qid": "Q953593",
+  "usgs_census_ft": 954,
   "usgs_wd_ft": 851,
   "wd_amount": 258.0,
   "wd_ft": 846,
@@ -9490,6 +9810,7 @@
  "2966800": {
   "name": "Seymour city",
   "qid": "Q954379",
+  "usgs_census_ft": 1653,
   "usgs_wd_ft": 1653,
   "wd_amount": 1644.0,
   "wd_ft": 1644,
@@ -9500,6 +9821,7 @@
  "2966935": {
   "name": "Shakertowne CDP",
   "qid": "Q107313405",
+  "usgs_census_ft": 600,
   "usgs_wd_ft": 617,
   "wd_amount": 183.0,
   "wd_ft": 600,
@@ -9510,6 +9832,7 @@
  "2967124": {
   "name": "Shawneetown CDP",
   "qid": "Q15277043",
+  "usgs_census_ft": 488,
   "usgs_wd_ft": 520,
   "wd_amount": 149.0,
   "wd_ft": 489,
@@ -9520,6 +9843,7 @@
  "2967178": {
   "name": "Shelbina city",
   "qid": "Q954303",
+  "usgs_census_ft": 779,
   "usgs_wd_ft": 780,
   "wd_amount": 237.0,
   "wd_ft": 778,
@@ -9530,6 +9854,7 @@
  "2967196": {
   "name": "Shelbyville city",
   "qid": "Q956077",
+  "usgs_census_ft": 765,
   "usgs_wd_ft": 764,
   "wd_amount": 232.0,
   "wd_ft": 761,
@@ -9540,6 +9865,7 @@
  "2967214": {
   "name": "Sheldon city",
   "qid": "Q962833",
+  "usgs_census_ft": 913,
   "usgs_wd_ft": 913,
   "wd_amount": 281.0,
   "wd_ft": 922,
@@ -9550,6 +9876,7 @@
  "2967232": {
   "name": "Shell Knob CDP",
   "qid": "Q955860",
+  "usgs_census_ft": 926,
   "usgs_wd_ft": 958,
   "wd_amount": 350.0,
   "wd_ft": 1148,
@@ -9560,6 +9887,7 @@
  "2967358": {
   "name": "Sheridan town",
   "qid": "Q954609",
+  "usgs_census_ft": 1056,
   "usgs_wd_ft": 1058,
   "wd_amount": 320.0,
   "wd_ft": 1050,
@@ -9570,6 +9898,7 @@
  "2967628": {
   "name": "Shoal Creek Drive village",
   "qid": "Q3295986",
+  "usgs_census_ft": 999,
   "usgs_wd_ft": 1004,
   "wd_amount": 315.0,
   "wd_ft": 1033,
@@ -9580,6 +9909,7 @@
  "2967632": {
   "name": "Shoal Creek Estates village",
   "qid": "Q954292",
+  "usgs_census_ft": 1029,
   "usgs_wd_ft": 1002,
   "wd_amount": 308.0,
   "wd_ft": 1010,
@@ -9590,6 +9920,7 @@
  "2967700": {
   "name": "Shrewsbury city",
   "qid": "Q962845",
+  "usgs_census_ft": 520,
   "usgs_wd_ft": 548,
   "wd_amount": 167.0,
   "wd_ft": 548,
@@ -9600,6 +9931,7 @@
  "2967718": {
   "name": "Sibley village",
   "qid": "Q2692498",
+  "usgs_census_ft": 813,
   "usgs_wd_ft": 802,
   "wd_amount": 246.0,
   "wd_ft": 807,
@@ -9610,6 +9942,7 @@
  "2967790": {
   "name": "Sikeston city",
   "qid": "Q961229",
+  "usgs_census_ft": 331,
   "usgs_wd_ft": 328,
   "wd_amount": 100.0,
   "wd_ft": 328,
@@ -9620,6 +9953,7 @@
  "2967808": {
   "name": "Silex village",
   "qid": "Q2193443",
+  "usgs_census_ft": 506,
   "usgs_wd_ft": 508,
   "wd_amount": 152.0,
   "wd_ft": 499,
@@ -9630,6 +9964,7 @@
  "2968132": {
   "name": "Skidmore city",
   "qid": "Q953670",
+  "usgs_census_ft": 927,
   "usgs_wd_ft": 944,
   "wd_amount": 288.0,
   "wd_ft": 945,
@@ -9640,6 +9975,7 @@
  "2968204": {
   "name": "Slater city",
   "qid": "Q782525",
+  "usgs_census_ft": 846,
   "usgs_wd_ft": 853,
   "wd_amount": 259.0,
   "wd_ft": 850,
@@ -9650,6 +9986,7 @@
  "2968384": {
   "name": "Smithton city",
   "qid": "Q958514",
+  "usgs_census_ft": 873,
   "usgs_wd_ft": 875,
   "wd_amount": 266.0,
   "wd_ft": 873,
@@ -9660,6 +9997,7 @@
  "2968420": {
   "name": "Smithville city",
   "qid": "Q966017",
+  "usgs_census_ft": 840,
   "usgs_wd_ft": 823,
   "wd_amount": 248.0,
   "wd_ft": 814,
@@ -9670,6 +10008,7 @@
  "2968762": {
   "name": "South Fork CDP",
   "qid": "Q576750",
+  "usgs_census_ft": 1121,
   "usgs_wd_ft": 1094,
   "wd_amount": 1094.0,
   "wd_ft": 1094,
@@ -9680,16 +10019,19 @@
  "2968852": {
   "name": "South Gifford village",
   "qid": "Q2375953",
+  "usgs_census_ft": 751,
   "usgs_wd_ft": 762,
   "wd_lat": 40.0253,
   "wd_lon": -92.6822
  },
  "2968870": {
-  "name": "South Gorin town"
+  "name": "South Gorin town",
+  "usgs_census_ft": 721
  },
  "2968888": {
   "name": "South Greenfield village",
   "qid": "Q2659960",
+  "usgs_census_ft": 963,
   "usgs_wd_ft": 965,
   "wd_amount": 294.0,
   "wd_ft": 965,
@@ -9700,6 +10042,7 @@
  "2968942": {
   "name": "South Lineville town",
   "qid": "Q958952",
+  "usgs_census_ft": 1093,
   "usgs_wd_ft": 1090,
   "wd_amount": 333.0,
   "wd_ft": 1093,
@@ -9710,6 +10053,7 @@
  "2969230": {
   "name": "Southwest City town",
   "qid": "Q968090",
+  "usgs_census_ft": 1082,
   "usgs_wd_ft": 911,
   "wd_amount": 286.0,
   "wd_ft": 938,
@@ -9720,6 +10064,7 @@
  "2969266": {
   "name": "Spanish Lake CDP",
   "qid": "Q956099",
+  "usgs_census_ft": 515,
   "usgs_wd_ft": 525,
   "wd_amount": 165.0,
   "wd_ft": 541,
@@ -9730,6 +10075,7 @@
  "2969302": {
   "name": "Sparta city",
   "qid": "Q962713",
+  "usgs_census_ft": 1395,
   "usgs_wd_ft": 1399,
   "wd_amount": 428.0,
   "wd_ft": 1404,
@@ -9740,6 +10086,7 @@
  "2969464": {
   "name": "Spickard city",
   "qid": "Q968037",
+  "usgs_census_ft": 854,
   "usgs_wd_ft": 841,
   "wd_amount": 251.0,
   "wd_ft": 823,
@@ -9750,6 +10097,7 @@
  "2969518": {
   "name": "Spokane CDP",
   "qid": "Q968350",
+  "usgs_census_ft": 1238,
   "usgs_wd_ft": 1340,
   "wd_amount": 407.0,
   "wd_ft": 1335,
@@ -9760,6 +10108,7 @@
  "2970000": {
   "name": "Springfield city",
   "qid": "Q135615",
+  "usgs_census_ft": 1288,
   "usgs_wd_ft": 1302,
   "wd_amount": 396.0,
   "wd_ft": 1299,
@@ -9770,6 +10119,7 @@
  "2970270": {
   "name": "Stanberry city",
   "qid": "Q966833",
+  "usgs_census_ft": 947,
   "usgs_wd_ft": 938,
   "wd_amount": 291.0,
   "wd_ft": 955,
@@ -9780,6 +10130,7 @@
  "2970342": {
   "name": "Stanton CDP",
   "qid": "Q3477536",
+  "usgs_census_ft": 878,
   "usgs_wd_ft": 875,
   "wd_amount": 268.0,
   "wd_ft": 879,
@@ -9790,6 +10141,7 @@
  "2970414": {
   "name": "Stark City town",
   "qid": "Q954702",
+  "usgs_census_ft": 1221,
   "usgs_wd_ft": 1227,
   "wd_amount": 372.0,
   "wd_ft": 1220,
@@ -9800,6 +10152,7 @@
  "2970558": {
   "name": "Steele city",
   "qid": "Q955617",
+  "usgs_census_ft": 257,
   "usgs_wd_ft": 261,
   "wd_amount": 80.0,
   "wd_ft": 262,
@@ -9810,6 +10163,7 @@
  "2970576": {
   "name": "Steelville city",
   "qid": "Q581269",
+  "usgs_census_ft": 753,
   "usgs_wd_ft": 756,
   "wd_amount": 228.0,
   "wd_ft": 748,
@@ -9820,6 +10174,7 @@
  "2970648": {
   "name": "Stella town",
   "qid": "Q953142",
+  "usgs_census_ft": 1160,
   "usgs_wd_ft": 1189,
   "wd_amount": 349.0,
   "wd_ft": 1145,
@@ -9830,6 +10185,7 @@
  "2970738": {
   "name": "Stewartsville city",
   "qid": "Q960194",
+  "usgs_census_ft": 1010,
   "usgs_wd_ft": 967,
   "wd_amount": 294.0,
   "wd_ft": 965,
@@ -9840,6 +10196,7 @@
  "2970828": {
   "name": "Stockton city",
   "qid": "Q956279",
+  "usgs_census_ft": 971,
   "usgs_wd_ft": 953,
   "wd_amount": 289.0,
   "wd_ft": 948,
@@ -9850,6 +10207,7 @@
  "2970954": {
   "name": "Stotesbury town",
   "qid": "Q954561",
+  "usgs_census_ft": 792,
   "usgs_wd_ft": 787,
   "wd_amount": 238.0,
   "wd_ft": 781,
@@ -9860,6 +10218,7 @@
  "2970990": {
   "name": "Stotts City city",
   "qid": "Q965089",
+  "usgs_census_ft": 1170,
   "usgs_wd_ft": 1172,
   "wd_amount": 349.0,
   "wd_ft": 1145,
@@ -9870,6 +10229,7 @@
  "2971008": {
   "name": "Stoutland city",
   "qid": "Q2556182",
+  "usgs_census_ft": 1160,
   "usgs_wd_ft": 1159,
   "wd_amount": 354.0,
   "wd_ft": 1161,
@@ -9880,6 +10240,7 @@
  "2971026": {
   "name": "Stoutsville village",
   "qid": "Q1992088",
+  "usgs_census_ft": 627,
   "usgs_wd_ft": 679,
   "wd_amount": 186.0,
   "wd_ft": 610,
@@ -9890,6 +10251,7 @@
  "2971044": {
   "name": "Stover city",
   "qid": "Q958883",
+  "usgs_census_ft": 1086,
   "usgs_wd_ft": 1086,
   "wd_amount": 330.0,
   "wd_ft": 1083,
@@ -9900,6 +10262,7 @@
  "2971062": {
   "name": "Strafford city",
   "qid": "Q962738",
+  "usgs_census_ft": 1486,
   "usgs_wd_ft": 1489,
   "wd_amount": 454.0,
   "wd_ft": 1490,
@@ -9910,6 +10273,7 @@
  "2971098": {
   "name": "Strasburg city",
   "qid": "Q960089",
+  "usgs_census_ft": 841,
   "usgs_wd_ft": 844,
   "wd_amount": 257.0,
   "wd_ft": 843,
@@ -9920,6 +10284,7 @@
  "2971224": {
   "name": "Sturgeon city",
   "qid": "Q962124",
+  "usgs_census_ft": 852,
   "usgs_wd_ft": 848,
   "wd_amount": 256.0,
   "wd_ft": 840,
@@ -9930,6 +10295,7 @@
  "2971368": {
   "name": "Sugar Creek city",
   "qid": "Q954196",
+  "usgs_census_ft": 900,
   "usgs_wd_ft": 811,
   "wd_amount": 250.0,
   "wd_ft": 820,
@@ -9940,6 +10306,7 @@
  "2971440": {
   "name": "Sullivan city",
   "qid": "Q957490",
+  "usgs_census_ft": 975,
   "usgs_wd_ft": 949,
   "wd_amount": 299.0,
   "wd_ft": 981,
@@ -9950,6 +10317,7 @@
  "2971508": {
   "name": "Summer Set CDP",
   "qid": "Q107260638",
+  "usgs_census_ft": 703,
   "usgs_wd_ft": 689,
   "wd_amount": 208.0,
   "wd_ft": 682,
@@ -9960,6 +10328,7 @@
  "2971512": {
   "name": "Summersville city",
   "qid": "Q962755",
+  "usgs_census_ft": 1238,
   "usgs_wd_ft": 1228,
   "wd_amount": 376.0,
   "wd_ft": 1234,
@@ -9970,6 +10339,7 @@
  "2971620": {
   "name": "Sumner town",
   "qid": "Q645391",
+  "usgs_census_ft": 678,
   "usgs_wd_ft": 677,
   "wd_amount": 208.0,
   "wd_ft": 682,
@@ -9980,6 +10350,7 @@
  "2971628": {
   "name": "Sundown CDP",
   "qid": "Q2624717",
+  "usgs_census_ft": 832,
   "usgs_wd_ft": 747,
   "wd_lat": 36.5683,
   "wd_lon": -92.6378
@@ -9987,6 +10358,7 @@
  "2971728": {
   "name": "Sunrise Beach village",
   "qid": "Q3184202",
+  "usgs_census_ft": 825,
   "usgs_wd_ft": 778,
   "wd_amount": 258.0,
   "wd_ft": 846,
@@ -9997,6 +10369,7 @@
  "2971746": {
   "name": "Sunset Hills city",
   "qid": "Q956268",
+  "usgs_census_ft": 573,
   "usgs_wd_ft": 560,
   "wd_amount": 188.0,
   "wd_ft": 617,
@@ -10007,6 +10380,7 @@
  "2971890": {
   "name": "Sweet Springs city",
   "qid": "Q966294",
+  "usgs_census_ft": 708,
   "usgs_wd_ft": 716,
   "wd_amount": 217.0,
   "wd_ft": 712,
@@ -10017,6 +10391,7 @@
  "2972034": {
   "name": "Sycamore Hills village",
   "qid": "Q2353299",
+  "usgs_census_ft": 644,
   "usgs_wd_ft": 642,
   "wd_amount": 200.0,
   "wd_ft": 656,
@@ -10027,6 +10402,7 @@
  "2972106": {
   "name": "Syracuse city",
   "qid": "Q963337",
+  "usgs_census_ft": 908,
   "usgs_wd_ft": 910,
   "wd_amount": 281.0,
   "wd_ft": 922,
@@ -10037,6 +10413,7 @@
  "2972196": {
   "name": "Tallapoosa city",
   "qid": "Q962801",
+  "usgs_census_ft": 272,
   "usgs_wd_ft": 274,
   "wd_amount": 83.0,
   "wd_ft": 272,
@@ -10047,6 +10424,7 @@
  "2972232": {
   "name": "Taneyville village",
   "qid": "Q920210",
+  "usgs_census_ft": 1073,
   "usgs_wd_ft": 1075,
   "wd_amount": 327.0,
   "wd_ft": 1073,
@@ -10057,6 +10435,7 @@
  "2972304": {
   "name": "Taos city",
   "qid": "Q955486",
+  "usgs_census_ft": 767,
   "usgs_wd_ft": 784,
   "wd_amount": 222.0,
   "wd_ft": 728,
@@ -10067,6 +10446,7 @@
  "2972340": {
   "name": "Tarkio city",
   "qid": "Q777750",
+  "usgs_census_ft": 998,
   "usgs_wd_ft": 962,
   "wd_amount": 283.0,
   "wd_ft": 928,
@@ -10077,6 +10457,7 @@
  "2972376": {
   "name": "Tarrants village",
   "qid": "Q920999",
+  "usgs_census_ft": 742,
   "usgs_wd_ft": 718,
   "wd_amount": 217.0,
   "wd_ft": 712,
@@ -10087,6 +10468,7 @@
  "2972412": {
   "name": "Tarsney Lakes CDP",
   "qid": "Q107260805",
+  "usgs_census_ft": 934,
   "usgs_wd_ft": 940,
   "wd_amount": 285.0,
   "wd_ft": 935,
@@ -10097,6 +10479,7 @@
  "2972574": {
   "name": "Tebbetts CDP",
   "qid": "Q3469190",
+  "usgs_census_ft": 543,
   "usgs_wd_ft": 594,
   "wd_amount": 166.0,
   "wd_ft": 545,
@@ -10107,6 +10490,7 @@
  "2972772": {
   "name": "Terre du Lac CDP",
   "qid": "Q3459186",
+  "usgs_census_ft": 929,
   "usgs_wd_ft": 952,
   "wd_amount": 266.0,
   "wd_ft": 873,
@@ -10117,6 +10501,7 @@
  "2972826": {
   "name": "Thayer city",
   "qid": "Q953605",
+  "usgs_census_ft": 611,
   "usgs_wd_ft": 660,
   "wd_amount": 161.0,
   "wd_ft": 528,
@@ -10127,6 +10512,7 @@
  "2972898": {
   "name": "Theodosia village",
   "qid": "Q2012378",
+  "usgs_census_ft": 867,
   "usgs_wd_ft": 814,
   "wd_amount": 271.0,
   "wd_ft": 889,
@@ -10137,6 +10523,7 @@
  "2973006": {
   "name": "Thomasville CDP",
   "qid": "Q3477910",
+  "usgs_census_ft": 642,
   "usgs_wd_ft": 641,
   "wd_lat": 36.789166666667,
   "wd_lon": -91.532222222222
@@ -10144,6 +10531,7 @@
  "2973127": {
   "name": "Three Creeks village",
   "qid": "Q7797416",
+  "usgs_census_ft": 480,
   "usgs_wd_ft": 485,
   "wd_amount": 486.0,
   "wd_ft": 486,
@@ -10154,6 +10542,7 @@
  "2973240": {
   "name": "Tightwad village",
   "qid": "Q2375092",
+  "usgs_census_ft": 868,
   "usgs_wd_ft": 868,
   "wd_amount": 267.0,
   "wd_ft": 876,
@@ -10164,6 +10553,7 @@
  "2973330": {
   "name": "Tina village",
   "qid": "Q1976648",
+  "usgs_census_ft": 744,
   "usgs_wd_ft": 746,
   "wd_amount": 220.0,
   "wd_ft": 722,
@@ -10174,6 +10564,7 @@
  "2973348": {
   "name": "Tindall town",
   "qid": "Q965195",
+  "usgs_census_ft": 789,
   "usgs_wd_ft": 784,
   "wd_amount": 241.0,
   "wd_ft": 791,
@@ -10184,6 +10575,7 @@
  "2973420": {
   "name": "Tipton city",
   "qid": "Q960333",
+  "usgs_census_ft": 926,
   "usgs_wd_ft": 924,
   "wd_amount": 282.0,
   "wd_ft": 925,
@@ -10194,6 +10586,7 @@
  "2973618": {
   "name": "Town and Country city",
   "qid": "Q966156",
+  "usgs_census_ft": 592,
   "usgs_wd_ft": 627,
   "wd_amount": 180.0,
   "wd_ft": 591,
@@ -10204,6 +10597,7 @@
  "2973690": {
   "name": "Tracy city",
   "qid": "Q954043",
+  "usgs_census_ft": 778,
   "usgs_wd_ft": 787,
   "wd_amount": 238.0,
   "wd_ft": 781,
@@ -10214,6 +10608,7 @@
  "2973816": {
   "name": "Trenton city",
   "qid": "Q964707",
+  "usgs_census_ft": 775,
   "usgs_wd_ft": 801,
   "wd_amount": 256.0,
   "wd_ft": 840,
@@ -10224,6 +10619,7 @@
  "2973852": {
   "name": "Trimble city",
   "qid": "Q960073",
+  "usgs_census_ft": 950,
   "usgs_wd_ft": 954,
   "wd_amount": 285.0,
   "wd_ft": 935,
@@ -10234,6 +10630,7 @@
  "2973870": {
   "name": "Triplett city",
   "qid": "Q774001",
+  "usgs_census_ft": 660,
   "usgs_wd_ft": 661,
   "wd_amount": 201.0,
   "wd_ft": 659,
@@ -10244,6 +10641,7 @@
  "2973942": {
   "name": "Troy city",
   "qid": "Q963410",
+  "usgs_census_ft": 544,
   "usgs_wd_ft": 588,
   "wd_amount": 166.0,
   "wd_ft": 545,
@@ -10254,6 +10652,7 @@
  "2973978": {
   "name": "Truesdale city",
   "qid": "Q960241",
+  "usgs_census_ft": 831,
   "usgs_wd_ft": 857,
   "wd_amount": 262.0,
   "wd_ft": 860,
@@ -10264,6 +10663,7 @@
  "2974014": {
   "name": "Truxton village",
   "qid": "Q1970066",
+  "usgs_census_ft": 728,
   "usgs_wd_ft": 734,
   "wd_amount": 224.0,
   "wd_ft": 735,
@@ -10274,6 +10674,7 @@
  "2974176": {
   "name": "Turney village",
   "qid": "Q2427785",
+  "usgs_census_ft": 1047,
   "usgs_wd_ft": 1050,
   "wd_amount": 321.0,
   "wd_ft": 1053,
@@ -10284,6 +10685,7 @@
  "2974194": {
   "name": "Tuscumbia town",
   "qid": "Q956037",
+  "usgs_census_ft": 724,
   "usgs_wd_ft": 715,
   "wd_amount": 176.0,
   "wd_ft": 577,
@@ -10294,6 +10696,7 @@
  "2974284": {
   "name": "Twin Oaks village",
   "qid": "Q1865765",
+  "usgs_census_ft": 560,
   "usgs_wd_ft": 569,
   "wd_amount": 181.0,
   "wd_ft": 594,
@@ -10304,6 +10707,7 @@
  "2974473": {
   "name": "Umber View Heights village",
   "qid": "Q2027318",
+  "usgs_census_ft": 1044,
   "usgs_wd_ft": 1062,
   "wd_amount": 320.0,
   "wd_ft": 1050,
@@ -10314,6 +10718,7 @@
  "2974626": {
   "name": "Union city",
   "qid": "Q1001710",
+  "usgs_census_ft": 530,
   "usgs_wd_ft": 562,
   "wd_amount": 162.0,
   "wd_ft": 531,
@@ -10324,6 +10729,7 @@
  "2975130": {
   "name": "Union Star town",
   "qid": "Q958765",
+  "usgs_census_ft": 968,
   "usgs_wd_ft": 982,
   "wd_amount": 292.0,
   "wd_ft": 958,
@@ -10334,6 +10740,7 @@
  "2975166": {
   "name": "Unionville city",
   "qid": "Q598853",
+  "usgs_census_ft": 1048,
   "usgs_wd_ft": 1054,
   "wd_amount": 324.0,
   "wd_ft": 1063,
@@ -10344,6 +10751,7 @@
  "2975202": {
   "name": "Unity Village village",
   "qid": "Q2333354",
+  "usgs_census_ft": 853,
   "usgs_wd_ft": 879,
   "wd_amount": 285.0,
   "wd_ft": 935,
@@ -10354,6 +10762,7 @@
  "2975220": {
   "name": "University City city",
   "qid": "Q959885",
+  "usgs_census_ft": 525,
   "usgs_wd_ft": 552,
   "wd_amount": 161.0,
   "wd_ft": 528,
@@ -10364,6 +10773,7 @@
  "2975238": {
   "name": "Uplands Park village",
   "qid": "Q2752544",
+  "usgs_census_ft": 604,
   "usgs_wd_ft": 573,
   "wd_amount": 186.0,
   "wd_ft": 610,
@@ -10374,6 +10784,7 @@
  "2975310": {
   "name": "Urbana city",
   "qid": "Q959522",
+  "usgs_census_ft": 1033,
   "usgs_wd_ft": 1043,
   "wd_amount": 322.0,
   "wd_ft": 1056,
@@ -10384,6 +10795,7 @@
  "2975346": {
   "name": "Urich city",
   "qid": "Q953695",
+  "usgs_census_ft": 765,
   "usgs_wd_ft": 770,
   "wd_amount": 240.0,
   "wd_ft": 787,
@@ -10394,6 +10806,7 @@
  "2975364": {
   "name": "Utica village",
   "qid": "Q2552261",
+  "usgs_census_ft": 748,
   "usgs_wd_ft": 767,
   "wd_amount": 232.0,
   "wd_ft": 761,
@@ -10404,6 +10817,7 @@
  "2975472": {
   "name": "Valley Park city",
   "qid": "Q967203",
+  "usgs_census_ft": 437,
   "usgs_wd_ft": 424,
   "wd_amount": 130.0,
   "wd_ft": 427,
@@ -10414,6 +10828,7 @@
  "2975580": {
   "name": "Van Buren town",
   "qid": "Q961281",
+  "usgs_census_ft": 590,
   "usgs_wd_ft": 588,
   "wd_amount": 144.0,
   "wd_ft": 472,
@@ -10424,6 +10839,7 @@
  "2975688": {
   "name": "Vandalia city",
   "qid": "Q960362",
+  "usgs_census_ft": 765,
   "usgs_wd_ft": 765,
   "wd_amount": 232.0,
   "wd_ft": 761,
@@ -10434,6 +10850,7 @@
  "2975706": {
   "name": "Vandiver village",
   "qid": "Q2037197",
+  "usgs_census_ft": 812,
   "usgs_wd_ft": 808,
   "wd_amount": 247.0,
   "wd_ft": 810,
@@ -10444,6 +10861,7 @@
  "2975724": {
   "name": "Vanduser village",
   "qid": "Q2885458",
+  "usgs_census_ft": 313,
   "usgs_wd_ft": 312,
   "wd_amount": 95.0,
   "wd_ft": 312,
@@ -10454,6 +10872,7 @@
  "2975796": {
   "name": "Velda City city",
   "qid": "Q953870",
+  "usgs_census_ft": 606,
   "usgs_wd_ft": 610,
   "wd_amount": 192.0,
   "wd_ft": 630,
@@ -10464,6 +10883,7 @@
  "2975814": {
   "name": "Velda Village Hills city",
   "qid": "Q2349629",
+  "usgs_census_ft": 571,
   "usgs_wd_ft": 571,
   "wd_amount": 171.0,
   "wd_ft": 561,
@@ -10474,6 +10894,7 @@
  "2975886": {
   "name": "Verona town",
   "qid": "Q959082",
+  "usgs_census_ft": 1355,
   "usgs_wd_ft": 1285,
   "wd_amount": 390.0,
   "wd_ft": 1280,
@@ -10484,6 +10905,7 @@
  "2975922": {
   "name": "Versailles city",
   "qid": "Q963265",
+  "usgs_census_ft": 991,
   "usgs_wd_ft": 1010,
   "wd_amount": 315.0,
   "wd_ft": 1033,
@@ -10494,6 +10916,7 @@
  "2975994": {
   "name": "Vibbard CDP",
   "qid": "Q28004303",
+  "usgs_census_ft": 1002,
   "usgs_wd_ft": 1045,
   "wd_amount": 316.0,
   "wd_ft": 1037,
@@ -10504,6 +10927,7 @@
  "2976012": {
   "name": "Viburnum city",
   "qid": "Q771422",
+  "usgs_census_ft": 1263,
   "usgs_wd_ft": 1247,
   "wd_amount": 387.0,
   "wd_ft": 1270,
@@ -10514,6 +10938,7 @@
  "2976102": {
   "name": "Vienna city",
   "qid": "Q952461",
+  "usgs_census_ft": 841,
   "usgs_wd_ft": 858,
   "wd_amount": 267.0,
   "wd_ft": 876,
@@ -10524,6 +10949,7 @@
  "2976157": {
   "name": "Village of Four Seasons village",
   "qid": "Q3009595",
+  "usgs_census_ft": 756,
   "usgs_wd_ft": 781,
   "wd_amount": 225.0,
   "wd_ft": 738,
@@ -10534,6 +10960,7 @@
  "2976192": {
   "name": "Villa Ridge CDP",
   "qid": "Q964206",
+  "usgs_census_ft": 632,
   "usgs_wd_ft": 644,
   "wd_amount": 201.0,
   "wd_ft": 659,
@@ -10544,6 +10971,7 @@
  "2976246": {
   "name": "Vinita Park city",
   "qid": "Q953975",
+  "usgs_census_ft": 592,
   "usgs_wd_ft": 596,
   "wd_amount": 189.0,
   "wd_ft": 620,
@@ -10554,6 +10982,7 @@
  "2976390": {
   "name": "Vista village",
   "qid": "Q3321768",
+  "usgs_census_ft": 871,
   "usgs_wd_ft": 871,
   "wd_amount": 266.0,
   "wd_ft": 873,
@@ -10564,6 +10993,7 @@
  "2976444": {
   "name": "Waco city",
   "qid": "Q958754",
+  "usgs_census_ft": 903,
   "usgs_wd_ft": 902,
   "wd_amount": 275.0,
   "wd_ft": 902,
@@ -10574,6 +11004,7 @@
  "2976660": {
   "name": "Walker city",
   "qid": "Q260705",
+  "usgs_census_ft": 852,
   "usgs_wd_ft": 853,
   "wd_amount": 260.0,
   "wd_ft": 853,
@@ -10584,6 +11015,7 @@
  "2976840": {
   "name": "Walnut Grove city",
   "qid": "Q954111",
+  "usgs_census_ft": 1211,
   "usgs_wd_ft": 1211,
   "wd_amount": 368.0,
   "wd_ft": 1207,
@@ -10594,6 +11026,7 @@
  "2976966": {
   "name": "Wardell town",
   "qid": "Q967143",
+  "usgs_census_ft": 270,
   "usgs_wd_ft": 271,
   "wd_amount": 84.0,
   "wd_ft": 276,
@@ -10604,6 +11037,7 @@
  "2977002": {
   "name": "Wardsville village",
   "qid": "Q2251257",
+  "usgs_census_ft": 731,
   "usgs_wd_ft": 773,
   "wd_amount": 238.0,
   "wd_ft": 781,
@@ -10614,6 +11048,7 @@
  "2977092": {
   "name": "Warrensburg city",
   "qid": "Q959761",
+  "usgs_census_ft": 812,
   "usgs_wd_ft": 871,
   "wd_amount": 263.0,
   "wd_ft": 863,
@@ -10624,6 +11059,7 @@
  "2977128": {
   "name": "Warrenton city",
   "qid": "Q956218",
+  "usgs_census_ft": 859,
   "usgs_wd_ft": 852,
   "wd_amount": 252.0,
   "wd_ft": 827,
@@ -10634,6 +11070,7 @@
  "2977146": {
   "name": "Warsaw city",
   "qid": "Q967161",
+  "usgs_census_ft": 713,
   "usgs_wd_ft": 733,
   "wd_amount": 218.0,
   "wd_ft": 715,
@@ -10644,6 +11081,7 @@
  "2977182": {
   "name": "Warson Woods city",
   "qid": "Q961687",
+  "usgs_census_ft": 593,
   "usgs_wd_ft": 594,
   "wd_amount": 163.0,
   "wd_ft": 535,
@@ -10654,6 +11092,7 @@
  "2977200": {
   "name": "Washburn city",
   "qid": "Q961532",
+  "usgs_census_ft": 1479,
   "usgs_wd_ft": 1466,
   "wd_amount": 447.0,
   "wd_ft": 1467,
@@ -10664,6 +11103,7 @@
  "2977416": {
   "name": "Washington city",
   "qid": "Q761885",
+  "usgs_census_ft": 559,
   "usgs_wd_ft": 533,
   "wd_amount": 168.0,
   "wd_ft": 551,
@@ -10674,6 +11114,7 @@
  "2977794": {
   "name": "Wasola CDP",
   "qid": "Q3459269",
+  "usgs_census_ft": 1204,
   "usgs_wd_ft": 1286,
   "wd_amount": 390.0,
   "wd_ft": 1280,
@@ -10684,6 +11125,7 @@
  "2977848": {
   "name": "Watson village",
   "qid": "Q2602449",
+  "usgs_census_ft": 899,
   "usgs_wd_ft": 899,
   "wd_amount": 274.0,
   "wd_ft": 899,
@@ -10694,6 +11136,7 @@
  "2977866": {
   "name": "Waverly city",
   "qid": "Q953839",
+  "usgs_census_ft": 791,
   "usgs_wd_ft": 820,
   "wd_amount": 248.0,
   "wd_ft": 814,
@@ -10704,6 +11147,7 @@
  "2977920": {
   "name": "Wayland city",
   "qid": "Q586860",
+  "usgs_census_ft": 535,
   "usgs_wd_ft": 535,
   "wd_amount": 161.0,
   "wd_ft": 528,
@@ -10714,6 +11158,7 @@
  "2977992": {
   "name": "Waynesville city",
   "qid": "Q589670",
+  "usgs_census_ft": 869,
   "usgs_wd_ft": 814,
   "wd_amount": 246.0,
   "wd_ft": 807,
@@ -10724,6 +11169,7 @@
  "2978028": {
   "name": "Weatherby town",
   "qid": "Q958844",
+  "usgs_census_ft": 876,
   "usgs_wd_ft": 884,
   "wd_amount": 268.0,
   "wd_ft": 879,
@@ -10734,6 +11180,7 @@
  "2978046": {
   "name": "Weatherby Lake city",
   "qid": "Q660424",
+  "usgs_census_ft": 902,
   "usgs_wd_ft": 929,
   "wd_amount": 278.0,
   "wd_ft": 912,
@@ -10744,6 +11191,7 @@
  "2978064": {
   "name": "Weaubleau city",
   "qid": "Q960401",
+  "usgs_census_ft": 988,
   "usgs_wd_ft": 989,
   "wd_amount": 298.0,
   "wd_ft": 978,
@@ -10754,6 +11202,7 @@
  "2978118": {
   "name": "Webb City city",
   "qid": "Q966405",
+  "usgs_census_ft": 1003,
   "usgs_wd_ft": 1011,
   "wd_amount": 305.0,
   "wd_ft": 1001,
@@ -10764,6 +11213,7 @@
  "2978154": {
   "name": "Webster Groves city",
   "qid": "Q943352",
+  "usgs_census_ft": 563,
   "usgs_wd_ft": 556,
   "wd_amount": 170.0,
   "wd_ft": 558,
@@ -10774,6 +11224,7 @@
  "2978226": {
   "name": "Weingarten CDP",
   "qid": "Q3469127",
+  "usgs_census_ft": 805,
   "usgs_wd_ft": 834,
   "wd_lat": 37.8875,
   "wd_lon": -90.214444444444
@@ -10781,6 +11232,7 @@
  "2978314": {
   "name": "Weldon Spring city",
   "qid": "Q959598",
+  "usgs_census_ft": 595,
   "usgs_wd_ft": 615,
   "wd_amount": 165.0,
   "wd_ft": 541,
@@ -10791,6 +11243,7 @@
  "2978334": {
   "name": "Weldon Spring Heights town",
   "qid": "Q962857",
+  "usgs_census_ft": 622,
   "usgs_wd_ft": 623,
   "wd_amount": 188.0,
   "wd_ft": 617,
@@ -10801,6 +11254,7 @@
  "2978352": {
   "name": "Wellington city",
   "qid": "Q965903",
+  "usgs_census_ft": 694,
   "usgs_wd_ft": 810,
   "wd_amount": 240.0,
   "wd_ft": 787,
@@ -10811,6 +11265,7 @@
  "2978370": {
   "name": "Wellston city",
   "qid": "Q965114",
+  "usgs_census_ft": 550,
   "usgs_wd_ft": 561,
   "wd_amount": 158.0,
   "wd_ft": 518,
@@ -10821,6 +11276,7 @@
  "2978406": {
   "name": "Wellsville city",
   "qid": "Q960182",
+  "usgs_census_ft": 815,
   "usgs_wd_ft": 814,
   "wd_amount": 249.0,
   "wd_ft": 817,
@@ -10831,6 +11287,7 @@
  "2978424": {
   "name": "Wentworth village",
   "qid": "Q539714",
+  "usgs_census_ft": 1217,
   "usgs_wd_ft": 1220,
   "wd_amount": 373.0,
   "wd_ft": 1224,
@@ -10841,6 +11298,7 @@
  "2978442": {
   "name": "Wentzville city",
   "qid": "Q80859",
+  "usgs_census_ft": 621,
   "usgs_wd_ft": 603,
   "wd_amount": 190.0,
   "wd_ft": 623,
@@ -10851,6 +11309,7 @@
  "2978514": {
   "name": "West Alton city",
   "qid": "Q960205",
+  "usgs_census_ft": 423,
   "usgs_wd_ft": 428,
   "wd_amount": 135.0,
   "wd_ft": 443,
@@ -10861,6 +11320,7 @@
  "2978622": {
   "name": "Westboro city",
   "qid": "Q960062",
+  "usgs_census_ft": 1000,
   "usgs_wd_ft": 997,
   "wd_amount": 298.0,
   "wd_ft": 978,
@@ -10871,6 +11331,7 @@
  "2978838": {
   "name": "West Line village",
   "qid": "Q2071351",
+  "usgs_census_ft": 901,
   "usgs_wd_ft": 926,
   "wd_amount": 279.0,
   "wd_ft": 915,
@@ -10881,6 +11342,7 @@
  "2978856": {
   "name": "Weston city",
   "qid": "Q579781",
+  "usgs_census_ft": 955,
   "usgs_wd_ft": 863,
   "wd_amount": 243.0,
   "wd_ft": 797,
@@ -10891,6 +11353,7 @@
  "2978910": {
   "name": "Westphalia city",
   "qid": "Q962207",
+  "usgs_census_ft": 591,
   "usgs_wd_ft": 613,
   "wd_amount": 186.0,
   "wd_ft": 610,
@@ -10901,6 +11364,7 @@
  "2978928": {
   "name": "West Plains city",
   "qid": "Q966271",
+  "usgs_census_ft": 995,
   "usgs_wd_ft": 977,
   "wd_amount": 306.0,
   "wd_ft": 1004,
@@ -10911,6 +11375,7 @@
  "2979000": {
   "name": "West Sullivan town",
   "qid": "Q3459754",
+  "usgs_census_ft": 973,
   "usgs_wd_ft": 981,
   "wd_lat": 38.1875,
   "wd_lon": -91.196111111111
@@ -10918,6 +11383,7 @@
  "2979054": {
   "name": "Westwood village",
   "qid": "Q2898381",
+  "usgs_census_ft": 586,
   "usgs_wd_ft": 574,
   "wd_amount": 190.0,
   "wd_ft": 623,
@@ -10928,6 +11394,7 @@
  "2979090": {
   "name": "Wheatland city",
   "qid": "Q383916",
+  "usgs_census_ft": 1066,
   "usgs_wd_ft": 1063,
   "wd_amount": 321.0,
   "wd_ft": 1053,
@@ -10938,6 +11405,7 @@
  "2979126": {
   "name": "Wheaton city",
   "qid": "Q960346",
+  "usgs_census_ft": 1371,
   "usgs_wd_ft": 1381,
   "wd_amount": 421.0,
   "wd_ft": 1381,
@@ -10948,6 +11416,7 @@
  "2979180": {
   "name": "Wheeling city",
   "qid": "Q959991",
+  "usgs_census_ft": 744,
   "usgs_wd_ft": 746,
   "wd_amount": 228.0,
   "wd_ft": 748,
@@ -10958,6 +11427,7 @@
  "2979288": {
   "name": "White Branch CDP",
   "qid": "Q7994491",
+  "usgs_census_ft": 753,
   "usgs_wd_ft": 694,
   "wd_amount": 699.0,
   "wd_ft": 699,
@@ -10968,6 +11438,7 @@
  "2979432": {
   "name": "Whiteman AFB CDP",
   "qid": "Q49370811",
+  "usgs_census_ft": 840,
   "usgs_wd_ft": 836,
   "wd_amount": 833.0,
   "wd_ft": 833,
@@ -10978,6 +11449,7 @@
  "2979468": {
   "name": "White Oak CDP",
   "qid": "Q7995124",
+  "usgs_census_ft": 271,
   "usgs_wd_ft": 270,
   "wd_amount": 82.0,
   "wd_ft": 269,
@@ -10988,6 +11460,7 @@
  "2979558": {
   "name": "Whiteside village",
   "qid": "Q2409506",
+  "usgs_census_ft": 801,
   "usgs_wd_ft": 797,
   "wd_amount": 243.0,
   "wd_ft": 797,
@@ -10998,6 +11471,7 @@
  "2979612": {
   "name": "Whitewater town",
   "qid": "Q954427",
+  "usgs_census_ft": 369,
   "usgs_wd_ft": 368,
   "wd_amount": 114.0,
   "wd_ft": 374,
@@ -11008,6 +11482,7 @@
  "2979684": {
   "name": "Whiting CDP",
   "qid": "Q27986030",
+  "usgs_census_ft": 307,
   "usgs_wd_ft": 306,
   "wd_amount": 94.0,
   "wd_ft": 308,
@@ -11018,6 +11493,7 @@
  "2979756": {
   "name": "Wilbur Park village",
   "qid": "Q2168195",
+  "usgs_census_ft": 508,
   "usgs_wd_ft": 516,
   "wd_amount": 159.0,
   "wd_ft": 522,
@@ -11028,6 +11504,7 @@
  "2979820": {
   "name": "Wildwood city",
   "qid": "Q475443",
+  "usgs_census_ft": 764,
   "usgs_wd_ft": 740,
   "wd_amount": 230.0,
   "wd_ft": 755,
@@ -11038,6 +11515,7 @@
  "2979882": {
   "name": "Willard city",
   "qid": "Q953647",
+  "usgs_census_ft": 1193,
   "usgs_wd_ft": 1212,
   "wd_amount": 377.0,
   "wd_ft": 1237,
@@ -11048,6 +11526,7 @@
  "2980008": {
   "name": "Williamstown CDP",
   "qid": "Q7217645",
+  "usgs_census_ft": 724,
   "usgs_wd_ft": 724,
   "wd_amount": 221.0,
   "wd_ft": 725,
@@ -11058,6 +11537,7 @@
  "2980026": {
   "name": "Williamsville city",
   "qid": "Q965978",
+  "usgs_census_ft": 398,
   "usgs_wd_ft": 400,
   "wd_amount": 125.0,
   "wd_ft": 410,
@@ -11068,6 +11548,7 @@
  "2980098": {
   "name": "Willow Springs city",
   "qid": "Q957431",
+  "usgs_census_ft": 1226,
   "usgs_wd_ft": 1251,
   "wd_amount": 387.0,
   "wd_ft": 1270,
@@ -11078,6 +11559,7 @@
  "2980260": {
   "name": "Wilson City village",
   "qid": "Q2009564",
+  "usgs_census_ft": 313,
   "usgs_wd_ft": 313,
   "wd_amount": 96.0,
   "wd_ft": 315,
@@ -11088,6 +11570,7 @@
  "2980314": {
   "name": "Winchester city",
   "qid": "Q961793",
+  "usgs_census_ft": 624,
   "usgs_wd_ft": 629,
   "wd_amount": 190.0,
   "wd_ft": 623,
@@ -11098,6 +11581,7 @@
  "2980350": {
   "name": "Windsor city",
   "qid": "Q958551",
+  "usgs_census_ft": 912,
   "usgs_wd_ft": 908,
   "wd_amount": 278.0,
   "wd_ft": 912,
@@ -11108,6 +11592,7 @@
  "2980380": {
   "name": "Windsor Place village",
   "qid": "Q3709213",
+  "usgs_census_ft": 615,
   "usgs_wd_ft": 688,
   "wd_lat": 38.932777777778,
   "wd_lon": -92.693333333333
@@ -11115,6 +11600,7 @@
  "2980422": {
   "name": "Winfield city",
   "qid": "Q2051482",
+  "usgs_census_ft": 548,
   "usgs_wd_ft": 469,
   "wd_amount": 137.0,
   "wd_ft": 449,
@@ -11125,6 +11611,7 @@
  "2980440": {
   "name": "Winigan CDP",
   "qid": "Q3459167",
+  "usgs_census_ft": 955,
   "usgs_wd_ft": 1004,
   "wd_amount": 306.0,
   "wd_ft": 1004,
@@ -11135,6 +11622,7 @@
  "2980512": {
   "name": "Winona city",
   "qid": "Q953956",
+  "usgs_census_ft": 909,
   "usgs_wd_ft": 912,
   "wd_amount": 284.0,
   "wd_ft": 932,
@@ -11145,6 +11633,7 @@
  "2980548": {
   "name": "Winston village",
   "qid": "Q2614191",
+  "usgs_census_ft": 1056,
   "usgs_wd_ft": 1054,
   "wd_amount": 320.0,
   "wd_ft": 1050,
@@ -11155,6 +11644,7 @@
  "2980767": {
   "name": "Wood Heights city",
   "qid": "Q954125",
+  "usgs_census_ft": 1042,
   "usgs_wd_ft": 1056,
   "wd_amount": 322.0,
   "wd_ft": 1056,
@@ -11165,6 +11655,7 @@
  "2980962": {
   "name": "Woodson Terrace city",
   "qid": "Q953770",
+  "usgs_census_ft": 592,
   "usgs_wd_ft": 601,
   "wd_amount": 193.0,
   "wd_ft": 633,
@@ -11175,6 +11666,7 @@
  "2981016": {
   "name": "Wooldridge village",
   "qid": "Q2257333",
+  "usgs_census_ft": 580,
   "usgs_wd_ft": 576,
   "wd_amount": 184.0,
   "wd_ft": 604,
@@ -11185,6 +11677,7 @@
  "2981070": {
   "name": "Worth village",
   "qid": "Q954979",
+  "usgs_census_ft": 944,
   "usgs_wd_ft": 937,
   "wd_amount": 281.0,
   "wd_ft": 922,
@@ -11195,6 +11688,7 @@
  "2981088": {
   "name": "Wortham CDP",
   "qid": "Q6168326",
+  "usgs_census_ft": 885,
   "usgs_wd_ft": 885,
   "wd_lat": 37.8397,
   "wd_lon": -90.6036
@@ -11202,6 +11696,7 @@
  "2981106": {
   "name": "Worthington village",
   "qid": "Q2964625",
+  "usgs_census_ft": 808,
   "usgs_wd_ft": 806,
   "wd_amount": 247.0,
   "wd_ft": 810,
@@ -11212,6 +11707,7 @@
  "2981124": {
   "name": "Wright City city",
   "qid": "Q966192",
+  "usgs_census_ft": 753,
   "usgs_wd_ft": 721,
   "wd_amount": 223.0,
   "wd_ft": 732,
@@ -11222,6 +11718,7 @@
  "2981142": {
   "name": "Wyaconda city",
   "qid": "Q958832",
+  "usgs_census_ft": 748,
   "usgs_wd_ft": 757,
   "wd_amount": 226.0,
   "wd_ft": 741,
@@ -11232,6 +11729,7 @@
  "2981178": {
   "name": "Wyatt city",
   "qid": "Q960282",
+  "usgs_census_ft": 313,
   "usgs_wd_ft": 313,
   "wd_amount": 96.0,
   "wd_ft": 315,
@@ -11242,6 +11740,7 @@
  "2981430": {
   "name": "Zalma CDP",
   "qid": "Q2061035",
+  "usgs_census_ft": 411,
   "usgs_wd_ft": 375,
   "wd_amount": 113.0,
   "wd_ft": 371,
