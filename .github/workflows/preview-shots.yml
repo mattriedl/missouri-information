@@ -2,6 +2,9 @@ name: preview-shots (temporary)
 on:
   push:
     branches: [color-preview]
+    paths: ['.github/workflows/preview-shots.yml']
+permissions:
+  contents: write
 jobs:
   shots:
     runs-on: ubuntu-latest
@@ -16,5 +19,6 @@ jobs:
             google-chrome --headless=new --no-sandbox --hide-scrollbars --virtual-time-budget=8000 --window-size=390,2600 --screenshot=shots/$n-390.png "http://localhost:8080$u"
           done
           ls -la shots
-      - uses: actions/upload-artifact@v4
-        with: {name: shots, path: shots}
+      - run: |
+          git config user.name "preview-bot"; git config user.email "noreply@github.com"
+          git add shots && git commit -m "Preview screenshots [skip ci]" && git push
