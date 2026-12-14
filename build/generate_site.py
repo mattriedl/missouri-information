@@ -151,7 +151,7 @@ def hills(seed, layers=4, w=1200, h=150):
     def r():
         k[0] += 1
         return hsh[k[0] % len(hsh)] / 255
-    fills = ['#5b2a35', '#7a3341', '#3f6b4a', '#2f5139']
+    fills = ['#2a5381', '#3d6d9f', '#3f7a55', '#2f6145']
     paths = []
     for L_ in range(layers):
         base = h * (0.42 + 0.15 * L_)           # average height of this ridgeline
@@ -291,7 +291,7 @@ def head(title, desc, path, og_type='website', image=None, ld_objs=(), noindex=F
             f'<title>{e(title)}</title><meta name="description" content="{e(desc)}">'
             + ('<meta name="robots" content="noindex">' if noindex else '') +
             f'<link rel="canonical" href="{url}"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">'
-            f'<meta name="theme-color" content="#2a1a1f">'
+            f'<meta name="theme-color" content="#153b66">'
             f'<meta property="og:site_name" content="{SITE_NAME}"><meta property="og:locale" content="en_US"><meta property="og:type" content="{og_type}">'
             f'<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{url}">'
             f'<meta property="og:image" content="{e(img)}"><meta name="twitter:card" content="summary_large_image">'

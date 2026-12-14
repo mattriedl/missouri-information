@@ -2,7 +2,7 @@
 
 Static guide to every Missouri city, town, village, census-designated place, county and region. Sister site to
 oregoninformation.com, washingtoninformation.com and nevadainformation.com, with its own Missouri look
-(oxblood, Ozark green and cream, Archivo and Literata type, rolling-hills headers and a Gateway Arch mark).
+(state-flag blue, flag red, bluebird blue, Ozark green and Arch gold, Archivo and Literata type, rolling-hills headers and a Gateway Arch mark).
 
 The deployable site is in **`public/`** (committed, so any host can serve it as-is). Everything that makes it is in `build/`.
 
