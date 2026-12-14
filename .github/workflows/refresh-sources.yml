@@ -21,7 +21,7 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 270
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -33,6 +33,7 @@ jobs:
         run: python3 build/fetch_sources.py
       - name: Check elevations (Wikidata with units, USGS ground elevation)
         continue-on-error: true
+        timeout-minutes: 75
         env: { BOT_UA: "MissouriInformationBot/1.0 (https://missouriinformation.com; site build script)" }
         run: python3 build/fetch_elev.py
       - name: Assemble data and build the site
