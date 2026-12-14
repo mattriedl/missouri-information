@@ -1,0 +1,20 @@
+name: preview-shots (temporary)
+on:
+  push:
+    branches: [color-preview]
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cd public && (python3 -m http.server 8080 >/dev/null 2>&1 &) && sleep 2 && cd ..
+          mkdir shots
+          for p in "home:/" "city:/cities/columbia/" "blog:/blog/does-it-snow-in-missouri/" "counties:/counties/"; do
+            n=${p%%:*}; u=${p#*:}
+            google-chrome --headless=new --no-sandbox --hide-scrollbars --virtual-time-budget=8000 --window-size=1440,2400 --screenshot=shots/$n-1440.png "http://localhost:8080$u"
+            google-chrome --headless=new --no-sandbox --hide-scrollbars --virtual-time-budget=8000 --window-size=390,2600 --screenshot=shots/$n-390.png "http://localhost:8080$u"
+          done
+          ls -la shots
+      - uses: actions/upload-artifact@v4
+        with: {name: shots, path: shots}
