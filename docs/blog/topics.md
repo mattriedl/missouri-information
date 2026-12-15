@@ -11,11 +11,11 @@ sites, so a complete, current, sourced guide can win. Re-check metrics and the l
 | 2026-12-12 | new-years-eve-st-louis | new years eve st louis | 1,000 / 0 (new years eve events st louis 390 / 0) |
 | 2026-12-12 | new-years-eve-kansas-city | new years eve kansas city | 1,000 / 0 (new years eve events kansas city 590 / 0; union station new years eve 170 / 1) |
 | 2026-12-12 | does-it-snow-in-missouri | does it snow in missouri | 1,300 / 9 (secondaries per queue research: snowfall in missouri, does it snow in st louis, does it snow in kansas city, when does it snow in missouri) |
+| 2026-12-14 | skiing-in-missouri | skiing in missouri | 1,000 / 13 (hidden valley ski resort 18,100 / 12; snow creek ski 3,600 / 3; ski resorts in missouri 260 / 13; hidden valley lift tickets 170 / 13; snow tubing missouri 110 / 19) |
 
 ## Queued (written and checked; publish the lowest number first, see WRITING-GUIDE.md section 0)
 | # | Slug | Primary keyword | Volume / KD | Information gain |
 |---|---|---|---|---|
-| 02 | skiing-in-missouri | skiing in missouri | 1,000 / 13 | Hidden Valley vs Snow Creek table from each resort's stats; opening status and last season's hours (re-check); manmade-snow tips and the only other tubing hill |
 | 03 | cost-of-living-in-missouri | cost of living in missouri | 1,600 / 8 | 7-metro table of MERIC index, BEA price parities, HUD fair market rents and MIT living wage; 2026 tax summary; minimum wage on Jan 1, 2027 |
 
 ## Backlog (work top to bottom unless a more timely idea clearly wins)
