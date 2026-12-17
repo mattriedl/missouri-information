@@ -12,6 +12,7 @@ sites, so a complete, current, sourced guide can win. Re-check metrics and the l
 | 2026-12-12 | new-years-eve-kansas-city | new years eve kansas city | 1,000 / 0 (new years eve events kansas city 590 / 0; union station new years eve 170 / 1) |
 | 2026-12-12 | does-it-snow-in-missouri | does it snow in missouri | 1,300 / 9 (secondaries per queue research: snowfall in missouri, does it snow in st louis, does it snow in kansas city, when does it snow in missouri) |
 | 2026-12-14 | skiing-in-missouri | skiing in missouri | 1,000 / 13 (hidden valley ski resort 18,100 / 12; snow creek ski 3,600 / 3; ski resorts in missouri 260 / 13; hidden valley lift tickets 170 / 13; snow tubing missouri 110 / 19) |
+| 2026-12-17 | things-to-do-in-springfield-mo | things to do in springfield mo | 22,200 / 9 (springfield mo attractions 22,200 / 9; fun things to do 2,900 / 14; free things to do 1,000 / 8; fantastic caverns 22,200 / 12; dickerson park zoo 14,800 / 6; springfield botanical gardens 2,400 / 0) |
 
 ## Queued (written and checked; publish the lowest number first, see WRITING-GUIDE.md section 0)
 | # | Slug | Primary keyword | Volume / KD | Information gain |
@@ -34,7 +35,6 @@ sites, so a complete, current, sourced guide can win. Re-check metrics and the l
 | Float trips in Missouri | float trips missouri | 4,400 / 21 | float trips in missouri 4,400 / 12; current river float trips 2,400 / 6; missouri float trips near st louis 260 / 4; float trips and cabins in missouri 390 / 18; eminence mo float trip 320 / 25; eleven point river float trips 320 / 0. Publish April. Rivers comparison table, NPS ONSR rules (alcohol/cooler rules), river level gauges |
 | Moving to Missouri: license, registration and taxes | missouri car registration | 4,400 / 0 | missouri drivers license 5,400 / 7; moving to missouri 390 / 0; moving to missouri register car 30 / 0; things to know before moving to missouri 20 / 0. New-resident steps from MO DOR (30-day rules, inspections, personal property tax). YMYL: cite DOR |
 | Missouri income tax | missouri income tax | 9,900 / 1 | missouri sales tax 4,400 / 0; missouri property tax 6,600 / 31. YMYL: current-year rates and brackets from dor.mo.gov only, no advice; check for recent law changes |
-| Things to do in Springfield MO | things to do in springfield mo | 22,200 / 9 | Bass Pro / Wonders of Wildlife, Fantastic Caverns, Dickerson Park Zoo, Route 66 history; check overlap with /cities/springfield/ |
 | Things to do in Branson | things to do in branson | 22,200 / 14 | things to do in branson in winter 260 / 0; branson in december 480 / 7 (seasonal spin-off for next November) |
 | Ghost towns in Missouri | ghost towns in missouri | 720 / 0 | Washington State's ghost town post ranked fast; verify every site's access and status |
 | Best state parks in Missouri | best state parks in missouri | 590 / 7 | missouri state parks 12,100 / 20; roaring river state park 27,100 / 10; elephant rocks state park 12,100 / 4; johnsons shut ins 3,600 / 10. Publish April-May |
