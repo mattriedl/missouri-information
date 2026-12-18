@@ -13,11 +13,12 @@ sites, so a complete, current, sourced guide can win. Re-check metrics and the l
 | 2026-12-12 | does-it-snow-in-missouri | does it snow in missouri | 1,300 / 9 (secondaries per queue research: snowfall in missouri, does it snow in st louis, does it snow in kansas city, when does it snow in missouri) |
 | 2026-12-14 | skiing-in-missouri | skiing in missouri | 1,000 / 13 (hidden valley ski resort 18,100 / 12; snow creek ski 3,600 / 3; ski resorts in missouri 260 / 13; hidden valley lift tickets 170 / 13; snow tubing missouri 110 / 19) |
 | 2026-12-17 | things-to-do-in-springfield-mo | things to do in springfield mo | 22,200 / 9 (springfield mo attractions 22,200 / 9; fun things to do 2,900 / 14; free things to do 1,000 / 8; fantastic caverns 22,200 / 12; dickerson park zoo 14,800 / 6; springfield botanical gardens 2,400 / 0) |
+| 2026-12-17 | cost-of-living-in-missouri | cost of living in missouri | 1,600 / 8 (cost of living in kansas city 1,300 / 2; cost of living in st louis 1,300 / 15; cost of living in springfield missouri 390 / 4; cost of living in columbia missouri 260 / 8; average rent in missouri 260 / 0; what is the cost of living in missouri 210 / 4; average cost of living in missouri 140 / 3). Refresh when MERIC (quarterly), 2021-2025 ACS five-year (January 2027) or MIT update |
 
 ## Queued (written and checked; publish the lowest number first, see WRITING-GUIDE.md section 0)
 | # | Slug | Primary keyword | Volume / KD | Information gain |
 |---|---|---|---|---|
-| 03 | cost-of-living-in-missouri | cost of living in missouri | 1,600 / 8 | 7-metro table of MERIC index, BEA price parities, HUD fair market rents and MIT living wage; 2026 tax summary; minimum wage on Jan 1, 2027 |
+| - | (queue empty: research the next topic from the Backlog) | | | |
 
 ## Backlog (work top to bottom unless a more timely idea clearly wins)
 | Topic | Primary keyword | Volume / KD | Long tails and notes |

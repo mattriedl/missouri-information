@@ -1,6 +1,6 @@
 {
 "/": [
-"93c82d7ebcea514e33a1ce064ec6a251d8cbb824c8cb2e633e012ba24a154893",
+"5a5da310ac55b8329a4af286b35c1ac9cde879de52d05514077d6dcc721d031d",
 "2026-12-17"
 ],
 "/about/": [
@@ -12,7 +12,11 @@
 "2026-12-12"
 ],
 "/blog/": [
-"31def34aaa2f6c67afffae121d87a6c46ee97044945a9f902fc724dea126cc0a",
+"3949b9e908444b7b18a6075d5d0336156d91361422706d33dd5b57341d01f88a",
+"2026-12-17"
+],
+"/blog/cost-of-living-in-missouri/": [
+"edaf2e217e5b0181007842bb9605bbee56c7d012d2ea20b0b528ed4c2f4a1adb",
 "2026-12-17"
 ],
 "/blog/does-it-snow-in-missouri/": [
@@ -680,8 +684,8 @@
 "2026-12-14"
 ],
 "/cities/cape-girardeau/": [
-"54559d405fc5069c2f712f4e059e3638a9f5a20998f957ea51ec6523ce8010e9",
-"2026-12-14"
+"90245205c312e8e80ea303b396b84ef8fe5153b2133699a8d806bc6fc49f4fc0",
+"2026-12-17"
 ],
 "/cities/cardwell/": [
 "5e7f89e39cea86eb6ce1cd8b954595024f865c7e67497c91491035b90b734af4",
@@ -896,8 +900,8 @@
 "2026-12-12"
 ],
 "/cities/columbia/": [
-"8ab8b83e34bb5cf3744b0e1b8202fd3a3606226359032df71ef20e7b53a025aa",
-"2026-12-14"
+"42c117a2d0dae2a18a9281ea9ccb3cfc28a9bbb3f7e610abcbb0f751eed53d3e",
+"2026-12-17"
 ],
 "/cities/commerce/": [
 "49945779eab7c608c4faf329a5177c3f51a0f91d245a718fdeef7a1e3bcddaba",
@@ -1980,8 +1984,8 @@
 "2026-12-12"
 ],
 "/cities/independence/": [
-"a98bcbb65f488260f476889e9ed10fe34a1d0a2045b5b6958417643dd5d4e29f",
-"2026-12-14"
+"9d20409aadf41f7368de3a01bdc4399d7ebfd88d9b23dc7bb31fb323a4b4f7e6",
+"2026-12-17"
 ],
 "/cities/indian-lake/": [
 "32723b378a61739ea6f0dc256c3995ec9c5cebb0a1ce6deb1caec7bbafad2f99",
@@ -2048,8 +2052,8 @@
 "2026-12-12"
 ],
 "/cities/jefferson-city/": [
-"83e4e0c9b287dbac90f2ae60ed7d42e508222579230a606fb261389689980c31",
-"2026-12-14"
+"b8d1717ad054bda475ffecd841712b9e1b307a0b5eae8b2a5620eb3dfde68396",
+"2026-12-17"
 ],
 "/cities/jennings/": [
 "2bb89acd012a0f936ed4864dbde78332383456c568c9840676097ba6029ad092",
@@ -2064,8 +2068,8 @@
 "2026-12-12"
 ],
 "/cities/joplin/": [
-"722c90f95697debcf2ae28d611712d98bc6cfd98c32daf465d30418ff1f7d394",
-"2026-12-14"
+"ffae6a2154c4b5299d149b720d6d58cbee3dc69d80470b304e7130bc98119b56",
+"2026-12-17"
 ],
 "/cities/josephville/": [
 "31d26c0e34fcba834fe9655c138e3d8a1d5ebc2f244b1d32b0d0753b11b1c626",
@@ -2080,8 +2084,8 @@
 "2026-12-12"
 ],
 "/cities/kansas-city/": [
-"6dcfc97c772c4fe7a24890d767a1baef49b9ae80f67b3ca3df5951a62946898a",
-"2026-12-14"
+"5871943db0962305430cd649dbd5a00149855a31028e6e3fab6ac7a1cba7dc02",
+"2026-12-17"
 ],
 "/cities/kearney/": [
 "07d958b8c56d8d11982628505d0e61115f3c4efb9bcc3097ebba6514d8e3e774",
@@ -2136,8 +2140,8 @@
 "2026-12-14"
 ],
 "/cities/kirksville/": [
-"efc7464f3c472399df5a0e0b9d11a2ef915bbba11db52eb9d842a736db40c51a",
-"2026-12-14"
+"b9ed758c11652e61cd5e03a5db27994151ab96ba845cfcc9e126f2d489ad4aed",
+"2026-12-17"
 ],
 "/cities/kirkwood/": [
 "6cbc0bc02fbbbf87140150c728484675a54e51f73dba46ec6c65dc6276f02a5c",
@@ -2328,8 +2332,8 @@
 "2026-12-14"
 ],
 "/cities/lees-summit/": [
-"2f9f86fa82b0825b462e53c134ca073fc1e22c7e2aa2286417d116ce5a9408c9",
-"2026-12-14"
+"894b3177d0a8111c1a47d5a093df3cb29eb16ce540e3eeb005ad06c24ddb32a3",
+"2026-12-17"
 ],
 "/cities/leeton/": [
 "9d7e7fb4e9dbe3fe600f4fdbacb7dea0b9603febc097bfac247d73aebe31b569",
@@ -3612,8 +3616,8 @@
 "2026-12-12"
 ],
 "/cities/shrewsbury/": [
-"a0744b8ed9e9af1159e29b4b2e1403cc4631cb99efb8bb976967a4d02ff17224",
-"2026-12-12"
+"0a4469238ab6c770c60903af0ff838fff4d1f75b6f956d238aa4b9a3b2eccdf2",
+"2026-12-17"
 ],
 "/cities/sibley/": [
 "734e713ca92facd3bb5227d814690d87465359448fd8cd2df11a7d11973619d2",
@@ -3684,7 +3688,7 @@
 "2026-12-12"
 ],
 "/cities/springfield/": [
-"f547edad0faab5a4281b7eb09fd497e490006fb6e7d08c16a313aafdaab365b9",
+"6cd9c7812d721cf95c31e71a5cb318e0e84eeb7f352f9864ed771db1fead0e6e",
 "2026-12-17"
 ],
 "/cities/st-ann/": [
@@ -3732,12 +3736,12 @@
 "2026-12-12"
 ],
 "/cities/st-joseph/": [
-"cb0b88aebfc140f06b66eee1a3074227c922eb1cf74edf94718e500f584b7770",
-"2026-12-14"
+"5e9133849fb4f876649c33e6bbb355d3f235bdddf07661c7a3716bae17d9f3c6",
+"2026-12-17"
 ],
 "/cities/st-louis/": [
-"f427cdf19cbb9d9224899eca7e66e3a5e2eaa2121bccb746de9ffc0f22aec64f",
-"2026-12-14"
+"9f643c737bbe18febe9d0596cad98b77ea7535d4d914127c61ab65ebaaa281bf",
+"2026-12-17"
 ],
 "/cities/st-martins/": [
 "cfce3a96d340b40c496177296d1d3a5457f9bfca7f5e30d1797638c4eb2a1f5f",
@@ -4848,8 +4852,8 @@
 "2026-12-12"
 ],
 "/moving-to-missouri/": [
-"ada1a9e09c097d970fb274be5674d49ae3f2b5a7c45afaac37915c377863c4b9",
-"2026-12-12"
+"a2608cc6fc95ec4402dff594969e6df19a54ea9ca91fc31e3ee666ac737bc751",
+"2026-12-17"
 ],
 "/privacy/": [
 "e994a84ef1fcd357df0b259f076a19a09e175b166e35b8ca50fda15e33bd6fbd",
