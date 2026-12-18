@@ -440,7 +440,7 @@ def electric(p):
     if m: return [m]
     opts = ELECTRIC_COUNTY.get(p['county'], DEFAULT_ELECTRIC)
     if len(opts) > 1 and p['land_sqmi'] > 0 and p['pop2020'] / p['land_sqmi'] >= 800:   # built-up suburbs: the cooperative serves the rural fringe only
-        opts = opts[:1]
+        opts = [o for o in opts if o[0] != 'a rural electric cooperative'] or opts[:1]   # keep every investor-owned utility the county has; only the address tells which
     return opts
 
 
