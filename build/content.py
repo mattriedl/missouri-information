@@ -94,33 +94,42 @@ AMEREN = ('Ameren Missouri', 'https://www.ameren.com/missouri')
 EVERGY = ('Evergy', 'https://www.evergy.com/')
 LIBERTY = ('Liberty Utilities', 'https://libertyenergyandwater.com/')
 COOP = ('a rural electric cooperative', 'https://www.amec.org/')
-_AMEREN_CO = ['St. Louis City', 'St. Louis', 'St. Charles', 'Jefferson', 'Franklin', 'Warren', 'Lincoln', 'Boone', 'Cole',
-              'Callaway', 'Audrain', 'Marion', 'Ralls', 'Pike', 'Montgomery', 'Gasconade', 'Osage', 'Miller', 'Camden', 'Morgan',
-              'Moniteau', 'Cooper', 'Howard', 'Randolph', 'Macon', 'Adair', 'Phelps', 'St. Francois', 'Ste. Genevieve',
-              'Washington', 'Iron', 'Madison', 'Perry', 'Cape Girardeau', 'Scott', 'Mississippi', 'New Madrid', 'Pemiscot',
-              'Dunklin', 'Stoddard', 'Butler', 'Laclede', 'Pulaski', 'Maries', 'Crawford', 'Dent', 'Shelby', 'Monroe', 'Lewis', 'Clark']
+# Ameren Missouri: counties with a service-area sheet in its electric tariff ("Service areas by county", sheets A-H, I-N, O-Z, ameren.com).
+_AMEREN_CO = ['Adair', 'Audrain', 'Bollinger', 'Boone', 'Caldwell', 'Callaway', 'Camden', 'Cape Girardeau', 'Carroll', 'Chariton', 'Clark',
+              'Clay', 'Clinton', 'Cole', 'Cooper', 'Crawford', 'Daviess', 'DeKalb', 'Dunklin', 'Franklin', 'Gasconade', 'Gentry', 'Howard',
+              'Iron', 'Jefferson', 'Knox', 'Lewis', 'Lincoln', 'Linn', 'Livingston', 'Madison', 'Maries', 'Marion', 'Miller', 'Mississippi',
+              'Moniteau', 'Monroe', 'Montgomery', 'Morgan', 'New Madrid', 'Osage', 'Pemiscot', 'Pettis', 'Pike', 'Ralls', 'Randolph', 'Ray',
+              'Reynolds', 'Saline', 'Schuyler', 'Scotland', 'Scott', 'St. Charles', 'St. Francois', 'St. Louis', 'St. Louis City',
+              'Ste. Genevieve', 'Stoddard', 'Sullivan', 'Warren', 'Washington']
+# Evergy is listed first where it is the main utility (Kansas City, St. Joseph and west-central Missouri).
 _EVERGY_CO = ['Jackson', 'Clay', 'Platte', 'Cass', 'Ray', 'Lafayette', 'Clinton', 'Caldwell', 'Bates', 'Johnson', 'Pettis',
-              'Saline', 'Henry', 'Buchanan', 'Andrew', 'Nodaway', 'Holt', 'Atchison', 'Carroll', 'Livingston', 'Benton', 'St. Clair', 'DeKalb', 'Grundy']
+              'Saline', 'Henry', 'Buchanan', 'Andrew', 'Nodaway', 'Holt', 'Atchison', 'Carroll', 'Livingston', 'Benton', 'St. Clair', 'DeKalb',
+              'Grundy', 'Vernon']
 _LIBERTY_CO = ['Jasper', 'Newton', 'McDonald', 'Barry', 'Lawrence', 'Barton', 'Dade', 'Stone', 'Taney', 'Christian', 'Vernon',
-               'Cedar', 'Polk', 'Greene', 'Webster', 'Dallas', 'Hickory']
-ELECTRIC_COUNTY = {**{c: [AMEREN, COOP] for c in _AMEREN_CO}, **{c: [EVERGY, COOP] for c in _EVERGY_CO},
-                   **{c: [LIBERTY, COOP] for c in _LIBERTY_CO}}
+               'Cedar', 'Polk', 'Greene', 'Webster', 'Dallas', 'Hickory', 'St. Clair']
+ELECTRIC_COUNTY = {}
+for _c in sorted(set(_AMEREN_CO) | set(_EVERGY_CO) | set(_LIBERTY_CO)):
+    ELECTRIC_COUNTY[_c] = ([EVERGY] if _c in _EVERGY_CO else []) + ([AMEREN] if _c in _AMEREN_CO else []) \
+        + ([LIBERTY] if _c in _LIBERTY_CO else []) + [COOP]
 DEFAULT_ELECTRIC = [COOP]
-# Cities that run their own electric utility: shown as "City of X municipal utility" with the city's own website.
+# Cities that run their own electric utility (American Public Power Association member list for Missouri), shown as
+# "City of X municipal electric utility" with the city's own website.
 MUNICIPAL_ELECTRIC = {'Springfield': ('City Utilities of Springfield', 'https://www.cityutilities.net/'),
-                      'Columbia': 'muni', 'Independence': 'muni', 'Rolla': 'muni', 'Kirkwood': 'muni', 'Hannibal': 'muni',
-                      'Poplar Bluff': 'muni', 'Sikeston': 'muni', 'Carthage': 'muni', 'Fulton': 'muni', 'Marshall': 'muni',
-                      'Chillicothe': 'muni', 'Kennett': 'muni', 'Lebanon': 'muni', 'Nixa': 'muni', 'Macon': 'muni',
-                      'Trenton': 'muni', 'Higginsville': 'muni', 'Harrisonville': 'muni', 'Waynesville': 'muni',
-                      'Farmington': 'muni', 'Jackson': 'muni', 'West Plains': 'muni', 'Malden': 'muni', 'Monett': 'muni'}
+                      **{c: 'muni' for c in ('Albany', 'Ava', 'Bethany', 'Butler', 'Cabool', 'California', 'Cameron', 'Carrollton', 'Carthage', 'Centralia', 'Chillicothe', 'Columbia', 'Crane', 'Cuba', 'Easton', 'El Dorado Springs', 'Farmington', 'Fayette', 'Fredericktown', 'Fulton', 'Gallatin', 'Gilman City', 'Hannibal', 'Harrisonville', 'Hermann', 'Higginsville', 'Houston', 'Hunnewell', 'Independence', 'Jackson', 'Kahoka', 'Kennett', 'Kirkwood', 'La Plata', 'Lamar', 'Lebanon', 'Liberal', 'Linneus', 'Lockwood', 'Macon', 'Malden', 'Mansfield', 'Marceline', 'Marshall', 'Meadville', 'Memphis', 'Milan', 'Mindenmines', 'Monett', 'Monroe City', 'Mount Vernon', 'Mountain View', 'New Madrid', 'Newburg', 'Nixa', 'Odessa', 'Osceola', 'Palmyra', 'Paris', 'Perry', 'Poplar Bluff', 'Richland', 'Rock Port', 'Rolla', 'Salem', 'Salisbury', 'Seymour', 'Shelbina', 'Sikeston', 'Slater', 'St. James', 'St. Robert', 'Stanberry', 'Steelville', 'Sullivan', 'Thayer', 'Trenton', 'Unionville', 'Vandalia', 'Waynesville', 'West Plains', 'Willow Springs', 'Winona')}}
 
 SPIRE = ('Spire', 'https://www.spireenergy.com/')
-GAS_COUNTY = {**{c: [SPIRE] for c in ('St. Louis City', 'St. Louis', 'St. Charles', 'Jefferson', 'Franklin', 'Jackson', 'Clay',
-                                     'Platte', 'Cass', 'Buchanan', 'Jasper', 'Newton', 'Johnson', 'Pettis', 'Lafayette')},
+CU_SPRINGFIELD = ('City Utilities of Springfield', 'https://www.cityutilities.net/')
+SUMMIT = ('Summit Natural Gas of Missouri', 'https://www.summitnaturalgas.com/')
+# Spire: its Eastern and Western Missouri service-area pages (spireenergy.com) list these counties.
+_SPIRE_GAS = ['St. Louis City', 'St. Louis', 'St. Charles', 'Jefferson', 'Franklin', 'Crawford', 'Butler', 'Iron', 'Madison', 'St. Francois',
+              'Ste. Genevieve', 'Andrew', 'Barry', 'Barton', 'Buchanan', 'Carroll', 'Cass', 'Cedar', 'Christian', 'Clay', 'Clinton', 'Cooper',
+              'Dade', 'DeKalb', 'Greene', 'Henry', 'Howard', 'Jackson', 'Jasper', 'Johnson', 'Lafayette', 'Lawrence', 'McDonald', 'Moniteau',
+              'Newton', 'Pettis', 'Platte', 'Ray', 'Saline', 'Stone', 'Vernon']
+_GAS_FIRST = {**{c: [CU_SPRINGFIELD] for c in ('Greene',)},
               **{c: [AMEREN] for c in ('Boone', 'Cole', 'Callaway', 'Cape Girardeau', 'Audrain', 'Scott', 'Moniteau', 'Osage')},
-              'Greene': [('City Utilities of Springfield', 'https://www.cityutilities.net/')],
               **{c: [LIBERTY] for c in ('Adair', 'Marion', 'Ralls', 'Dunklin', 'Butler', 'New Madrid', 'Pemiscot', 'Stoddard')},
-              **{c: [('Summit Natural Gas of Missouri', 'https://www.summitnaturalgas.com/')] for c in ('Taney', 'Stone', 'Camden', 'Miller')}}
+              **{c: [SUMMIT] for c in ('Taney', 'Stone', 'Camden', 'Miller')}}
+GAS_COUNTY = {c: _GAS_FIRST.get(c, []) + ([SPIRE] if c in _SPIRE_GAS else []) for c in set(_GAS_FIRST) | set(_SPIRE_GAS)}
 
 # ---------------------------------------------------------------- transit
 TRANSIT = {
@@ -136,12 +145,13 @@ AREA_CODE_COUNTY = {}
 for c in ('St. Louis City',): AREA_CODE_COUNTY[c] = ['314', '557']
 AREA_CODE_COUNTY['St. Louis'] = ['314', '557', '636']
 for c in ('St. Charles', 'Jefferson', 'Franklin', 'Warren', 'Lincoln'): AREA_CODE_COUNTY[c] = ['636']
-for c in ('Jackson', 'Clay', 'Platte', 'Cass', 'Buchanan', 'Ray', 'Clinton', 'Andrew', 'Caldwell'): AREA_CODE_COUNTY[c] = ['816', '975']
+for c in ('Jackson', 'Clay', 'Platte', 'Cass', 'Buchanan', 'Ray', 'Clinton', 'Andrew', 'Caldwell', 'DeKalb'): AREA_CODE_COUNTY[c] = ['816', '975']
 for c in ('Lafayette', 'Bates', 'Johnson', 'Pettis', 'Saline', 'Henry', 'Benton', 'Nodaway', 'Atchison', 'Holt', 'Worth', 'Gentry',
-          'DeKalb', 'Harrison', 'Daviess', 'Grundy', 'Mercer', 'Livingston', 'Carroll', 'Putnam', 'Schuyler', 'Sullivan', 'Adair',
-          'Linn', 'Macon', 'Chariton', 'Randolph', 'Howard', 'Cooper', 'St. Clair', 'Vernon', 'Scotland', 'Knox'): AREA_CODE_COUNTY[c] = ['660']
+          'Harrison', 'Daviess', 'Grundy', 'Mercer', 'Livingston', 'Carroll', 'Putnam', 'Schuyler', 'Sullivan', 'Adair',
+          'Linn', 'Macon', 'Chariton', 'Randolph', 'Howard', 'Cooper', 'Scotland', 'Knox', 'Clark'): AREA_CODE_COUNTY[c] = ['660']
 for c in ('Greene', 'Christian', 'Webster', 'Polk', 'Dallas', 'Hickory', 'Cedar', 'Barton', 'Dade', 'Jasper', 'Lawrence', 'Newton',
-          'McDonald', 'Barry', 'Taney', 'Stone', 'Ozark', 'Douglas', 'Wright', 'Laclede', 'Texas', 'Howell', 'Oregon'): AREA_CODE_COUNTY[c] = ['417']
+          'McDonald', 'Barry', 'Taney', 'Stone', 'Ozark', 'Douglas', 'Wright', 'Laclede', 'Texas', 'Howell', 'Oregon', 'Vernon',
+          'St. Clair'): AREA_CODE_COUNTY[c] = ['417']
 DEFAULT_AREA = ['573', '235']   # the rest of eastern, central and southeastern Missouri
 
 # ---------------------------------------------------------------- statewide links

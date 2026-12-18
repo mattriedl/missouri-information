@@ -49,6 +49,10 @@ WEBSITE_FIX = {
     'St. Louis': 'https://www.stlouis-mo.gov/',   # Wikidata lists a business group's site for the city
     'Kearney': 'https://www.kearneymo.us/', 'Washington': 'https://www.washmo.gov/',
     'Crestwood': 'https://www.cityofcrestwood.org/', 'West Plains': 'https://westplains.gov/',
+    'Crystal City': 'https://crystalcitymo.gov/',   # old .org redirects here
+    # Dec 18 2026: Wikidata gave Hurley and Reeds Spring the City of Crane's site, Sarcoxie a travel
+    # directory and Noel a tourism site, none of them the town's own government site
+    **{n: '' for n in ('Hurley', 'Reeds Spring', 'Sarcoxie', 'Noel')},
     **{n: '' for n in ('Adrian', 'Bethel', 'Brookfield', 'Butler', 'Charlack', 'Deepwater', 'Forsyth',
                        'Hallsville', 'Iron Mountain Lake', 'Kinloch', 'Laurie', 'Lilbourn', 'Monett',
                        'Northwoods', 'Oakland', 'Palmyra', 'Paris', 'Seligman', 'St. James', 'Twin Oaks',
@@ -58,6 +62,8 @@ COUNTY_SITE_FIX = {
     'St. Louis City': 'https://www.stlouis-mo.gov/', 'St. Louis': 'https://stlouiscountymo.gov/',
     'Christian': 'https://www.christiancountymo.gov/', 'Warren': 'https://warrencountymo.org/',
     **{n: '' for n in ('Miller', 'Texas', 'Lewis', 'Wright', 'Putnam')},
+    # Dec 18 2026: Ozark's was a genealogy site, Stoddard's a parked domain for sale, Dallas's a chamber of commerce
+    **{n: '' for n in ('Ozark', 'Stoddard', 'Dallas')},
 }
 
 

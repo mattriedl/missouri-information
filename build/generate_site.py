@@ -46,6 +46,14 @@ SCHOOLS = D('schools.json')
 GEO = D('missouri_counties_geo.json')['counties']
 for k in COUNTIES:
     if k['name'] == 'St. Louis City': k['seat'] = 'St. Louis'
+    if k['name'] == 'Buchanan': k['est'] = '1838'   # Missouri Secretary of State, Origin of Missouri Counties (organized Dec. 31, 1838)
+# Jackson County has two county seats: Independence and Kansas City (Missouri Secretary of State; Jackson County government).
+SECOND_SEAT = {'Jackson': 'Kansas City'}
+
+
+def seat_words(k):
+    s2 = SECOND_SEAT.get(k['name'])
+    return f"{k['seat']} and {s2}" if s2 and k['seat'] else k['seat']
 COUNTY = {k['name']: k for k in COUNTIES}
 STATE_POP2020 = 6154913      # 2020 Census, Missouri (P1_001N)
 STATE = 'Missouri'
@@ -400,6 +408,27 @@ def zips_for(p):
 def area_codes(county): return AREA_CODE_COUNTY.get(county, DEFAULT_AREA)
 
 
+# Town-level area codes from the primary city of each telephone prefix (build/sources/exchange_area_codes.json).
+_AC_FAMILY = {'314': ['314', '557'], '636': ['636'], '816': ['816', '975'], '660': ['660'], '573': ['573', '235'], '417': ['417']}
+
+
+def _ac_norm(n):
+    n = n.lower().replace('st. ', 'saint ').replace('ste. ', 'sainte ').replace("'", '').replace('.', '').replace('-', ' ')
+    return ' '.join(n.split())
+
+
+_AC_TOWN = {}
+for _k, _v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'sources', 'exchange_area_codes.json'))).items():
+    if not _k.startswith('_'):
+        for _c in _v.split(','): _AC_TOWN.setdefault(_ac_norm(_c), set()).add(_k)
+
+
+def place_area_codes(p):
+    s = _AC_TOWN.get(_ac_norm(p['name']))
+    if s and len(s) == 1: return _AC_FAMILY[next(iter(s))]
+    return area_codes(p['county'])
+
+
 def area_text(codes):
     return ' and '.join(codes) if len(codes) <= 2 else ', '.join(codes[:-1]) + ' and ' + codes[-1]
 
@@ -421,8 +450,13 @@ def gas(county):
     return 'a local gas company where lines reach (Spire, Ameren Missouri, Liberty and others serve parts of the state), otherwise propane'
 
 
+# Places the 2020 Census Gazetteer lists with an inactive government (FUNCSTAT I).
+INACTIVE_GOV = {'2902152', '2903034', '2924760', '2928000', '2939638', '2940142', '2940448', '2957926', '2972376'}
+
+
 def place_kind(p):
     if p['name'] == 'St. Louis' and p['county'] == INDEPENDENT: return 'independent city'
+    if p['geoid'] in INACTIVE_GOV: return f'incorporated {p.get("kind", "city")} whose government the Census Bureau lists as inactive'
     return f'incorporated {p.get("kind", "city")}' if p['type'] == 'city' else 'unincorporated community (census-designated place)'
 
 
@@ -523,7 +557,9 @@ def place_faq(p, near):
         if p['type'] == 'cdp':
             a += f" It is unincorporated, so {county_label(cty)} provides local government services."
         seat = COUNTY[cty]['seat']
-        if seat and seat != nm: a += f" The county seat is {seat}."
+        if SECOND_SEAT.get(cty) and nm in (seat, SECOND_SEAT[cty]): a += f" {nm} is one of its two county seats, with {SECOND_SEAT[cty] if nm == seat else seat}."
+        elif SECOND_SEAT.get(cty): a += f" Its county seats are {seat_words(COUNTY[cty])}."
+        elif seat and seat != nm: a += f" The county seat is {seat}."
         elif seat == nm: a += f" {nm} is the county seat."
     fq.append((f'What county is {nm}, Missouri in?', a, None))
     zl, tzs = zips_for(p)
@@ -532,7 +568,7 @@ def place_faq(p, near):
              (f"ZIP codes that cover part of {nm} include {', '.join(zl[:12])} and {len(zl) - 12} more." if len(zl) > 12 else f"ZIP codes that cover part of {nm} are {join_and(zl)}."))
         a += ' Mailing addresses do not always match town boundaries, so confirm a specific address with USPS.'
         fq.append((f'What is the ZIP code for {nm}, Missouri?', a, None))
-    ac = area_codes(cty)
+    ac = place_area_codes(p)
     a = (f"{nm} is in the {area_text(ac)} area code{'s' if len(ac) > 1 else ''}."
          + (' Where two area codes overlay the same area, local calls need all ten digits.' if len(ac) > 1 else '')
          + ' Area code lines follow old telephone exchanges, so numbers near a boundary can differ.')
@@ -573,7 +609,7 @@ def place_page(p):
     pop = n(p['pop2020'])
     multi = [c for c in p.get('counties', []) if c != cty]
     rows = [('County', 'Independent city (county-equivalent)' if cty == INDEPENDENT else county_link(cty) + (' (also ' + ', '.join(county_link(c) for c in multi) + ')' if multi else '')),
-            ('Region', region_link(reg)), ('Type', e(place_kind(p)).capitalize()), ('Population (2020 Census)', pop)]
+            ('Region', region_link(reg)), ('Type', e(place_kind(p))[:1].upper() + e(place_kind(p))[1:]), ('Population (2020 Census)', pop)]
     if p.get('est2024'): rows.append(('Population estimate (2024)', n(p['est2024'])))
     if p.get('pop2010') and p['type'] == 'city': rows.append(('Population (2010 Census)', f"{n(p['pop2010'])} ({e(p['change'])} by 2020)"))
     rows.append(('Land area', f"{p['land_sqmi']:,.1f} sq mi"))
@@ -581,7 +617,7 @@ def place_page(p):
     if p.get('elev_ft'): rows.append(('Elevation', f"{n(p['elev_ft'])} ft"))
     # Wikidata 'inception' mixes founding and incorporation dates, so no year is shown here.
     if zl: rows.append(('ZIP code' if len(zl) == 1 else 'ZIP codes', ', '.join(zl[:14]) + (f' and {len(zl) - 14} more' if len(zl) > 14 else '')))
-    ac = area_codes(cty)
+    ac = place_area_codes(p)
     rows.append(('Area code' if len(ac) == 1 else 'Area codes', area_text(ac) + ' (<a href="/missouri-area-codes/">Missouri area codes</a>)'))
     rows.append(('Time zone', 'Central Time'))
     if p.get('website'): rows.append(('Official website', a_ext(p['website'], e(host(p['website'])))))
@@ -600,7 +636,8 @@ def place_page(p):
     about = f'<p>{lead}</p>' + (f'<p>{bg}</p>' if bg else '') + f'<p>{place_story(p, cty)}</p>'
 
     el = electric(p)
-    el_html = ' or '.join(a_ext(u, e(t)) if u else e(t) for t, u in el)
+    _els = [a_ext(u, e(t)) if u else e(t) for t, u in el]
+    el_html = _els[0] if len(_els) == 1 else ', '.join(_els[:-1]) + ' or ' + _els[-1]
     dist = districts_near(p)
     hs = nearby_high_schools(p)
     hs_html = ''.join(f'<li>{a_ext("https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=" + s["ncessch"], e(title_case_school(s["school_name"])))}'
@@ -640,9 +677,9 @@ def place_page(p):
     if p.get('wiki_url'): local.append(a_ext(p['wiki_url'], f'{e(nm)} on Wikipedia'))
     links = '<ul class="links">' + ''.join(f'<li>{x_}</li>' for x_ in local + [a_ext(u, t) for t, u in STATE_LINKS]) + '</ul>'
 
-    tagline = x.get('tagline') or f'{place_kind(p).capitalize()} in {county_label(cty)}'
+    tagline = x.get('tagline') or f'{place_kind(p)[:1].upper()}{place_kind(p)[1:]} in {county_label(cty)}'
     pills = (f'<span>Pop. {pop}</span><span>{e(county_label(cty))}</span>' +
-             ('<span>State capital</span>' if nm == 'Jefferson City' else '<span>County seat</span>' if COUNTY[cty]['seat'] == nm and cty != INDEPENDENT else ''))
+             ('<span>State capital</span>' if nm == 'Jefferson City' else '<span>County seat</span>' if (COUNTY[cty]['seat'] == nm or SECOND_SEAT.get(cty) == nm) and cty != INDEPENDENT else ''))
     nz = len(zl)
     title = place_title(p, nz)
     desc = fit_desc(f'{p["display"]}, Missouri: {pop} residents (2020 Census), {county_label(cty)}.',
@@ -683,10 +720,12 @@ def county_page(k):
     dists = county_districts(k)
     seat_p = BY_NAME.get(k['seat']) if k['seat'] else None
     rows = [('Region', region_link(reg)),
-            ('County seat', 'Independent city' if nm == INDEPENDENT else (plink(seat_p) if seat_p and seat_p['county'] == nm else e(k['seat'])) or 'n/a'),
-            ('Established', e(k['est']) or 'n/a'), ('Population (2020 Census)', n(k['pop2020']))]
+            ('County seat' + ('s' if SECOND_SEAT.get(nm) else ''), 'Independent city' if nm == INDEPENDENT else ((plink(seat_p) if seat_p and seat_p['county'] == nm else e(k['seat'])) + (' and ' + plink(BY_NAME[SECOND_SEAT[nm]]) if SECOND_SEAT.get(nm) else '')) or 'n/a'),
+            ('Organized', e(k['est']) or 'n/a'), ('Population (2020 Census)', n(k['pop2020']))]
     if k.get('est2024'): rows.append(('Population estimate (2024)', n(k['est2024'])))
-    ac = area_codes(nm)
+    ac = list(area_codes(nm))
+    for _p in members:
+        ac += [c for c in place_area_codes(_p) if c not in ac]
     rows += [('Share of Missouri', f"{k['pop2020'] / STATE_POP2020 * 100:.1f}%"), ('Land area', f"{n(k['land_sqmi'])} sq mi"),
              ('Density', f"{k['pop2020'] / k['land_sqmi']:,.{0 if k['pop2020'] / k['land_sqmi'] >= 100 else 1}f} people per sq mi"),
              ('Cities and towns', f'{len(members)} ({sum(p["type"] == "city" for p in members)} incorporated)'),
@@ -702,7 +741,7 @@ def county_page(k):
     fq = [(f'What is the population of {lab}, Missouri?', f"{lab} had {n(k['pop2020'])} residents at the 2020 Census, {'the most' if rank == 1 else 'the ' + ordinal(rank) + ' most'} of Missouri's {total} counties and county-equivalents."
            + (f" The 2024 estimate is {n(k['est2024'])}." if k.get('est2024') else ''), None),
           (f'What is the county seat of {lab}?', 'The City of St. Louis is an independent city, not part of any county, and governs itself.' if nm == INDEPENDENT
-           else f"The county seat is {k['seat']}." if k['seat'] else f"See the {lab} website for county offices.", None),
+           else (f"{lab} has two county seats, {seat_words(k)}." if SECOND_SEAT.get(nm) else f"The county seat is {k['seat']}.") if k['seat'] else f"See the {lab} website for county offices.", None),
           (f'How big is {lab}?', f"{lab} covers about {n(k['land_sqmi'])} square miles of land, {'the smallest' if area_rank == total else 'the largest' if area_rank == 1 else 'the ' + ordinal(area_rank) + ' largest'} of Missouri's {total} county areas.", None),
           (f'What cities and towns are in {lab}?', (f"{lab} includes {join_and([p['name'] for p in members[:8]] + ([f'{len(members) - 8} other communities'] if len(members) > 8 else []))}.") if members else 'None are listed.', None)]
     if dists:
@@ -711,12 +750,12 @@ def county_page(k):
         fq.append((f'How many people in {lab} live in a city or town?', f"About {min(100, in_places / k['pop2020'] * 100):.0f}% of residents live inside a city, town, village or census-designated place; the rest live in unincorporated rural areas.", None))
     faq_html, faq_ld = faq_block(fq, f'{e(lab)}: common questions')
     bg = PLACE_ABOUT.get('County:' + nm)
-    about = (f'<p>{e(lab)} is in the {region_link(reg)} region of Missouri' + (f', with {e(k["seat"])} as its county seat' if k['seat'] and nm != INDEPENDENT else '')
+    about = (f'<p>{e(lab)} is in the {region_link(reg)} region of Missouri' + (f', with {e(seat_words(k))} as its county seat{"s" if SECOND_SEAT.get(nm) else ""}' if k['seat'] and nm != INDEPENDENT else '')
              + f'. It had {n(k["pop2020"])} residents at the 2020 Census across {n(k["land_sqmi"])} square miles.</p>' + (f'<p>{bg}</p>' if bg else ''))
     for t in (f'{lab}, Missouri: Towns, Population, Schools & Map', f'{lab}, MO: Towns, Population & Map', f'{lab}, Missouri Guide'):
         if len(t) <= 60: break
     title = t
-    desc = fit_desc(f'{lab}, Missouri guide: {n(k["pop2020"])} residents at the 2020 Census' + (f', county seat {k["seat"]}.' if k['seat'] and nm != INDEPENDENT else '.'),
+    desc = fit_desc(f'{lab}, Missouri guide: {n(k["pop2020"])} residents at the 2020 Census' + (f', county seat{"s" if SECOND_SEAT.get(nm) else ""} {seat_words(k)}.' if k['seat'] and nm != INDEPENDENT else '.'),
                     f'All {len(members)} cities and towns, school districts, map, facts and FAQs.' if len(members) > 1 else 'Towns, school districts, map, facts and FAQs.', 'Plan a move or a visit.')
     crumbs = [('Home', '/'), ('Counties', '/counties/'), (lab, path)]
     others = ''.join(f'<li><a href="/counties/{slug(c)}/">{e(county_label(c))}</a></li>' for c in REGIONS[reg]['counties'] if c != nm)
@@ -773,7 +812,7 @@ def cities_index():
 
 
 def counties_index():
-    rows = ''.join(f'<tr><td><a href="/counties/{slug(k["name"])}/">{e(county_label(k["name"]))}</a></td><td>{e(k["seat"]) if k["name"] != INDEPENDENT else "&mdash;"}</td><td>{e(REGION_OF[k["name"]])}</td>'
+    rows = ''.join(f'<tr><td><a href="/counties/{slug(k["name"])}/">{e(county_label(k["name"]))}</a></td><td>{e(seat_words(k)) if k["name"] != INDEPENDENT else "&mdash;"}</td><td>{e(REGION_OF[k["name"]])}</td>'
                    f'<td class="r">{n(k["pop2020"])}</td><td class="r">{n(k["land_sqmi"])}</td></tr>' for k in sorted(COUNTIES, key=lambda c: -c['pop2020']))
     title = "Missouri Counties: Map and Guide to All 114 Counties"
     desc = fit_desc("Map and guide to Missouri's 114 counties and the independent City of St. Louis: county seats, population, land area, towns and school districts.", 'Pick one to start.')
@@ -860,7 +899,7 @@ def zip_page():
 
 def area_code_page():
     lnk = lambda ps: ', '.join(plink(p) for p in ps)
-    def biggest(codes, k=8): return [p for p in RANKED if area_codes(p['county']) == codes][:k]
+    def biggest(codes, k=8): return [p for p in RANKED if place_area_codes(p) == codes][:k]
     fq = [('What are the area codes in Missouri?', 'Missouri has nine: 314 and 557 for St. Louis, 636 for the St. Louis suburbs to the west and south, 816 and 975 for Kansas City and St. Joseph, 573 and 235 for eastern, central and southeastern Missouri, 417 for the southwest and 660 for the north and west-central part of the state.', None),
           ('Which area codes are overlays?', '557 overlays 314, 975 overlays 816 and 235 overlays 573. In those areas new numbers can get either code, and local calls need all ten digits.', None),
           ('What area code is Springfield, Missouri?', 'Springfield, Branson, Joplin and the rest of southwest Missouri use area code 417.', None),
@@ -877,7 +916,7 @@ def area_code_page():
     return (head('Missouri Area Codes: Map and Cities for All Nine Codes', fit_desc('Missouri area codes explained: 314 and 557 for St. Louis, 636, 816 and 975 for Kansas City, 573 and 235, 417 for Springfield and 660.', 'See which code each town uses.'),
                  '/missouri-area-codes/', ld_objs=(crumbs_ld(crumbs), faq_ld)) + header()
             + hero('Missouri area codes', 'Nine area codes, three of them overlays', '', 'area codes', crumbs)
-            + f'<main id="main" class="wrap narrow prose">{body}<p class="src">Town lists use the main area code of each county; numbers near an area code boundary can differ.</p>{faq_html}</main>'
+            + f'<main id="main" class="wrap narrow prose">{body}<p class="src">Town lists use the area code of each town&rsquo;s own telephone exchange where we could match it, otherwise the county&rsquo;s main code; numbers near an area code boundary can differ.</p>{faq_html}</main>'
             + footer())
 
 
