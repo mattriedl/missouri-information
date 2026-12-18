@@ -132,7 +132,7 @@ def home(c):
              '<a class="hm-card" href="/missouri/"><h3>Missouri facts</h3><p>Statehood, geography, population, state symbols, time zone and area codes.</p><span class="hm-go">Open the guide &rarr;</span></a>'
              '<a class="hm-card" href="/counties/"><h3>Missouri counties</h3><p>A clickable map of all 114 counties and the City of St. Louis, with county seats, population, towns and school districts.</p><span class="hm-go">Open the guide &rarr;</span></a>'
              f'<a class="hm-card" href="/cities/"><h3>Every Missouri city and town</h3><p>All {n(places)} places A to Z, each with population, schools, utilities, weather and nearby towns.</p><span class="hm-go">Open the guide &rarr;</span></a>'
-             '<a class="hm-card" href="/missouri-zip-codes/"><h3>ZIP codes and area codes</h3><p>Missouri ZIP codes matched to each town, plus all nine area codes from 314 to 660.</p><span class="hm-go">Open the guide &rarr;</span></a></div>')
+             '<a class="hm-card" href="/missouri-zip-codes/"><h3>ZIP codes and area codes</h3><p>Missouri ZIP codes matched to each town, plus all nine area codes, from 235 to 975.</p><span class="hm-go">Open the guide &rarr;</span></a></div>')
     rk = [p for p in c['RANKED'] if p['type'] == 'city']
     fq = [('What is the capital of Missouri?', 'Jefferson City is the capital of Missouri. Kansas City is the largest city, and St. Louis is the second largest.', None),
           ('How many cities and counties are in Missouri?',
