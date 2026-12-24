@@ -34,7 +34,7 @@ REGIONS = {
                  'where the Pony Express began, is the regional city; Maryville, home of Northwest Missouri State University, '
                  'Chillicothe, Trenton and Bethany are the other main towns.'),
         'living': 'Agriculture, food processing and manufacturing jobs, small-town schools and some of the lowest housing costs in the state.',
-        'visit': 'The Pony Express National Museum and Jesse James Home in St. Joseph, the Loess Hills bluffs and Squaw Creek (Loess Bluffs) refuge for migrating birds.',
+        'visit': 'The Pony Express National Museum and Jesse James Home in St. Joseph, the Amish community around Jamesport, the Loess Hills bluffs and Loess Bluffs National Wildlife Refuge (formerly Squaw Creek) for migrating birds.',
     },
     'Northeast Missouri': {
         'slug': 'northeast-missouri',
@@ -44,7 +44,7 @@ REGIONS = {
                  'farmland to Kirksville, home of Truman State University and A.T. Still University. Moberly, Mexico and '
                  'Macon are the other regional towns, and Mark Twain Lake fills a valley of the Salt River.'),
         'living': 'Farming, small manufacturers, universities and hospitals in Kirksville and Hannibal, and a quiet, rural pace.',
-        'visit': 'Mark Twain\'s boyhood home in Hannibal, Mark Twain Lake, the Great River Road along the Mississippi and Amish communities around Jamesport and Clark.',
+        'visit': 'Mark Twain\'s boyhood home in Hannibal, Mark Twain Lake, the Great River Road along the Mississippi and the Amish community around Clark.',
     },
     'Central Missouri': {
         'slug': 'central-missouri',
@@ -206,7 +206,7 @@ CUSTOM = {
     },
     'St. Louis': {
         'tagline': 'The Gateway City on the Mississippi, an independent city since 1876',
-        'employers': 'BJC HealthCare, Washington University in St. Louis, Boeing, Centene, Edward Jones, Anheuser-Busch, Mercy',
+        'employers': 'BJC HealthCare, Washington University in St. Louis and Anheuser-Busch in the city, and Boeing, Centene, Edward Jones and Mercy elsewhere in the metro area',
         'attractions': [
             ('Gateway Arch National Park', 'https://www.nps.gov/jeff/', 'The 630-foot stainless steel arch, its tram to the top and the museum beneath it'),
             ('Forest Park', 'https://www.forestparkforever.org/', 'A park larger than Central Park with the free Saint Louis Zoo, Art Museum and History Museum'),

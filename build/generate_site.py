@@ -44,9 +44,12 @@ COUNTIES = D('counties.json')
 ZIPS = D('place_zips.json')
 SCHOOLS = D('schools.json')
 GEO = D('missouri_counties_geo.json')['counties']
+# Year each county was organized, from the Missouri Secretary of State's "Origin of Missouri Counties"
+# (sos.mo.gov/archives/history/counties, checked Dec. 24, 2026). Year of the act; Wikidata's inception years differ for some.
+COUNTY_ORGANIZED = {'Adair': '1841', 'Andrew': '1841', 'Atchison': '1845', 'Audrain': '1836', 'Barry': '1835', 'Barton': '1855', 'Bates': '1841', 'Benton': '1835', 'Bollinger': '1851', 'Boone': '1820', 'Buchanan': '1838', 'Butler': '1849', 'Caldwell': '1836', 'Callaway': '1820', 'Camden': '1841', 'Cape Girardeau': '1812', 'Carroll': '1833', 'Carter': '1859', 'Cass': '1835', 'Cedar': '1845', 'Chariton': '1820', 'Christian': '1859', 'Clark': '1836', 'Clay': '1822', 'Clinton': '1833', 'Cole': '1820', 'Cooper': '1818', 'Crawford': '1829', 'Dade': '1841', 'Dallas': '1841', 'Daviess': '1836', 'DeKalb': '1845', 'Dent': '1851', 'Douglas': '1857', 'Dunklin': '1845', 'Franklin': '1818', 'Gasconade': '1820', 'Gentry': '1845', 'Greene': '1833', 'Grundy': '1841', 'Harrison': '1845', 'Henry': '1834', 'Hickory': '1845', 'Holt': '1841', 'Howard': '1816', 'Howell': '1857', 'Iron': '1857', 'Jackson': '1826', 'Jasper': '1841', 'Jefferson': '1818', 'Johnson': '1834', 'Knox': '1845', 'Laclede': '1849', 'Lafayette': '1820', 'Lawrence': '1845', 'Lewis': '1833', 'Lincoln': '1818', 'Linn': '1837', 'Livingston': '1837', 'McDonald': '1849', 'Macon': '1837', 'Madison': '1818', 'Maries': '1855', 'Marion': '1826', 'Mercer': '1845', 'Miller': '1837', 'Mississippi': '1845', 'Moniteau': '1845', 'Monroe': '1831', 'Montgomery': '1818', 'Morgan': '1833', 'New Madrid': '1812', 'Newton': '1838', 'Nodaway': '1845', 'Oregon': '1845', 'Osage': '1841', 'Ozark': '1841', 'Pemiscot': '1851', 'Perry': '1820', 'Pettis': '1833', 'Phelps': '1857', 'Pike': '1818', 'Platte': '1838', 'Polk': '1835', 'Pulaski': '1833', 'Putnam': '1845', 'Ralls': '1820', 'Randolph': '1829', 'Ray': '1820', 'Reynolds': '1845', 'Ripley': '1833', 'St. Charles': '1812', 'St. Clair': '1841', 'St. Francois': '1821', 'St. Louis City': '1876', 'St. Louis': '1812', 'Ste. Genevieve': '1812', 'Saline': '1820', 'Schuyler': '1845', 'Scotland': '1841', 'Scott': '1821', 'Shannon': '1841', 'Shelby': '1835', 'Stoddard': '1835', 'Stone': '1851', 'Sullivan': '1845', 'Taney': '1837', 'Texas': '1845', 'Vernon': '1855', 'Warren': '1833', 'Washington': '1813', 'Wayne': '1818', 'Webster': '1855', 'Worth': '1861', 'Wright': '1841'}
 for k in COUNTIES:
     if k['name'] == 'St. Louis City': k['seat'] = 'St. Louis'
-    if k['name'] == 'Buchanan': k['est'] = '1838'   # Missouri Secretary of State, Origin of Missouri Counties (organized Dec. 31, 1838)
+    k['est'] = COUNTY_ORGANIZED.get(k['name'], k['est'])
 # Jackson County has two county seats: Independence and Kansas City (Missouri Secretary of State; Jackson County government).
 SECOND_SEAT = {'Jackson': 'Kansas City'}
 
@@ -464,7 +467,7 @@ REGULAR = [s for s in SCHOOLS if s.get('school_type') == 1 and not s.get('virtua
 
 
 def nearby_high_schools(p, k=4):
-    hs = [s for s in REGULAR if s['school_level'] == 3 and (s.get('enrollment') or 0) > 40]
+    hs = [s for s in REGULAR if s['school_level'] == 3 and (s.get('enrollment') or 0) > 0]   # small rural high schools count too (Bosworth has 14 students)
     ranked = sorted(((miles(p, {'lat': s['latitude'], 'lon': s['longitude']}), s) for s in hs), key=lambda t: t[0])
     return [(d, s) for d, s in ranked[:k] if d < 30]
 
@@ -715,8 +718,15 @@ def toc_html(items):
 def county_page(k):
     nm = k['name']; lab = county_label(nm); reg = REGION_OF[nm]
     path = f'/counties/{slug(nm)}/'
-    members = sorted([p for p in PLACES if p['county'] == nm], key=lambda x: -x['pop2020'])
-    in_places = sum(p['pop2020'] for p in members)
+    own = [p for p in PLACES if p['county'] == nm]
+    part = [p for p in PLACES if p['county'] != nm and nm in p['counties']]   # places that reach in from a neighbor
+
+    def here(p):   # residents of place p who live in this county (2020), or None if the split isn't known
+        if len(p['counties']) == 1: return p['pop2020']
+        return (p.get('county_pop') or {}).get(nm)
+    members = sorted(own + part, key=lambda x: -(here(x) if here(x) is not None else (x['pop2020'] if x in own else 0)))
+    split_known = all(here(p) is not None for p in members)
+    in_places = sum(here(p) or 0 for p in members)
     dists = county_districts(k)
     seat_p = BY_NAME.get(k['seat']) if k['seat'] else None
     rows = [('Region', region_link(reg)),
@@ -724,16 +734,22 @@ def county_page(k):
             ('Organized', e(k['est']) or 'n/a'), ('Population (2020 Census)', n(k['pop2020']))]
     if k.get('est2024'): rows.append(('Population estimate (2024)', n(k['est2024'])))
     ac = list(area_codes(nm))
-    for _p in members:
+    for _p in own:
         ac += [c for c in place_area_codes(_p) if c not in ac]
     rows += [('Share of Missouri', f"{k['pop2020'] / STATE_POP2020 * 100:.1f}%"), ('Land area', f"{n(k['land_sqmi'])} sq mi"),
              ('Density', f"{k['pop2020'] / k['land_sqmi']:,.{0 if k['pop2020'] / k['land_sqmi'] >= 100 else 1}f} people per sq mi"),
-             ('Cities and towns', f'{len(members)} ({sum(p["type"] == "city" for p in members)} incorporated)'),
+             ('Cities and towns', f'{len(members)} ({sum(p["type"] == "city" for p in members)} incorporated'
+              + (f', {len(part)} of them partly in the county)' if part else ')')),
              ('School districts', f'{len(dists)} with schools in the county' if dists else 'n/a'),
              ('Area code' if len(ac) == 1 else 'Area codes', area_text(ac))]
     if k.get('website'): rows.append(('Official website', a_ext(k['website'], e(host(k['website'])))))
     facts = ''.join(f'<tr><th scope="row">{a}</th><td>{b}</td></tr>' for a, b in rows)
-    lst = ''.join(f'<li>{plink(p)}<span>{p.get("kind", "city") if p["type"] == "city" else "community"}, pop. {n(p["pop2020"])}</span></li>' for p in members)
+    def pop_note(p):
+        if len(p['counties']) == 1: return f'pop. {n(p["pop2020"])}'
+        h = here(p)
+        return (f'pop. {n(h)} in {e(lab)} ({n(p["pop2020"])} in all)' if h is not None
+                else f'pop. {n(p["pop2020"])}, ' + ('partly in other counties' if p in own else f'mostly in {e(county_label(p["county"]))}'))
+    lst = ''.join(f'<li>{plink(p)}<span>{p.get("kind", "city") if p["type"] == "city" else "community"}, {pop_note(p)}</span></li>' for p in members)
     dl = ''.join(f'<li>{district_link(d, lid)}</li>' for d, lid in dists)
     rank = sorted(COUNTIES, key=lambda c: -c['pop2020']).index(k) + 1
     area_rank = sorted(COUNTIES, key=lambda c: -c['land_sqmi']).index(k) + 1
@@ -746,8 +762,8 @@ def county_page(k):
           (f'What cities and towns are in {lab}?', (f"{lab} includes {join_and([p['name'] for p in members[:8]] + ([f'{len(members) - 8} other communities'] if len(members) > 8 else []))}.") if members else 'None are listed.', None)]
     if dists:
         fq.append((f'What school districts are in {lab}?', f"{len(dists)} public school district{'s have' if len(dists) > 1 else ' has'} schools in {lab}, including the {join_and([district_name(d) for d, _ in dists[:4]])}. District lines do not follow county lines exactly.", None))
-    if members and nm != INDEPENDENT:
-        fq.append((f'How many people in {lab} live in a city or town?', f"About {min(100, in_places / k['pop2020'] * 100):.0f}% of residents live inside a city, town, village or census-designated place; the rest live in unincorporated rural areas.", None))
+    if members and nm != INDEPENDENT and split_known:
+        fq.append((f'How many people in {lab} live in a city or town?', f"About {in_places / k['pop2020'] * 100:.0f}% of residents live inside a city, town, village or census-designated place; the rest live in unincorporated rural areas.", None))
     faq_html, faq_ld = faq_block(fq, f'{e(lab)}: common questions')
     bg = PLACE_ABOUT.get('County:' + nm)
     about = (f'<p>{e(lab)} is in the {region_link(reg)} region of Missouri' + (f', with {e(seat_words(k))} as its county seat{"s" if SECOND_SEAT.get(nm) else ""}' if k['seat'] and nm != INDEPENDENT else '')

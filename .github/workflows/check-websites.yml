@@ -1,0 +1,22 @@
+# Checks every official city and county website link for domains that changed hands (casino, spam or parked
+# pages on expired government domains). Run by hand from the Actions tab, or after the site data changes.
+name: Check official websites
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['build/check_websites.py', '.github/workflows/check-websites.yml']
+
+jobs:
+  websites:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Check official website links
+        run: python3 build/check_websites.py
+      - uses: actions/upload-artifact@v4
+        with: { name: website-check, path: website_check.json }

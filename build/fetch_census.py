@@ -3,6 +3,7 @@
 
   census_raw.json   2020 Gazetteer places (land area, internal point), 2020 Census counts (P1), 2010 Census counts,
                     Vintage 2024 estimates, and the Census place-by-county list
+  place_county_pop.json  2020 Census and Vintage 2024 population of each place by county part
   county_gaz.json   2020 Gazetteer counties (Missouri's 114 counties and the independent City of St. Louis)
   zcta_place.json   2020 ZCTA-to-place relationship rows for Missouri places (ZIP codes per place)
   schools.json      NCES public school locations (EDGE administrative data)
@@ -83,6 +84,30 @@ if not have('census_raw.json'):
         g = r['STATEFP'] + r['PLACEFP']
         out['place_county'].setdefault(g, []).append(r['COUNTYNAME'])
     save('census_raw.json', out)
+
+# ---------------------------------------------------------------- Population of each place by county part
+# Summary level 155 (place within county) from the 2020 PL 94-171 file, and level 157 (place part in county)
+# from the Vintage 2024 estimates, so county pages can count the part of a city that lies in each county.
+if not have('place_county_pop.json'):
+    out = {'pop20': {}, 'est24': {}}
+    z = zipfile.ZipFile(io.BytesIO(get('https://www2.census.gov/programs-surveys/decennial/2020/data/'
+                                       '01-Redistricting_File--PL_94-171/Missouri/mo2020.pl.zip')))
+    geo = {}
+    for line in z.read('mogeo2020.pl').decode('latin-1').splitlines():
+        f = line.split('|')
+        gid = next((x for x in f if re.match(r'^1550000US\d{10}$', x)), '')
+        if f[2] == '155' and f[4] == '00' and gid:
+            d = gid.split('US')[1]; geo[f[7]] = (d[:7], d[:2] + d[7:])
+    for line in z.read('mo000012020.pl').decode('latin-1').splitlines():
+        f = line.split('|')
+        if f[4] in geo:
+            pl, co = geo[f[4]]; out['pop20'].setdefault(pl, {})[co] = int(f[5])
+    est = get(f'https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/cities/totals/sub-est2024_{ST}.csv')
+    for r in csv.DictReader(io.StringIO(est.decode('latin-1'))):
+        if r['SUMLEV'] == '157' and r['PLACE'] not in ('', '00000', '99990'):
+            out['est24'].setdefault(ST + r['PLACE'], {})[ST + r['COUNTY']] = int(r['POPESTIMATE2024'])
+    print('place parts:', len(out['pop20']), 'places (2020),', len(out['est24']), 'places (2024)', flush=True)
+    if out['pop20']: save('place_county_pop.json', out)
 
 if not have('county_gaz.json'):
     save('county_gaz.json', tsv(get(GAZ + f'2020_gaz_counties_{ST}.txt')))

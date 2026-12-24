@@ -39,6 +39,7 @@ images = load('images.json', {})
 cgaz = load('county_gaz.json', [])
 zcta = load('zcta_place.json', [])
 schools_raw = load('schools.json', [])
+parts = load('place_county_pop.json', {})
 geo = json.load(open(os.path.join(DATA, 'missouri_counties_geo.json')))['counties']
 GEO_NAME = {k['fips']: k['name'] for k in geo}          # 29510 -> 'St. Louis City', 29189 -> 'St. Louis'
 GAZ_NAME = {r['NAME']: GEO_NAME[r['GEOID']] for r in cgaz}  # 'Adair County' -> 'Adair', 'St. Louis city' -> 'St. Louis City'
@@ -157,6 +158,9 @@ for p in raw['places']:
         'website': WEBSITE_FIX.get(name, item.get('website', '') if inc else ''), 'wiki_url': art or '',   # CDP sites are neighborhood groups, not governments
         'summary': w.get('extract') or '', 'image': img, 'image_file': imgfile,
         'photos': images.get(gn, []), 'tz_override': None,
+        # population in each county, for places that cross county lines (2020 Census and 2024 estimate)
+        'county_pop': {GEO_NAME[c]: v for c, v in parts.get('pop20', {}).get(g, {}).items()} if len(allc) > 1 else {},
+        'county_est': {GEO_NAME[c]: v for c, v in parts.get('est24', {}).get(g, {}).items()} if len(allc) > 1 else {},
     })
 # slugs must be unique; add the county if two places share a name
 seen = {}
