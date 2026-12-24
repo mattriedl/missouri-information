@@ -747,6 +747,8 @@ def county_page(k):
     def pop_note(p):
         if len(p['counties']) == 1: return f'pop. {n(p["pop2020"])}'
         h = here(p)
+        if h == p['pop2020']: return f'pop. {n(h)}'
+        if h == 0: return f'pop. {n(p["pop2020"])}, all outside {e(lab)}'
         return (f'pop. {n(h)} in {e(lab)} ({n(p["pop2020"])} in all)' if h is not None
                 else f'pop. {n(p["pop2020"])}, ' + ('partly in other counties' if p in own else f'mostly in {e(county_label(p["county"]))}'))
     lst = ''.join(f'<li>{plink(p)}<span>{p.get("kind", "city") if p["type"] == "city" else "community"}, {pop_note(p)}</span></li>' for p in members)

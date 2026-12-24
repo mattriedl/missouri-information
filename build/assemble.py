@@ -58,6 +58,24 @@ WEBSITE_FIX = {
                        'Hallsville', 'Iron Mountain Lake', 'Kinloch', 'Laurie', 'Lilbourn', 'Monett',
                        'Northwoods', 'Oakland', 'Palmyra', 'Paris', 'Seligman', 'St. James', 'Twin Oaks',
                        'Wood Heights')},
+    # Dec 24 2026 website check (build/check_websites.py run in Actions, then searched for each government's own site):
+    # these domains now show casino, betting or spam pages, or are parked or for sale.
+    'Battlefield': 'https://battlefieldmo.gov/', 'Buffalo': 'https://cityofbuffalomo.gov/', 'Marceline': 'https://marcelinemo.us/',
+    'Pagedale': 'https://cityofpagedalemo.gov/', 'Marshall': 'https://marshall-mo.com/', 'St. Charles': 'https://www.stcharlescitymo.gov/',
+    'Wentzville': 'https://www.wentzvillemo.gov/', 'Fayette': 'https://cityoffayettemo.com/',
+    **{n: '' for n in ('Carrollton', 'Plattsburg', 'Wellington', 'Augusta', 'Eagleville', 'Glasgow', 'Breckenridge Hills',
+                       'Grant City', 'Beverly Hills')},
+    # old addresses that now redirect to the government's new site
+    'Blue Springs': 'https://www.bluespringsmo.gov/', 'Branson': 'https://www.bransonmo.gov/', 'Clarksville': 'https://clarksville-mo.gov/',
+    'Clever': 'https://www.clevermo.gov/', 'Creve Coeur': 'https://www.crevecoeurmo.gov/', 'Dardenne Prairie': 'https://www.dardenneprairie.gov/',
+    'Desloge': 'https://www.desloge-mo.gov/', 'Festus': 'https://www.festusmo.gov/', 'Fulton': 'https://www.fultonmo.gov/',
+    'Gladstone': 'https://www.gladstonemo.gov/', 'Hillsboro': 'https://hillsboromo.gov/', 'Jackson': 'https://www.cityofjacksonmo.gov/',
+    'Joplin': 'https://www.joplinmo.gov/', 'Lathrop': 'https://www.cityoflathropmo.org/', "Lee's Summit": 'https://cityofls.net/',
+    'Liberty': 'https://www.libertymissouri.gov/', 'Louisiana': 'https://louisianamo.gov/', 'Maplewood': 'https://www.maplewoodmo.gov/',
+    'Maryville': 'https://www.maryvillemo.gov/', 'Neosho': 'https://www.neoshomo.gov/', "O'Fallon": 'https://www.ofallonmo.gov/',
+    'Pacific': 'https://www.pacificmo.gov/', 'Park Hills': 'https://parkhillsmo.gov/', 'Sedalia': 'https://www.sedalia.com/',
+    'Ste. Genevieve': 'https://www.stegenevieve.gov/', 'Union': 'https://www.unionmissouri.gov/', 'Warsaw': 'https://www.warsawmo.gov/',
+    'Webster Groves': 'https://www.webstergrovesmo.gov/', 'Cameron': 'https://www.cameronmo.com/',
 }
 COUNTY_SITE_FIX = {
     'St. Louis City': 'https://www.stlouis-mo.gov/', 'St. Louis': 'https://stlouiscountymo.gov/',
@@ -65,6 +83,15 @@ COUNTY_SITE_FIX = {
     **{n: '' for n in ('Miller', 'Texas', 'Lewis', 'Wright', 'Putnam')},
     # Dec 18 2026: Ozark's was a genealogy site, Stoddard's a parked domain for sale, Dallas's a chamber of commerce
     **{n: '' for n in ('Ozark', 'Stoddard', 'Dallas')},
+    # Dec 24 2026 website check: Morgan, Shannon and Worth now show gambling pages, DeKalb and Schuyler are parked,
+    # Stone moved, Carter's link was a sheriff page under maintenance; others redirect to new county sites
+    'Morgan': 'https://www.morgancountymo.gov/', 'Shannon': 'https://www.shannoncounty.gov/', 'Stone': 'https://stonecountymo.gov/',
+    'DeKalb': 'https://dekalbcountymo.com/', **{n: '' for n in ('Worth', 'Schuyler', 'Carter')},
+    'Dunklin': 'https://dunklincounty.gov/', 'Franklin': 'https://www.franklinmo.gov/', 'Greene': 'https://greenecountymo.gov/',
+    'Holt': 'https://holtcountymo.gov/', 'Howell': 'https://howellcountymo.gov/', 'Jefferson': 'https://www.jeffcomo.gov/',
+    'Johnson': 'https://www.jocomo.gov/', 'Lafayette': 'https://www.lafayettecountymo.gov/', 'Lincoln': 'https://www.lincolncomo.gov/',
+    'Livingston': 'https://www.livingstoncountymo.gov/', 'Marion': 'https://marioncounty-mo.gov/', 'Pettis': 'https://pettiscomo.gov/',
+    'Saline': 'https://www.salinecountymo.gov/', 'St. Francois': 'https://stfrancoiscounty.gov/',
 }
 
 
