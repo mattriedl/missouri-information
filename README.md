@@ -24,7 +24,7 @@ No dependencies beyond Python 3.
 | `build/pages.py` | Hand-written pages: home, Missouri facts, moving guide, visiting guide |
 | `build/generate_site.py` | Templates for city/town, county, region, A-Z, ZIP and area-code pages; sitemap, robots, `.htaccess`, `_headers` |
 | `build/site.css` | All styles |
-| `build/sources/` | Raw data: Census (2010/2020, Vintage 2024, ZCTA relationship file), NCES schools, Wikidata, Wikipedia text, Commons photos |
+| `build/sources/` | Raw data: Census (2010/2020, Vintage 2025, ZCTA relationship file), NCES schools, Wikidata, Wikipedia text, Commons photos |
 | `build/data/` | Assembled data, county boundaries, `lastmod.json` (the date each page last changed, for the sitemap) |
 
 ## Small places kept out of Google

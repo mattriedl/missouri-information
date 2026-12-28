@@ -134,13 +134,13 @@ def place_story(p, cty):
         out.append(f'{e(nm)} lies {where}{elev}.')
     elif p.get('elev_ft'):
         out.append(f'{e(nm)} sits at an elevation of about {n(round(p["elev_ft"], -1))} feet.')
-    a, b, c = p.get('pop2010'), p.get('pop2020'), p.get('est2024')
+    a, b, c = p.get('pop2010'), p.get('pop2020'), p.get('est2025')
     if a and b and a >= 50:
         ch = (b - a) / a * 100
         verb = 'grew' if ch >= 3 else 'fell' if ch <= -3 else 'held roughly steady'
         trend = (f'Its population {verb} from {n(a)} in 2010 to {n(b)} in 2020' + (f' ({ch:+.0f}%)' if verb != 'held roughly steady' else ''))
         if c and b >= 1000:
-            trend += f', and the Census Bureau estimated {n(c)} residents in 2024'
+            trend += f', and the Census Bureau estimated {n(c)} residents in 2025'
         out.append(trend + '.')
     if p['land_sqmi'] > 0 and b and b >= 2000:
         dens = b / p['land_sqmi']
@@ -297,7 +297,7 @@ def ticker(seed=''):
 # Census estimate are under SMALL_PLACE_POP. Raise or lower the line here; the sitemap and the page tag follow it.
 SMALL_PLACE_POP = 500
 def is_small_place(p):
-    return max(p.get('pop2020') or 0, p.get('est2024') or 0) < SMALL_PLACE_POP
+    return max(p.get('pop2020') or 0, p.get('est2025') or 0) < SMALL_PLACE_POP
 
 
 def head(title, desc, path, og_type='website', image=None, ld_objs=(), noindex=False):
@@ -552,7 +552,7 @@ def place_faq(p, near):
     a = f"{nm} had {pop} residents at the 2020 U.S. Census"
     if p.get('pop2010') and p['type'] == 'city': a += f" ({'up' if p['pop2020'] >= p['pop2010'] else 'down'} from {n(p['pop2010'])} in 2010)"
     a += '.'
-    if p.get('est2024'): a += f" The Census Bureau estimated {n(p['est2024'])} residents in mid-2024."
+    if p.get('est2025'): a += f" The Census Bureau estimated {n(p['est2025'])} residents in mid-2025."
     fq.append((f'What is the population of {nm}, Missouri?', a, None))
     rk = RANK[p['geoid']]
     a = f"{nm} covers about {p['land_sqmi']:,.1f} square miles of land"
@@ -621,7 +621,7 @@ def place_page(p):
     multi = [c for c in p.get('counties', []) if c != cty]
     rows = [('County', 'Independent city (county-equivalent)' if cty == INDEPENDENT else county_link(cty) + (' (also ' + ', '.join(county_link(c) for c in multi) + ')' if multi else '')),
             ('Region', region_link(reg)), ('Type', e(place_kind(p))[:1].upper() + e(place_kind(p))[1:]), ('Population (2020 Census)', pop)]
-    if p.get('est2024'): rows.append(('Population estimate (2024)', n(p['est2024'])))
+    if p.get('est2025'): rows.append(('Population estimate (2025)', n(p['est2025'])))
     if p.get('pop2010') and p['type'] == 'city': rows.append(('Population (2010 Census)', f"{n(p['pop2010'])} ({e(p['change'])} by 2020)"))
     rows.append(('Land area', f"{p['land_sqmi']:,.1f} sq mi"))
     if p['land_sqmi'] > 0: rows.append(('Density', f"{p['pop2020'] / p['land_sqmi']:,.0f} people per sq mi"))
@@ -740,7 +740,7 @@ def county_page(k):
     rows = [('Region', region_link(reg)),
             ('County seat' + ('s' if SECOND_SEAT.get(nm) else ''), 'Independent city' if nm == INDEPENDENT else ((plink(seat_p) if seat_p and seat_p['county'] == nm else e(k['seat'])) + (' and ' + plink(BY_NAME[SECOND_SEAT[nm]]) if SECOND_SEAT.get(nm) else '')) or 'n/a'),
             ('Organized', e(k['est']) or 'n/a'), ('Population (2020 Census)', n(k['pop2020']))]
-    if k.get('est2024'): rows.append(('Population estimate (2024)', n(k['est2024'])))
+    if k.get('est2025'): rows.append(('Population estimate (2025)', n(k['est2025'])))
     ac = list(area_codes(nm))
     for _p in own:
         ac += [c for c in place_area_codes(_p) if c not in ac]
@@ -765,7 +765,7 @@ def county_page(k):
     area_rank = sorted(COUNTIES, key=lambda c: -c['land_sqmi']).index(k) + 1
     total = len(COUNTIES)
     fq = [(f'What is the population of {lab}, Missouri?', f"{lab} had {n(k['pop2020'])} residents at the 2020 Census, {'the most' if rank == 1 else 'the ' + ordinal(rank) + ' most'} of Missouri's {total} counties and county-equivalents."
-           + (f" The 2024 estimate is {n(k['est2024'])}." if k.get('est2024') else ''), None),
+           + (f" The 2025 estimate is {n(k['est2025'])}." if k.get('est2025') else ''), None),
           (f'What is the county seat of {lab}?', 'The City of St. Louis is an independent city, not part of any county, and governs itself.' if nm == INDEPENDENT
            else (f"{lab} has two county seats, {seat_words(k)}." if SECOND_SEAT.get(nm) else f"The county seat is {k['seat']}.") if k['seat'] else f"See the {lab} website for county offices.", None),
           (f'How big is {lab}?', f"{lab} covers about {n(k['land_sqmi'])} square miles of land, {'the smallest' if area_rank == total else 'the largest' if area_rank == 1 else 'the ' + ordinal(area_rank) + ' largest'} of Missouri's {total} county areas.", None),
@@ -953,7 +953,7 @@ def simple_page(path, title, desc, h1, sub, body, typ='WebPage'):
 
 
 ABOUT = f'''<p>Missouri Information is an independent guide to the State of Missouri. It has a page for every incorporated city, town and village and every census-designated place in the state, each of the 114 counties and the City of St. Louis, and eight regions, plus guides for people moving to or visiting Missouri.</p>
-<h2>Where the information comes from</h2><p>Population, land area and ZIP code boundaries come from the U.S. Census Bureau (2010 and 2020 Censuses and the Vintage 2024 estimates). School data comes from the National Center for Education Statistics. Background text is written by our editors from public sources, and photos come from Wikimedia Commons with the photographer and license shown under each one. Weather forecasts load live from Open-Meteo.</p>
+<h2>Where the information comes from</h2><p>Population, land area and ZIP code boundaries come from the U.S. Census Bureau (2010 and 2020 Censuses and the Vintage 2025 estimates). School data comes from the National Center for Education Statistics. Background text is written by our editors from public sources, and photos come from Wikimedia Commons with the photographer and license shown under each one. Weather forecasts load live from Open-Meteo.</p>
 <h2>What we are not</h2><p>We are not part of, or endorsed by, the State of Missouri or any city or county government. For official business, follow the government links on each page.</p>
 <h2>Corrections</h2><p>If something is out of date or wrong, <a href="/contact/">tell us</a> and we will fix it.</p>'''
 CONTACT = f'''<p>Questions, corrections and suggestions about any Missouri city, county or guide are welcome.</p>

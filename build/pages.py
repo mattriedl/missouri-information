@@ -11,7 +11,7 @@ def _src(c, items):
 
 
 def _est(c):
-    return sum(k.get('est2024') or 0 for k in c['COUNTIES'])
+    return sum(k.get('est2025') or 0 for k in c['COUNTIES'])
 
 
 HOME_CSS = (
@@ -140,7 +140,7 @@ def home(c):
            f'This site also covers {cdps} census-designated places, for {n(places)} places in all, grouped into {nreg} regions.',
            f'Missouri has {n(inc)} incorporated cities, towns and villages and 114 counties, plus the independent City of St. Louis, which is not part of any county. '
            f'This site also covers {cdps} census-designated places, for {n(places)} places in all, grouped into <a href="/regions/">{nreg} regions</a>.'),
-          ('What is the population of Missouri?', f'Missouri had {n(pop)} residents at the 2020 Census, and the Census Bureau estimated {n(_est(c))} in mid-2024.', None),
+          ('What is the population of Missouri?', f'Missouri had {n(pop)} residents at the 2020 Census, and the Census Bureau estimated {n(_est(c))} in mid-2025.', None),
           ('What are the largest cities in Missouri?',
            'By 2020 Census population, the largest cities are ' + ', '.join(f'{p["name"]} ({n(p["pop2020"])})' for p in rk[:4]) + f' and {rk[4]["name"]} ({n(rk[4]["pop2020"])}).', None),
           ('Does Missouri have a state income tax?',
@@ -182,7 +182,7 @@ def missouri(c):
     e, n = c['e'], c['n']
     rows = [('Statehood', 'August 10, 1821 (24th state)'), ('Capital', '<a href="/cities/jefferson-city/">Jefferson City</a>'),
             ('Largest city', '<a href="/cities/kansas-city/">Kansas City</a>'), ('Population (2020 Census)', n(c['STATE_POP2020'])),
-            ('Population estimate (2024)', n(_est(c))), ('Total area', f'{n(STATE_AREA_SQMI)} sq mi (21st-largest state)'),
+            ('Population estimate (2025)', n(_est(c))), ('Total area', f'{n(STATE_AREA_SQMI)} sq mi (21st-largest state)'),
             ('Counties', '<a href="/counties/">114, plus the independent City of St. Louis</a>'),
             ('Nickname', 'The Show-Me State'), ('Motto', 'Salus populi suprema lex esto (Let the welfare of the people be the supreme law)'),
             ('Highest point', 'Taum Sauk Mountain, 1,772 ft'), ('Lowest point', 'St. Francis River in the Bootheel, about 230 ft'),
@@ -198,7 +198,7 @@ def missouri(c):
     kc = sum(c['COUNTY'][k]['pop2020'] for k in c['REGIONS']['Kansas City Metro']['counties']) / pop * 100
     fq = [('When did Missouri become a state?', 'Missouri was admitted to the Union on August 10, 1821, as the 24th state, under the Missouri Compromise. St. Charles served as the first capital until Jefferson City took over in 1826.', None),
           ('What is the capital of Missouri?', 'Jefferson City, on the Missouri River in the middle of the state. Kansas City is the largest city.', None),
-          ('How many people live in Missouri?', f'Missouri had {n(pop)} residents at the 2020 Census, and the Census Bureau estimated {n(_est(c))} in mid-2024. About {stl:.0f}% live in the Greater St. Louis region and {kc:.0f}% in the Kansas City area.', None),
+          ('How many people live in Missouri?', f'Missouri had {n(pop)} residents at the 2020 Census, and the Census Bureau estimated {n(_est(c))} in mid-2025. About {stl:.0f}% live in the Greater St. Louis region and {kc:.0f}% in the Kansas City area.', None),
           ('Why is Missouri called the Show-Me State?', 'The nickname is usually traced to Congressman Willard Vandiver, who said in an 1899 speech that "I\'m from Missouri, and you have got to show me." It came to stand for a skeptical, practical streak.', None),
           ('How many states border Missouri?', 'Eight: Iowa, Illinois, Kentucky, Tennessee, Arkansas, Oklahoma, Kansas and Nebraska. Only Tennessee also borders eight.', None),
           ('What time zone is Missouri in?', 'All of Missouri is on Central Time.', None)]
@@ -215,7 +215,7 @@ def missouri(c):
             + '<h2 id="land">Land and water</h2><p>Missouri has more than 7,000 known caves and some of the largest springs in the country, many of them in the Ozarks along the Current and Jacks Fork rivers. '
             + 'Big reservoirs such as the Lake of the Ozarks, Table Rock Lake and Truman Lake were built in the 1900s, and the Mark Twain National Forest covers about 1.5 million acres of the southern half of the state.</p>'
             + f'<h2 id="symbols">State symbols</h2><div class="facts" style="grid-template-columns:1fr"><table>{symt}</table></div>'
-            + faq_html + _src(c, [('U.S. Census Bureau: 2020 Census and Vintage 2024 estimates', 'https://www.census.gov/'),
+            + faq_html + _src(c, [('U.S. Census Bureau: 2020 Census and Vintage 2025 estimates', 'https://www.census.gov/'),
                                   ('Missouri Secretary of State: Official Manual, state symbols', 'https://www.sos.mo.gov/symbols'),
                                   ('Missouri Department of Conservation', 'https://mdc.mo.gov/'),
                                   ('USDA Forest Service: Mark Twain National Forest', 'https://www.fs.usda.gov/r09/marktwain')]) + '</div>')

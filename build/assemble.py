@@ -9,7 +9,7 @@ Combines the raw downloads in build/sources/ into the data files the site genera
   data/place_about.json  hand-written background paragraphs (from data/place_about_src.py)
 
 Raw sources (re-download with build/fetch_census.py and build/fetch_sources.py, which run in GitHub Actions):
-  census_raw.json   2020 Census P1 counts, 2010 Gazetteer counts, Vintage 2024 estimates, 2020 Gazetteer places,
+  census_raw.json   2020 Census P1 counts, 2010 Gazetteer counts, Vintage 2025 estimates, 2020 Gazetteer places,
                     place-by-county list
   county_gaz.json   2020 Gazetteer counties
   zcta_place.json   2020 ZCTA-to-place land overlap
@@ -178,16 +178,16 @@ for p in raw['places']:
     places.append({
         'name': name, 'display': name, 'slug': slug(name), 'geoid': g, 'type': 'city' if inc else 'cdp', 'kind': KIND.get(p['LSAD'], 'cdp'),
         'county': main, 'counties': [main] + sorted(c for c in allc if c != main),
-        'pop2020': pop20, 'pop2010': pop10, 'change': change, 'est2024': est,
+        'pop2020': pop20, 'pop2010': pop10, 'change': change, 'est2025': est,
         'land_sqmi': float(p['ALAND_SQMI']), 'water_sqmi': float(p['AWATER_SQMI'] or 0), 'lat': lat, 'lon': lon,
         'incorporated': year(item.get('inception')) if inc else '',
         'elev_ft': pick_elev(g),
         'website': WEBSITE_FIX.get(name, item.get('website', '') if inc else ''), 'wiki_url': art or '',   # CDP sites are neighborhood groups, not governments
         'summary': w.get('extract') or '', 'image': img, 'image_file': imgfile,
         'photos': images.get(gn, []), 'tz_override': None,
-        # population in each county, for places that cross county lines (2020 Census and 2024 estimate)
+        # population in each county, for places that cross county lines (2020 Census and 2025 estimate)
         'county_pop': {GEO_NAME[c]: v for c, v in parts.get('pop20', {}).get(g, {}).items()} if len(allc) > 1 else {},
-        'county_est': {GEO_NAME[c]: v for c, v in parts.get('est24', {}).get(g, {}).items()} if len(allc) > 1 else {},
+        'county_est': {GEO_NAME[c]: v for c, v in parts.get('est25', {}).get(g, {}).items()} if len(allc) > 1 else {},
     })
 # slugs must be unique; add the county if two places share a name
 seen = {}
@@ -206,7 +206,7 @@ for r in cgaz:
     w, art = wiki_for(item)
     img, imgfile = commons_main(item)
     counties.append({
-        'name': name, 'geoid': g, 'pop2020': pops.get(g, [0])[0], 'est2024': raw['est'].get(g, [None])[0],
+        'name': name, 'geoid': g, 'pop2020': pops.get(g, [0])[0], 'est2025': raw['est'].get(g, [None])[0],
         'land_sqmi': float(r['ALAND_SQMI']), 'lat': float(r['INTPTLAT']), 'lon': float(r['INTPTLONG']),
         'est': '1876' if g == '29510' else year(item.get('inception')), 'seat': 'St. Louis' if g == '29510' else item.get('seatLabel', ''),
         'website': COUNTY_SITE_FIX.get(name, item.get('website', '')), 'wiki_url': art or '', 'summary': w.get('extract') or '', 'image': img, 'image_file': imgfile,
