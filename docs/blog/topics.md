@@ -28,6 +28,9 @@ sites, so a complete, current, sourced guide can win. Re-check metrics and the l
 | - | (queue empty: research the next topic from the Backlog) | | | |
 
 ## Backlog (work top to bottom unless a more timely idea clearly wins)
+
+Keep the blog distinct from the sister sites (Tennessee shares the same generator and launched the same week). Google dropped most of this site from search on Dec 20, 2026, and half of the first 13 posts mirror a Tennessee topic (snow, skiing, cost of living, best places to live, small towns, New Year's Eve, neighborhoods, things to do). Prefer topics only Missouri has (Ozarks rivers and springs, caves, Lake of the Ozarks, Route 66, Branson, wine country). Before writing a topic that also appears on tennesseeinformation.com/blog/, give it a Missouri-only angle and a different outline.
+
 | Topic | Primary keyword | Volume / KD | Long tails and notes |
 |---|---|---|---|
 | Eagle watching near Alton (Great River Road, IL side) | alton eagle watching | 140 / 0 | eagle watching alton il 140 / 0; eagle days 590 / 11 (national). Only if framed for St. Louis visitors; Missouri focus via Riverlands and Chain of Rocks |
@@ -49,7 +52,7 @@ sites, so a complete, current, sourced guide can win. Re-check metrics and the l
 | Best state parks in Missouri | best state parks in missouri | 590 / 7 | missouri state parks 12,100 / 20; roaring river state park 27,100 / 10; elephant rocks state park 12,100 / 4; johnsons shut ins 3,600 / 10. Publish April-May |
 | Missouri wineries | missouri wineries | 2,400 / 18 | Hermann and Augusta wine trails, Missouri Wine (missouriwine.org); hermann missouri 27,100 / 37 |
 | Route 66 in Missouri | route 66 missouri | 2,400 / 14 | Publish April-May. Route 66 centennial was 2026 (verify events still running) |
-| Missouri tornado season | missouri tornado season | 590 / 6 | Publish February. NWS climatology, sirens, shelters, SEMA ReadyMO |
+| Missouri tornado season | missouri tornado season | 590 / 6 | Tennessee already has tennessee-tornado-season: use a Missouri-only angle (Joplin 2011, Missouri sirens and SEMA) and a different outline. Publish February. NWS climatology, sirens, shelters, SEMA ReadyMO |
 | Things to do in Hermann | things to do in hermann mo | 1,600 / 2 | Spin-off of small-towns-in-missouri; wineries, Deutschheim, Amtrak day trip. Check /cities/hermann/ intent first |
 | Things to do in Weston | things to do in weston mo | 1,000 / 0 | Replaces the Weston navigational idea below; McCormick store, Pirtle, Weston Bend SP |
 | Day trips from Kansas City | day trips from kansas city | 880 / 0 | Weston, Arrow Rock, Lexington, Excelsior Springs; link small-towns-in-missouri |
