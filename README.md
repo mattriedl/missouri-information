@@ -27,6 +27,11 @@ No dependencies beyond Python 3.
 | `build/sources/` | Raw data: Census (2010/2020, Vintage 2024, ZCTA relationship file), NCES schools, Wikidata, Wikipedia text, Commons photos |
 | `build/data/` | Assembled data, county boundaries, `lastmod.json` (the date each page last changed, for the sitemap) |
 
+## Small places kept out of Google
+
+City pages for places under `SMALL_PLACE_POP` (500) people in both the 2020 Census and the latest estimate are tagged
+`noindex, follow` and left out of `sitemap.xml`. They stay on the site and in its links. Change the line in `build/generate_site.py`.
+
 ## Blog
 
 Articles live in `build/data/blog_articles.json` (metadata) and `build/blog_content/<slug>.html` (body); `build/blog.py`
