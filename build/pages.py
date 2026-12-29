@@ -132,7 +132,8 @@ def home(c):
              '<a class="hm-card" href="/missouri/"><h3>Missouri facts</h3><p>Statehood, geography, population, state symbols, time zone and area codes.</p><span class="hm-go">Open the guide &rarr;</span></a>'
              '<a class="hm-card" href="/counties/"><h3>Missouri counties</h3><p>A clickable map of all 114 counties and the City of St. Louis, with county seats, population, towns and school districts.</p><span class="hm-go">Open the guide &rarr;</span></a>'
              f'<a class="hm-card" href="/cities/"><h3>Every Missouri city and town</h3><p>All {n(places)} places A to Z, each with population, schools, utilities, weather and nearby towns.</p><span class="hm-go">Open the guide &rarr;</span></a>'
-             '<a class="hm-card" href="/missouri-zip-codes/"><h3>ZIP codes and area codes</h3><p>Missouri ZIP codes matched to each town, plus all nine area codes, from 235 to 975.</p><span class="hm-go">Open the guide &rarr;</span></a></div>')
+             '<a class="hm-card" href="/missouri-zip-codes/"><h3>ZIP codes and area codes</h3><p>Missouri ZIP codes matched to each town, plus all nine area codes, from 235 to 975.</p><span class="hm-go">Open the guide &rarr;</span></a>'
+             '<a class="hm-card" href="/lakes/"><h3>Missouri lake levels</h3><p>Daily water levels for Table Rock, Truman, the Lake of the Ozarks and ten more lakes, compared with normal.</p><span class="hm-go">See lake levels &rarr;</span></a></div>')
     rk = [p for p in c['RANKED'] if p['type'] == 'city']
     fq = [('What is the capital of Missouri?', 'Jefferson City is the capital of Missouri. Kansas City is the largest city, and St. Louis is the second largest.', None),
           ('How many cities and counties are in Missouri?',
@@ -306,7 +307,7 @@ def visiting(c):
             + '<div class="body prose"><p>Missouri packs two big river cities, the clear streams and caves of the Ozarks, lake resorts, wine country and small river towns into a state you can cross in about four hours on Interstate 70.</p>'
             + f'<h2 id="where">Where to go</h2><ul class="list">{items}</ul>'
             + '<h2 id="when">When to go</h2><p>Spring brings dogwood blossoms and high water on the rivers; summer is the season for float trips, lakes and baseball; fall brings color to the Ozarks and harvest festivals in wine country. '
-            + 'Winter is quiet and often cold, with occasional ice storms, but city museums stay open and bald eagles gather along the Mississippi and at lakes such as Truman and Table Rock.</p>'
+            + 'Winter is quiet and often cold, with occasional ice storms, but city museums stay open and bald eagles gather along the Mississippi and at lakes such as Truman and Table Rock.</p><p>Bringing a boat? Check <a href="/lakes/">Missouri lake levels</a> for <a href="/lakes/table-rock-lake/">Table Rock Lake</a>, <a href="/lakes/truman-lake/">Truman Lake</a> and the <a href="/lakes/lake-of-the-ozarks/">Lake of the Ozarks</a>, which is lowered several feet every winter.</p>'
             + f'<h2 id="driving">Getting around</h2><ul><li>Interstate 70 links Kansas City, Columbia and St. Louis; Interstate 44 runs southwest from St. Louis to Springfield and Joplin along much of old Route 66.</li>'
             + f'<li>Check the {a(L["modot"], "MoDOT Traveler Information Map")} before winter drives and during spring flooding.</li>'
             + '<li>Ozark roads are hilly and winding, and cell service fades in river valleys, so download maps before a float trip.</li>'

@@ -38,6 +38,14 @@ Articles live in `build/data/blog_articles.json` (metadata) and `build/blog_cont
 builds `/blog/` and links articles from city pages and guides. A scheduled task publishes one researched article twice a week.
 Rules: `docs/blog/WRITING-GUIDE.md`. Keyword backlog (OpenSEO research): `docs/blog/topics.md`. Gate: `python3 build/check_blog.py <slug>`.
 
+## Lake levels
+
+`/lakes/` and the Table Rock, Truman and Lake of the Ozarks pages are built by `build/lakes.py` from `build/data/lakes.json`.
+The **Update lake levels** GitHub Action (`.github/workflows/lake-levels.yml`) runs `build/fetch_lakes.py` every day (hourly
+U.S. Army Corps of Engineers readings), rebuilds `public/` and commits. A lake that can't be read keeps its last reading and date.
+The Truman page adds a "why some sites differ" note by itself whenever the National Weather Service figure is 1 foot or more off.
+Don't put live levels on other pages: it would change their sitemap date every day.
+
 ## Data refresh
 
 The build container can't reach census.gov, NCES or Wikimedia, so all downloads run in the

@@ -1,0 +1,43 @@
+# Reads the latest lake levels from the U.S. Army Corps of Engineers every day, rebuilds public/ and commits to main
+# (Cloudflare then deploys). If something else was pushed meanwhile, it starts over from the new main.
+name: Update lake levels
+
+on:
+  push:
+    branches: [main]
+    paths: ['build/fetch_lakes.py', '.github/workflows/lake-levels.yml']
+  schedule:
+    - cron: '23 12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lake-levels
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Fetch levels, rebuild and commit
+        run: |
+          git config user.name "missouri-information-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for try in 1 2 3; do
+            git fetch origin main && git reset --hard origin/main
+            python3 build/fetch_lakes.py
+            python3 build/generate_site.py
+            python3 build/check_site.py | tee check.log; grep -qx OK check.log; rm check.log
+            git add build/data public
+            if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+            git commit -m "Update lake levels"
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 20
+          done
+          exit 1
