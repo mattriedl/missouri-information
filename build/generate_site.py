@@ -319,7 +319,7 @@ def head(title, desc, path, og_type='website', image=None, ld_objs=(), noindex=F
             '<a class="skip" href="#main">Skip to content</a>')
 
 
-NAV = [('Moving', '/moving-to-missouri/'), ('Visiting', '/visit-missouri/'), ('Regions', '/regions/'),
+NAV = [('Moving', '/moving-to-missouri/'), ('Visiting', '/visit-missouri/'), ('Lakes', '/lakes/'), ('Regions', '/regions/'),
        ('Counties', '/counties/'), ('Cities &amp; towns', '/cities/')] + ([('Blog', '/blog/')] if ARTS else [])
 ARCH = ('<svg viewBox="0 0 32 28" aria-hidden="true"><path d="M3 27C3 9 9 2 16 2s13 7 13 25" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>'
         '<path d="M8.5 27C8.5 13 12 7.5 16 7.5S23.5 13 23.5 27" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" opacity=".55"/></svg>')

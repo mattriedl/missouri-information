@@ -226,7 +226,7 @@ def lake_page(key, c):
     crumbs = [('Home', '/'), ('Lakes', '/lakes/'), (L['name'], path)]
     ld = {'@context': 'https://schema.org', '@type': 'WebPage', 'name': L['title'], 'url': c['BASE_URL'] + path, 'dateModified': lt['time'][:10],
           'about': {'@type': 'LakeBodyOfWater', 'name': L['name'], 'containedInPlace': {'@type': 'State', 'name': 'Missouri'}}}
-    return (c['head'](L['title'], c['fit_desc'](*L['desc']), path, 'article', ld_objs=(ld, c['crumbs_ld'](crumbs), faq_ld)) + CSS + c['header']('')
+    return (c['head'](L['title'], c['fit_desc'](*L['desc']), path, 'article', ld_objs=(ld, c['crumbs_ld'](crumbs), faq_ld)) + CSS + c['header']('/lakes/')
             + c['hero'](e(L['h1']), f'{ft(lt["level"])} feet, {g}', '', key, crumbs)
             + f'<main id="main" class="wrap page">{c["toc_html"](toc)}<div class="body prose"><h2 id="today">{e(L["name"])} level today</h2>{level_card(key)}{lead}'
             + f'<h2 id="chart">{e(L["name"])} level over the past 12 months</h2>{chart(key, st, e(L["name"]))}'
@@ -268,7 +268,7 @@ def index_page(c):
     crumbs = [('Home', '/'), ('Lakes', '/lakes/')]; title = 'Missouri Lake Levels Today: Table Rock, Truman, Ozarks & More'
     desc = c['fit_desc']('Missouri lake levels today for 13 lakes, including Table Rock, Truman, Lake of the Ozarks, Stockton and Mark Twain, compared with normal pool.', 'Updated daily.')
     toc = [('All levels', 'levels'), ('Lake guides', 'guides'), ('Reading the table', 'reading'), ('FAQ', 'faq'), ('Sources', 'sources')]
-    return (c['head'](title, desc, '/lakes/', ld_objs=({'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': title, 'url': c['BASE_URL'] + '/lakes/', 'dateModified': newest[:10]}, c['crumbs_ld'](crumbs), faq_ld)) + CSS + c['header']('')
+    return (c['head'](title, desc, '/lakes/', ld_objs=({'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': title, 'url': c['BASE_URL'] + '/lakes/', 'dateModified': newest[:10]}, c['crumbs_ld'](crumbs), faq_ld)) + CSS + c['header']('/lakes/')
             + c['hero']('Missouri lake levels', f'Water levels at {len(rows)} lakes, compared with normal', '', 'lakes', crumbs)
             + f'<main id="main" class="wrap page">{c["toc_html"](toc)}<div class="body prose"><h2 id="levels">Lake levels today</h2>'
             + f'<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Lake</th><th class="r">Level (ft)</th><th class="r">Normal (ft)</th><th class="r">Difference</th><th>Past 7 days</th><th>Nearby town</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
