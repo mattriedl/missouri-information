@@ -43,6 +43,11 @@ D = lambda f: json.load(open(os.path.join(HERE, 'data', f), encoding='utf-8'))
 PLACES = D('places.json')
 COUNTIES = D('counties.json')
 ZIPS = D('place_zips.json')
+ZIP_COUNTIES = D('zip_counties.json')['zips']   # Census 2020 ZCTA-to-county land overlap, for the ZIP tables
+COUNTY_LABELS = D('county_labels.json')         # where each name fits on the big county map (build/make_county_maps.py)
+# 64152 (Platte County, USPS city Kansas City) covers 2.4 sq mi of Kansas City but only 8% of the ZIP code, just under the 10% rule in assemble.py.
+ZIP_EXTRA = {'2938000': ['64152']}
+ZIP_ROW_MAX = 14   # longer ZIP lists get their own table
 SCHOOLS = D('schools.json')
 GEO = D('missouri_counties_geo.json')['counties']
 # Year each county was organized, from the Missouri Secretary of State's "Origin of Missouri Counties"
@@ -216,6 +221,21 @@ def locator_map(lat, lon, label, county):
             f'<figcaption>{e(county_label(county))} highlighted</figcaption></figure>')
 
 
+def county_map_named():
+    """Large clickable county map with every name printed on it."""
+    w, h = 1000, 900
+    lab = ''
+    for k, v in COUNTY_LABELS.items():
+        lh = v['s'] * 1.08; y0 = v['y'] - lh * (len(v['t']) - 1) / 2 + v['s'] * .36
+        turn = f' transform="rotate(-90 {v["x"]} {v["y"]})"' if v['up'] else ''
+        lab += f'<text class="cnm" font-size="{v["s"]:g}"{turn}>' + ''.join(f'<tspan x="{v["x"]}" y="{y0 + i * lh:.1f}">{e(t)}</tspan>' for i, t in enumerate(v['t'])) + '</text>'
+    x, y = _xy(COUNTY[INDEPENDENT]['lat'], COUNTY[INDEPENDENT]['lon'], w, h)
+    lab += (f'<path class="lead" d="M{x:.0f} {y:.0f} L{x + 52:.0f} {y - 34:.0f}"/><a href="/counties/{slug(INDEPENDENT)}/">'
+            f'<text class="cnm out" font-size="13" x="{x + 56:.0f}" y="{y - 32:.0f}">City of St. Louis</text></a>')
+    return (f'<figure class="cmap big"><div class="scroll" tabindex="0" role="region" aria-label="Missouri county map"><svg viewBox="0 0 {w} {h}" role="img" aria-label="Map of the 114 counties of Missouri and the City of St. Louis, with names">'
+            f'{county_paths(w, h)}{lab}</svg></div><figcaption>Select a county to open its guide.</figcaption></figure>')
+
+
 def county_map(highlight=(), w=620, h=560, labels=False):
     lab = ''
     if labels:
@@ -364,6 +384,20 @@ def faq_block(fq, title):
 GALLERY_CURATED = json.load(open(os.path.join(HERE, 'data', 'gallery_curated.json'), encoding='utf-8'))
 
 
+def photo_credit(a):
+    """Photographer's name without the wiki boilerplate Commons wraps around it."""
+    a = (a or '').strip()
+    m = re.match(r'No machine-readable author provided\.\s*(.+?) assumed\b', a) or re.match(r'https?://\S*?title=User:([^&]+)', a)
+    if m: return m.group(1).replace('_', ' ')
+    m = re.match(r'https?://www\.flickr\.com/photos/([^/]+)/?$', a)
+    if m: return f'{m.group(1)} on Flickr'
+    if re.match(r'(Anonymous)?Unknown (author|artist)', a): return 'Unknown ' + ('artist' if 'artist' in a else 'author')
+    a = re.sub(r'\s*\((talk|Uploads|talk \| contribs)\)', '', a)
+    a = re.sub(r'^(w:en:|User:)', '', a)
+    a = re.sub(r'^own work\b\s*(\([^)]*\))?\s*[,:]?\s*', '', a, flags=re.I)
+    return a.strip(' ,;') or 'Wikimedia Commons'
+
+
 def gallery(item, name):
     curated = GALLERY_CURATED.get(slug(name))
     if curated is not None:       # hand-picked, license-checked photos for the biggest places
@@ -377,10 +411,10 @@ def gallery(item, name):
     if not photos: return ''
     figs = []
     for p in photos:
-        cap = photo_filter.tidy(p.get('caption') or p['file'])
+        cap = re.split(r'\s+Keywords:', photo_filter.tidy(p.get('caption') or p['file']))[0]
         if len(cap) > 110: cap = cap[:108].rsplit(' ', 1)[0].rstrip(',;:') + '...'
         if re.match(r'^[\w-]*\d{5,}', cap): cap = f'{name}, Missouri'
-        credit = e(p.get('artist') or 'Wikimedia Commons') + (f', {e(p["license"])}' if p.get('license') else '')
+        credit = e(photo_credit(p.get('artist'))) + (f', {e(p["license"])}' if p.get('license') else '')
         figs.append(f'<figure><img src="{e(p["src"])}" alt="{e(cap if name.lower() in cap.lower() else cap + " in " + name + ", Missouri")}" '
                     f'loading="lazy" width="960" height="640"><figcaption>{e(cap)}<small>Photo: {credit}, {a_ext(p["page"], "source")}</small></figcaption></figure>')
     return f'<h2 id="photos">{e(name)} in pictures</h2><div class="gallery">{"".join(figs)}</div>'
@@ -414,7 +448,28 @@ def plink(p, text=None): return f'<a href="/cities/{p["slug"]}/">{e(text or p["n
 
 def zips_for(p):
     z = ZIPS.get(p['geoid'], {})
-    return z.get('zips', []), ['America/Chicago']
+    return sorted(set(z.get('zips', [])) | set(ZIP_EXTRA.get(p['geoid'], []))), ['America/Chicago']
+
+
+def zip_table(p):
+    """Every ZIP code of a place with a long list, grouped by the county that holds most of each one."""
+    zl, _ = zips_for(p)
+    if len(zl) <= ZIP_ROW_MAX: return ''
+    nm, by, notes = p['name'], {}, []
+    for z in zl:
+        land = ZIP_COUNTIES[z]; tot = sum(land.values()); main = max(land, key=land.get)
+        by.setdefault(main, []).append(z)
+        rest = [c for c in land if c != main and land[c] / tot >= .05]
+        if rest: notes.append(f'{z} also reaches into {join_and([("the " if c == INDEPENDENT else "") + county_label(c) for c in rest])}.')
+    rows = ''.join(f'<tr><th scope="row">{county_link(c)}</th><td class="r">{len(v)}</td><td>{", ".join(v)}</td></tr>'
+                   for c, v in sorted(by.items(), key=lambda t: (t[0] != p['county'], -len(t[1]))))
+    tail = {'Kansas City': 'Kansas City, Kansas, is a separate city across the state line, and its ZIP codes begin with 661.',
+            'St. Louis': 'Many addresses in St. Louis County also say St. Louis, even though they are outside the city.'}.get(nm, '')
+    return (f'<h2 id="zip-codes">{e(nm)}, Missouri ZIP codes by county</h2>'
+            f'<div class="prose"><p>{len(zl)} ZIP codes cover all or part of {e(nm)}. Each one is listed under the county that holds most of its land.</p></div>'
+            f'<div class="tbl-wrap"><table class="tbl ziptbl"><thead><tr><th>County</th><th class="r">Count</th><th>ZIP codes</th></tr></thead><tbody>{rows}</tbody></table></div>'
+            f'<div class="prose"><p>{" ".join(notes + [tail])}</p><p class="src">Based on the Census Bureau&rsquo;s 2020 ZIP code areas. ZIP codes that only touch the edge of the city, or that serve only P.O. boxes or a single organization, may not be listed. '
+            f'Confirm an address with <a href="https://tools.usps.com/zip-code-lookup.htm"{EXT}>USPS</a>. See also <a href="/missouri-zip-codes/">every Missouri ZIP code by town</a>.</p></div>')
 
 
 def area_codes(county): return AREA_CODE_COUNTY.get(county, DEFAULT_AREA)
@@ -487,7 +542,13 @@ def title_case_school(s):
     return re.sub(r'\b([IVXL]{1,6})\b', lambda m: m.group(1).upper(), re.sub(r'\b([ivxl]+)\b', lambda m: m.group(1).upper(), s, flags=re.I))
 
 
+# NCES abbreviations that title case can't fix.
+DISTRICT_FULL = {'SPECL. SCH. DST. ST. LOUIS CO.': 'Special School District of St. Louis County',
+                 'PEMISCOT CO. SPEC. SCH. DIST.': 'Pemiscot County Special School District'}
+
+
 def district_name(s):
+    if s.upper() in DISTRICT_FULL: return DISTRICT_FULL[s.upper()]
     t = re.sub(r'\b(R|C|Rr)-([IVXLC]+|\d+)\b', lambda m: m.group(1).upper() + '-' + m.group(2).upper(), s.title(), flags=re.I)
     t = re.sub(r'\b([IVXL]{2,6})\b', lambda m: m.group(1).upper(), t, flags=re.I)
     t = t.replace("'S", "'s").replace(' Of ', ' of ')
@@ -579,7 +640,8 @@ def place_faq(p, near):
         a = (f"The ZIP code covering {nm} is {zl[0]}." if len(zl) == 1 else
              (f"ZIP codes that cover part of {nm} include {', '.join(zl[:12])} and {len(zl) - 12} more." if len(zl) > 12 else f"ZIP codes that cover part of {nm} are {join_and(zl)}."))
         a += ' Mailing addresses do not always match town boundaries, so confirm a specific address with USPS.'
-        fq.append((f'What is the ZIP code for {nm}, Missouri?', a, None))
+        h = e(a).replace(f'and {len(zl) - 12} more', f'<a href="#zip-codes">and {len(zl) - 12} more</a>') if len(zl) > ZIP_ROW_MAX else None
+        fq.append((f'What is the ZIP code for {nm}, Missouri?', a, h))
     ac = place_area_codes(p)
     a = (f"{nm} is in the {area_text(ac)} area code{'s' if len(ac) > 1 else ''}."
          + (' Where two area codes overlay the same area, local calls need all ten digits.' if len(ac) > 1 else '')
@@ -628,7 +690,7 @@ def place_page(p):
     if p['land_sqmi'] > 0: rows.append(('Density', f"{p['pop2020'] / p['land_sqmi']:,.0f} people per sq mi"))
     if p.get('elev_ft'): rows.append(('Elevation', f"{n(p['elev_ft'])} ft"))
     # Wikidata 'inception' mixes founding and incorporation dates, so no year is shown here.
-    if zl: rows.append(('ZIP code' if len(zl) == 1 else 'ZIP codes', ', '.join(zl[:14]) + (f' and {len(zl) - 14} more' if len(zl) > 14 else '')))
+    if zl: rows.append(('ZIP code' if len(zl) == 1 else 'ZIP codes', ', '.join(zl[:ZIP_ROW_MAX]) + (f' <a href="#zip-codes">and {len(zl) - ZIP_ROW_MAX} more</a>' if len(zl) > ZIP_ROW_MAX else '')))
     ac = place_area_codes(p)
     rows.append(('Area code' if len(ac) == 1 else 'Area codes', area_text(ac) + ' (<a href="/missouri-area-codes/">Missouri area codes</a>)'))
     rows.append(('Time zone', 'Central Time'))
@@ -704,7 +766,8 @@ def place_page(p):
     same = [u for u in (p.get('wiki_url'), p.get('website')) if u]
     if same: ld_city['sameAs'] = same
     gal = gallery(p, nm)
-    toc = [('About', 'about'), ('Quick facts', 'facts'), ('Weather', 'weather')] + ([('Photos', 'photos')] if gal else []) \
+    ztab = zip_table(p)
+    toc = [('About', 'about'), ('Quick facts', 'facts')] + ([('ZIP codes', 'zip-codes')] if ztab else []) + [('Weather', 'weather')] + ([('Photos', 'photos')] if gal else []) \
         + local_guide.toc(p['slug'], nm) \
         + ([('Things to do', 'things-to-do')] if attractions else []) + [('Moving', 'moving'), ('Nearby', 'nearby'), ('FAQ', 'faq')]
     return (head(title, desc, path, 'article', p.get('image'), (ld_city, crumbs_ld(crumbs), faq_ld), noindex=is_small_place(p))
@@ -712,7 +775,7 @@ def place_page(p):
             + '<main id="main" class="wrap page">' + toc_html(toc)
             + f'<div class="body"><h2 id="about">About {e(nm)}</h2><div class="prose">{about}</div>'
             + f'<h2 id="facts">Quick facts</h2><div class="facts"><table>{facts}</table>{locator_map(p["lat"], p["lon"], nm, cty)}</div>'
-            + weather(nm, p['lat'], p['lon'], tzs[0]) + gal + local_guide.render(p['slug'], e(nm), h2_class='lg') + attractions + moving
+            + ztab + weather(nm, p['lat'], p['lon'], tzs[0]) + gal + local_guide.render(p['slug'], e(nm), h2_class='lg') + attractions + moving
             + (f'<h2 id="guides">{e(nm)} in our guides</h2>' + blog.cards(CITY_POSTS[p['slug']][:4], e) if CITY_POSTS.get(p['slug']) else '')
             + lakes.town_block(p['slug'], e)
             + f'<h2 id="nearby">Towns near {e(nm)}</h2><ul class="near">{near_html}</ul>'
@@ -842,18 +905,22 @@ def cities_index():
 def counties_index():
     rows = ''.join(f'<tr><td><a href="/counties/{slug(k["name"])}/">{e(county_label(k["name"]))}</a></td><td>{e(seat_words(k)) if k["name"] != INDEPENDENT else "&mdash;"}</td><td>{e(REGION_OF[k["name"]])}</td>'
                    f'<td class="r">{n(k["pop2020"])}</td><td class="r">{n(k["land_sqmi"])}</td></tr>' for k in sorted(COUNTIES, key=lambda c: -c['pop2020']))
-    title = "Missouri Counties: Map and Guide to All 114 Counties"
-    desc = fit_desc("Map and guide to Missouri's 114 counties and the independent City of St. Louis: county seats, population, land area, towns and school districts.", 'Pick one to start.')
+    title = "Missouri County Map: All 114 Counties & County Seats"
+    desc = fit_desc("Missouri county map with names: all 114 counties and the City of St. Louis, with county seats, population and land area.", 'Free printable PDF maps.')
     crumbs = [('Home', '/'), ('Counties', '/counties/')]
     big = sorted(COUNTIES, key=lambda c: -c['pop2020'])
     small = big[-1]
-    body = (f'<div class="split">{county_map()}<div class="prose"><p>Missouri is divided into 114 counties plus the City of St. Louis, which split from St. Louis County in 1876 '
+    body = (f'{county_map_named()}'
+            '<p class="dl"><a href="/downloads/missouri-county-map-names.pdf">Printable Missouri county map with names (PDF)</a>'
+            '<a href="/downloads/missouri-county-map-county-seats.pdf">Printable Missouri county map with county seats (PDF)</a></p>'
+            f'<div class="prose"><p>Missouri is divided into 114 counties plus the City of St. Louis, which split from St. Louis County in 1876 '
             f'and serves as its own county-equivalent. {e(county_label(big[0]["name"]))} is the most populous, with {n(big[0]["pop2020"])} residents at the 2020 Census; '
             f'{e(county_label(small["name"]))}, the least populous, had {n(small["pop2020"])}.</p>'
-            f'<p>School districts in Missouri are separate from counties, and the state has more than 500 of them, so each county page lists the districts with schools in that county.</p></div></div>'
+            f'<p>School districts in Missouri are separate from counties, and the state has more than 500 of them, so each county page lists the districts with schools in that county.</p></div>'
+            f'<h2 id="list">List of Missouri counties and county seats</h2>'
             f'<div class="tbl-wrap"><table class="tbl"><thead><tr><th>County</th><th>Seat</th><th>Region</th><th class="r">Population (2020)</th><th class="r">Land (sq mi)</th></tr></thead><tbody>{rows}</tbody></table></div>')
     return (head(title, desc, '/counties/', ld_objs=(crumbs_ld(crumbs),)) + header('/counties/')
-            + hero("Missouri's counties", '114 counties and the independent City of St. Louis', '', 'counties index', crumbs)
+            + hero('Missouri County Map: All 114 Counties and St. Louis City', 'County names, seats, population and land area', '', 'counties index', crumbs)
             + f'<main id="main" class="wrap">{body}</main>' + footer(' Population and area: U.S. Census Bureau.'))
 
 

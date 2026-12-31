@@ -32,6 +32,13 @@ No dependencies beyond Python 3.
 City pages for places under `SMALL_PLACE_POP` (500) people in both the 2020 Census and the latest estimate are tagged
 `noindex, follow` and left out of `sitemap.xml`. They stay on the site and in its links. Change the line in `build/generate_site.py`.
 
+## County maps and ZIP tables
+
+`/counties/` prints every county's name on the map. The label spots (`build/data/county_labels.json`) and the two printable PDFs
+(`build/static/downloads/`) come from `python3 build/make_county_maps.py` (needs reportlab). Run it only when shapes, names or seats change.
+Places with more than 14 ZIP codes (Kansas City, St. Louis) get a "ZIP codes by county" table. The county split is the Census 2020
+ZCTA-to-county file, saved for those ZIP codes in `build/data/zip_counties.json`. If another place passes 14, add its ZIP codes there.
+
 ## Blog
 
 Articles live in `build/data/blog_articles.json` (metadata) and `build/blog_content/<slug>.html` (body); `build/blog.py`

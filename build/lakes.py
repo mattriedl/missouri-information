@@ -265,7 +265,7 @@ def index_page(c):
           ('What is the largest lake in Missouri?', 'By surface area at normal level, Truman Lake at about 55,600 acres and the Lake of the Ozarks at about 86 square miles, or roughly 55,000 acres, are nearly the same size. When Truman fills its flood pool it is far larger, at more than 200,000 acres.', None),
           ('Does a lake level tell me how deep the water is?', 'No. It is the height of the water surface above sea level. A reading of 915 feet at Table Rock Lake does not mean the lake is 915 feet deep.', None)]
     faq_html, faq_ld = c['faq_block'](fq, 'Missouri lake levels: common questions')
-    crumbs = [('Home', '/'), ('Lakes', '/lakes/')]; title = 'Missouri Lake Levels Today: Table Rock, Truman, Ozarks & More'
+    crumbs = [('Home', '/'), ('Lakes', '/lakes/')]; title = 'Missouri Lake Levels Today: Table Rock, Truman & Ozarks'
     desc = c['fit_desc']('Missouri lake levels today for 13 lakes, including Table Rock, Truman, Lake of the Ozarks, Stockton and Mark Twain, compared with normal pool.', 'Updated daily.')
     toc = [('All levels', 'levels'), ('Lake guides', 'guides'), ('Reading the table', 'reading'), ('FAQ', 'faq'), ('Sources', 'sources')]
     return (c['head'](title, desc, '/lakes/', ld_objs=({'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': title, 'url': c['BASE_URL'] + '/lakes/', 'dateModified': newest[:10]}, c['crumbs_ld'](crumbs), faq_ld)) + CSS + c['header']('/lakes/')

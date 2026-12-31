@@ -79,6 +79,17 @@ a .cty:hover{fill:#c2d4e8}
 .cty.on{fill:var(--sage)}
 a .cty.on:hover{fill:var(--sage-d)}
 .dot{fill:var(--dusk);stroke:#fff;stroke-width:2.5}
+.cmap.big{margin-top:2rem;max-width:1000px}
+.cmap .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.big .cty{stroke:#8fa6c0;stroke-width:1}
+.cnm{font-family:Arial,Helvetica,sans-serif;font-weight:700;fill:var(--night);text-anchor:middle;pointer-events:none}
+.cnm.out{text-anchor:start;pointer-events:auto}
+.lead{stroke:var(--night);stroke-width:1;fill:none;pointer-events:none}
+.dl{display:flex;flex-wrap:wrap;gap:10px 14px;margin:1.2rem 0 1.6rem}
+.dl a{font:700 .95rem/1.35 var(--head);padding:10px 16px;border:2px solid var(--dusk);border-radius:6px;text-decoration:none;color:var(--night)}
+.dl a:hover{background:var(--dusk);color:#fff}
+.ziptbl th[scope=row]{font-weight:600;vertical-align:top;border-bottom:1px solid var(--line)}
+.ziptbl td.r{padding-right:22px}.ziptbl th.r{padding-right:22px}
 .clab{font:600 11px var(--head);fill:var(--night);text-anchor:middle;pointer-events:none}
 
 /* weather */
@@ -177,6 +188,7 @@ a .cty.on:hover{fill:var(--sage-d)}
   .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:640px){
+  .big svg{width:820px;max-width:none}
   .facts{grid-template-columns:1fr}
   .loc{max-width:160px}
   .ledger{grid-template-columns:1fr}
